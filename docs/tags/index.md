@@ -3,11 +3,11 @@ title: 标签
 ---
 
 <script setup>
-import { computed } from 'vue'
-import { useRoute } from 'vitepress'
+import { ref, computed, onMounted } from 'vue'
+import { useRouter } from 'vitepress'
 import { data as posts } from '../data/posts.data.js'
 
-const route = useRoute()
+const router = useRouter()
 
 const tagMap = new Map()
 for (const post of posts) {
@@ -21,16 +21,27 @@ const tags = [...tagMap.entries()].sort(
   (a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])
 )
 
-const active = computed(() => {
-  const q = route.query?.tag
-  const tag = Array.isArray(q) ? q[0] : q
-  return typeof tag === 'string' ? tag : ''
-})
+// VitePress 的 route 不携带 query，需从 location 读取并在路由变化时刷新
+const activeTag = ref('')
+
+function readActiveTag() {
+  if (typeof window === 'undefined') return
+  activeTag.value = new URLSearchParams(window.location.search).get('tag') || ''
+}
+
+onMounted(readActiveTag)
+router.onAfterRouteChanged = readActiveTag
+
+const active = computed(() => activeTag.value)
 
 const filtered = computed(() => (active.value ? tagMap.get(active.value) || [] : []))
 </script>
 
-<p class="page-summary">共 {{ tags.length }} 个标签，点击标签筛选文章</p>
+<div class="page-header">
+  <p class="page-kicker">Explore</p>
+  <h1 class="page-display-title">Tags</h1>
+  <p class="page-lead">共 {{ tags.length }} 个标签，点击标签筛选文章</p>
+</div>
 
 <div class="tag-cloud">
   <a
@@ -46,6 +57,6 @@ const filtered = computed(() => (active.value ? tagMap.get(active.value) || [] :
 </div>
 
 <template v-if="active">
-  <h2 style="margin-top: 2rem">#{{ active }} 下的 {{ filtered.length }} 篇文章</h2>
+  <h2 class="tag-filtered-title">#{{ active }} · {{ filtered.length }} 篇文章</h2>
   <PostList :posts="filtered" />
 </template>

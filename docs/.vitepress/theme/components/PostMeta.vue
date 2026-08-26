@@ -6,16 +6,14 @@ const { frontmatter } = useData()
 
 const date = computed(() => {
   const d = frontmatter.value.date
-  if (!d) return ''
-  const [y, m, day] = String(d).split('-').map(Number)
-  return `${y}年${m}月${day}日`
+  return d ? String(d).replace(/-/g, '/') : ''
 })
 </script>
 
 <template>
   <div v-if="frontmatter.date" class="post-meta">
-    <span>发布于 {{ date }}</span>
     <span v-if="frontmatter.category" class="post-meta-category">{{ frontmatter.category }}</span>
+    <time :datetime="frontmatter.date">{{ date }}</time>
     <div v-if="frontmatter.tags?.length" class="post-meta-tags">
       <a
         v-for="tag in frontmatter.tags"

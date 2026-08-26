@@ -14,7 +14,11 @@ for (const post of posts) {
 const years = [...byYear.keys()].sort((a, b) => Number(b) - Number(a))
 </script>
 
-<p class="page-summary">共 {{ posts.length }} 篇文章</p>
+<div class="page-header">
+  <p class="page-kicker">Timeline</p>
+  <h1 class="page-display-title">Archives</h1>
+  <p class="page-lead">共 {{ posts.length }} 篇文章，按年份归档</p>
+</div>
 
 <div v-for="year in years" :key="year" class="archive-year">
   <h2 class="archive-year-title">

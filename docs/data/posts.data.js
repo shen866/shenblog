@@ -2,7 +2,7 @@ import { createContentLoader } from 'vitepress'
 
 // 全部文章（博客 + 笔记），按发布日期倒序
 export default createContentLoader(['blog/*.md', 'notes/*.md'], {
-  transformRawData: (data) =>
+  transform: (data) =>
     data
       .filter((page) => page.frontmatter.date)
       .sort(
