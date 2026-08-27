@@ -5,7 +5,7 @@ title: 标签
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vitepress'
-import { data as posts } from '../data/posts.data.js'
+import { data as posts } from '../.vitepress/theme/data/posts.data.js'
 
 const router = useRouter()
 
@@ -37,11 +37,11 @@ const active = computed(() => activeTag.value)
 const filtered = computed(() => (active.value ? tagMap.get(active.value) || [] : []))
 </script>
 
-<div class="page-header">
-  <p class="page-kicker">Explore</p>
-  <h1 class="page-display-title">Tags</h1>
-  <p class="page-lead">共 {{ tags.length }} 个标签，点击标签筛选文章</p>
-</div>
+<PageBanner
+  kicker="Explore"
+  title="Tags"
+  :lead="`共 ${tags.length} 个标签，点击标签筛选文章`"
+/>
 
 <div class="tag-cloud">
   <a

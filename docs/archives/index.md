@@ -3,7 +3,7 @@ title: 归档
 ---
 
 <script setup>
-import { data as posts } from '../data/posts.data.js'
+import { data as posts } from '../.vitepress/theme/data/posts.data.js'
 
 const byYear = new Map()
 for (const post of posts) {
@@ -14,11 +14,11 @@ for (const post of posts) {
 const years = [...byYear.keys()].sort((a, b) => Number(b) - Number(a))
 </script>
 
-<div class="page-header">
-  <p class="page-kicker">Timeline</p>
-  <h1 class="page-display-title">Archives</h1>
-  <p class="page-lead">共 {{ posts.length }} 篇文章，按年份归档</p>
-</div>
+<PageBanner
+  kicker="Timeline"
+  title="Archives"
+  :lead="`共 ${posts.length} 篇文章，按年份归档`"
+/>
 
 <div v-for="year in years" :key="year" class="archive-year">
   <h2 class="archive-year-title">

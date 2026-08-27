@@ -1,77 +1,23 @@
-/* 主题色：沿用原站的天蓝主色 */
-:root {
-  --vp-c-brand-1: #0369a1;
-  --vp-c-brand-2: #0284c7;
-  --vp-c-brand-3: #0ea5e9;
-  --vp-c-brand-soft: rgba(14, 165, 233, 0.14);
-}
+/* ============================================================
+   全站组件样式（与 Banner 风格统一）
+   依赖 styles/vars.css 中的设计令牌
+   ============================================================ */
+@import './vars.css';
 
-.dark {
-  --vp-c-brand-1: #7dd3fc;
-  --vp-c-brand-2: #38bdf8;
-  --vp-c-brand-3: #0ea5e9;
-  --vp-c-brand-soft: rgba(56, 189, 248, 0.16);
-}
-
-/* 标题使用衬线字体，呼应原站风格 */
-.vp-doc h1,
-.vp-doc h2,
-.page-display-title,
-.post-card-title,
-.archive-year-title {
-  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
-}
-
-.vp-home-hero-name {
-  background: linear-gradient(120deg, var(--vp-c-brand-1), var(--vp-c-brand-3));
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* ---------- 列表页页头 ---------- */
-.page-header {
-  max-width: 48rem;
-  margin: 0 auto 2.5rem;
-  text-align: center;
-}
-
-.page-kicker {
-  margin: 0 0 0.75rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--vp-c-brand-1);
-}
-
-.page-display-title {
-  margin: 0 0 0.875rem;
-  font-size: 2.75rem;
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  color: var(--vp-c-text-1);
-  border-top: none;
-  padding-top: 0;
-}
-
-.page-lead {
-  margin: 0;
-  font-size: 0.9375rem;
-  line-height: 1.7;
-  color: var(--vp-c-text-2);
-}
-
-/* ---------- 文章卡片网格 ---------- */
-/* 列表页加宽内容容器以容纳两列网格（提高特异性覆盖默认 752/688px） */
+/* ---------- 内容容器加宽（列表页 / 带 PageBanner 的页面） ---------- */
+/* 提高特异性覆盖默认 752/688px，容纳两列网格 */
 .VPDoc.has-aside:has(.post-grid) .content,
 .VPDoc:not(.has-aside):has(.post-grid) .content,
 .VPDoc.has-aside:has(.post-grid) .content-container,
-.VPDoc:has(.post-grid) .content-container {
+.VPDoc:has(.post-grid) .content-container,
+.VPDoc.has-aside:has(.page-banner) .content,
+.VPDoc:not(.has-aside):has(.page-banner) .content,
+.VPDoc.has-aside:has(.page-banner) .content-container,
+.VPDoc:has(.page-banner) .content-container {
   max-width: 68rem;
 }
 
+/* ---------- 文章卡片网格 ---------- */
 .post-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -93,7 +39,10 @@
   border: 1px solid var(--vp-c-divider);
   border-radius: 1.5rem;
   background: var(--vp-c-bg-soft);
-  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s,
+    transform 0.25s;
 }
 
 .post-card:hover {
@@ -173,6 +122,21 @@
   }
 }
 
+/* 文章标题下的渐变装饰线，呼应 Banner 的 accent-line */
+.vp-doc h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin-top: 0.75em;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--banner-accent-1) 0%,
+    var(--banner-accent-2) 100%
+  );
+}
+
 /* 文章页头部 meta */
 .post-meta {
   display: flex;
@@ -213,7 +177,9 @@
   font-size: 0.75rem;
   letter-spacing: 0.02em;
   color: var(--vp-c-text-3);
-  transition: border-color 0.2s, color 0.2s;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
 }
 
 .post-meta-tag:hover {
@@ -239,7 +205,10 @@
   border-radius: 999px;
   font-size: 0.875rem;
   color: var(--vp-c-text-2);
-  transition: border-color 0.2s, color 0.2s, background 0.2s;
+  transition:
+    border-color 0.2s,
+    color 0.2s,
+    background 0.2s;
 }
 
 .tag-chip:hover {
@@ -261,7 +230,11 @@
 .tag-filtered-title {
   margin: 2rem 0 1rem;
   text-align: center;
-  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  font-family:
+    'Noto Serif SC',
+    'Songti SC',
+    'SimSun',
+    serif;
   font-size: 1.5rem;
   font-weight: 700;
 }
@@ -316,13 +289,102 @@
   color: var(--vp-c-brand-1);
 }
 
-/* 移动端微调 */
+/* ---------- 首页：深色 banner 下的导航样式 ---------- */
+body.has-dark-hero .VPNav .VPNavBar {
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+body.has-dark-hero .VPNav {
+  --vp-c-text-1: rgba(255, 255, 255, 0.92);
+  --vp-c-text-2: rgba(255, 255, 255, 0.72);
+  --vp-c-text-3: rgba(255, 255, 255, 0.5);
+  --vp-c-bg: transparent;
+  --vp-c-bg-soft: rgba(255, 255, 255, 0.1);
+  --vp-c-divider: rgba(255, 255, 255, 0.15);
+}
+
+body.has-dark-hero .VPNav .VPNavBarTitle .title {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+body.has-dark-hero .VPNav .VPLink.link {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+body.has-dark-hero .VPNav .VPLink.link:hover {
+  color: #ffffff;
+}
+
+body.has-dark-hero .VPNav .VPLink.link.active {
+  color: #ffffff;
+}
+
+body.has-dark-hero .VPNav .DocSearch-Button {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+body.has-dark-hero .VPNav .DocSearch-Button:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+body.has-dark-hero .VPNav .DocSearch-Button .DocSearch-Button-Key {
+  color: rgba(255, 255, 255, 0.6);
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+body.has-dark-hero .VPNav .VPSwitchAppearance .check {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+body.has-dark-hero .VPNav .VPSocialLink {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body.has-dark-hero .VPNav .VPSocialLink:hover {
+  color: #ffffff;
+}
+
+body.has-dark-hero .VPNav .VPFlyout .button {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+body.has-dark-hero .VPNav .VPNavBarHamburger .container span {
+  background-color: rgba(255, 255, 255, 0.92);
+}
+
+/* 移动端菜单展开后背景用深色玻璃 */
+body.has-dark-hero .VPNavScreen {
+  background-color: rgba(15, 23, 42, 0.98);
+}
+
+body.has-dark-hero .VPNavScreen .container .menu a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+body.has-dark-hero .VPNavScreen .container .menu a:hover {
+  color: #ffffff;
+}
+
+/* ---------- 首页：隐藏默认 hero/features（兜底，防止 frontmatter 意外配置 hero） ---------- */
+.VPHome .VPHomeHero,
+.VPHome .VPHomeFeatures {
+  display: none;
+}
+
+/* ---------- 移动端微调 ---------- */
 @media (max-width: 768px) {
   .post-meta-tags {
     margin-left: 0;
   }
 
-  .page-display-title {
-    font-size: 2.25rem;
+  .vp-doc h1 {
+    font-size: 2rem;
   }
 }

@@ -3,3 +3,6 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 .DS_Store
 *.log
+# VitePress 开发时生成的临时 timestamp 缓存文件
+*.timestamp-*.mjs
+.workbuddy/
