@@ -1,5 +1,5 @@
 {
-  "revision": "7a6e1e1d24600b0a38fc559a90760b09b8c81a46d4f388f0901d3de42f4bbe02",
+  "revision": "abeeedf79febe356d134a5efe96c1c0a9c466613e5e9caf5a44ae36f22a81a18",
   "entries": [
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -201,7 +201,7 @@
       "source": "content/notes/ai/_index.md",
       "title": "人工智能笔记序章",
       "url": "/notes/ai/",
-      "digest": "2df5f69c00df2612a72d075878880d6447b49bb6e257e0fe5b39c1a475bc58c7",
+      "digest": "f26c867584cb17336221a4d2530ce705596a1fc66c397e4cc83b32dd57b83361",
       "scores": null,
       "total": null,
       "comment": "人工智能系列的主题目录与延伸阅读入口，按纯导航章节处理。"
@@ -443,7 +443,7 @@
       "source": "content/notes/ai/ai-training/_index.md",
       "title": "深度学习",
       "url": "/notes/ai/ai-training/",
-      "digest": "b314c1eb32fc63300351307d67430d3ba423cf7cfa06782cc95c3c05c07eb184",
+      "digest": "d278625881449d44390d23695e40c9cdfdf764a8be1f1447d240cbd8b0d5c123",
       "scores": {
         "accuracy": 21,
         "completeness": 15,
@@ -550,20 +550,6 @@
       },
       "total": 60,
       "comment": "递推公式说明了隐状态如何传递。CNN “无法处理长距离依赖”的前提过强，需限定单层和有限感受野，再补 RNN 的梯度限制。"
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
-      "title": "深度学习数学基础",
-      "url": "/notes/ai/ai-training/ai-deep-learning-math/",
-      "digest": "6617b353c782d503d9ef6be55cfb199cba0d83b338881e2de286c684883bea1c",
-      "scores": {
-        "accuracy": 30,
-        "completeness": 14,
-        "clarity": 15,
-        "practicality": 14
-      },
-      "total": 73,
-      "comment": "内积和 NumPy 示例易跟读。向量可以按行或列表示，梯度是各坐标偏导构成的向量，矩阵维度公式开头的美元符转义应修正。"
     },
     {
       "source": "content/notes/ai/ai-training/ai-neural-networks.md",

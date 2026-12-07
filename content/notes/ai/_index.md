@@ -10,7 +10,6 @@ weight: 1
 - [AI 概述](/notes/ai/ai-foundations/)
 - [机器学习](/notes/ai/ai-machine-learning/)
 - [深度学习](/notes/ai/ai-training/)
-  - [深度学习数学基础](/notes/ai/ai-training/ai-deep-learning-math/)
   - [深度学习组件](/notes/ai/ai-training/ai-components/)
     - [BatchNorm 和 LayerNorm](/notes/ai/ai-training/ai-components/ai-normalization/)
     - [CNN](/notes/ai/ai-training/ai-components/ai-cnn/)

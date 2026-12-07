@@ -119,8 +119,6 @@ $$
 
 ---
 
-[深度学习数学基础](/notes/ai/ai-training/ai-deep-learning-math/)
-
 [深度学习组件](/notes/ai/ai-training/ai-components/)
 
 [神经网络](/notes/ai/ai-training/ai-neural-networks/)

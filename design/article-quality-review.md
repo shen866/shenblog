@@ -79,7 +79,6 @@
 | [BatchNorm 和 LayerNorm](../content/notes/ai/ai-training/ai-components/ai-normalization.md) | **73** | 33 / 12 / 16 / 12 | 卷积 BatchNorm 与 Transformer LayerNorm 的统计维度对照清楚。需补 BatchNorm 训练和推理的统计量差异，最好给出一个张量形状。 |
 | [RNN](../content/notes/ai/ai-training/ai-components/ai-rnn.md) | **60** | 26 / 10 / 14 / 10 | 递推公式说明了隐状态如何传递。CNN “无法处理长距离依赖”的前提过强，需限定单层和有限感受野，再补 RNN 的梯度限制。 |
 | [Transformer](../content/notes/ai/ai-training/ai-components/ai-transformer.md) | **31** | 15 / 4 / 8 / 4 | 仅点到多头注意力。Q、K、V 是投影结果，单位通常是 token，需补 V 的作用、缩放、残差和前馈层。 |
-| [深度学习数学基础](../content/notes/ai/ai-training/ai-deep-learning-math.md) | **73** | 30 / 14 / 15 / 14 | 内积和 NumPy 示例易跟读。向量可以按行或列表示，梯度是各坐标偏导构成的向量，矩阵维度公式开头的美元符转义应修正。 |
 | [神经网络](../content/notes/ai/ai-training/ai-neural-networks.md) | **69** | 27 / 14 / 15 / 13 | 全连接形状和优化器速览有用。浅层网络也能学习特征，余弦退火的重启取决于调度器变体。 |
 | [文本 P 分类问题实操笔记](../content/notes/ai/ai-training/ai-text-classification.md) | **44** | 14 / 9 / 12 / 9 | 词表和 Embedding 输入输出有雏形。RNN 的隐状态和权重形状混用了序列长度、嵌入维度与隐藏维度，末尾 FC 公式未完成。 |
 

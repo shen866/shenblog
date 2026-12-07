@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "seed": 2526638111,
+  "seed": 815661487,
   "candidates": [
     {
       "source": "content/notes/ai/ai-applications/ai-ai-products.md",
@@ -297,7 +297,7 @@
       "id": "a26ae5a34d3fceaf",
       "text": "Kneser-Ney 平滑",
       "kind": "term",
-      "weight": 1.643836
+      "weight": 1.633803
     },
     {
       "source": "content/notes/ai/ai-language-models.md",
@@ -308,7 +308,7 @@
       "id": "dd558ee7cde51d98",
       "text": "N-gram 语言模型",
       "kind": "term",
-      "weight": 1.643836
+      "weight": 1.633803
     },
     {
       "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
@@ -319,7 +319,7 @@
       "id": "198a79654362236a",
       "text": "Agent = 模型 + 记忆 + 工具 + 规划 + 循环",
       "kind": "conclusion",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
@@ -330,7 +330,7 @@
       "id": "73bad7c9440ec663",
       "text": "ReAct 循环",
       "kind": "term",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-cnn.md",
@@ -341,7 +341,7 @@
       "id": "83e17607274bb7ae",
       "text": "文本上的卷积",
       "kind": "term",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
@@ -352,7 +352,7 @@
       "id": "684ecef8c87e48b5",
       "text": "BatchNorm",
       "kind": "term",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
@@ -363,7 +363,7 @@
       "id": "a96469af3d7e8361",
       "text": "LayerNorm",
       "kind": "term",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
@@ -374,7 +374,7 @@
       "id": "131fc8a6b62b2829",
       "text": "隐状态充当记忆，在序列中传递信息",
       "kind": "conclusion",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
@@ -385,7 +385,7 @@
       "id": "b801171aae5ecbb8",
       "text": "为什么需要 RNN",
       "kind": "question",
-      "weight": 1.616438
+      "weight": 1.605634
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
@@ -396,7 +396,7 @@
       "id": "1fffc6bab9e64352",
       "text": "Embedding 本质是一张查找表",
       "kind": "conclusion",
-      "weight": 1.520548
+      "weight": 1.507042
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
@@ -407,7 +407,7 @@
       "id": "3c337c57ee27773c",
       "text": "One-Hot 编码",
       "kind": "term",
-      "weight": 1.520548
+      "weight": 1.507042
     },
     {
       "source": "content/notes/ai/ai-training/_index.md",
@@ -418,7 +418,7 @@
       "id": "a174dc3e3d9e969c",
       "text": "测试集：最终评估模型水平，从未见过的新数据",
       "kind": "conclusion",
-      "weight": 1.493151
+      "weight": 1.478873
     },
     {
       "source": "content/notes/ai/ai-training/_index.md",
@@ -429,29 +429,7 @@
       "id": "f6a7763427a72526",
       "text": "交叉验证",
       "kind": "term",
-      "weight": 1.493151
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
-      "title": "深度学习数学基础",
-      "url": "/notes/ai/ai-training/ai-deep-learning-math/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "01b1495eaadeb7a8",
-      "text": "内积（点积）：对应位置相乘再相加，结果是一个标量",
-      "kind": "conclusion",
-      "weight": 1.493151
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
-      "title": "深度学习数学基础",
-      "url": "/notes/ai/ai-training/ai-deep-learning-math/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "7c02d8120886e0c5",
-      "text": "向量夹角的余弦值可以衡量两个向量方向的相似程度",
-      "kind": "conclusion",
-      "weight": 1.493151
+      "weight": 1.478873
     },
     {
       "source": "content/notes/ai/ai-training/ai-neural-networks.md",
@@ -462,7 +440,7 @@
       "id": "33ec999399f3a496",
       "text": "小批量梯度下降（Mini-batch SGD）",
       "kind": "term",
-      "weight": 1.493151
+      "weight": 1.478873
     },
     {
       "source": "content/notes/ai/ai-training/ai-neural-networks.md",
@@ -473,7 +451,7 @@
       "id": "7620c045681ded44",
       "text": "全连接层（Fully Connected Layer）",
       "kind": "term",
-      "weight": 1.493151
+      "weight": 1.478873
     },
     {
       "source": "content/notes/ai/ai-foundations.md",
@@ -484,7 +462,7 @@
       "id": "04f9ea79dcafd5ac",
       "text": "机器学习是人工智能的子集",
       "kind": "conclusion",
-      "weight": 1.410959
+      "weight": 1.422535
     },
     {
       "source": "content/notes/ai/ai-foundations.md",
@@ -495,7 +473,7 @@
       "id": "26e2f8e8af83667f",
       "text": "深度学习是机器学习的子集",
       "kind": "conclusion",
-      "weight": 1.410959
+      "weight": 1.422535
     },
     {
       "source": "content/notes/ai/ai-machine-learning.md",
@@ -506,7 +484,7 @@
       "id": "422c7d4d3cedc5f3",
       "text": "PCA（主成分分析）",
       "kind": "term",
-      "weight": 1.383562
+      "weight": 1.394366
     },
     {
       "source": "content/notes/ai/ai-machine-learning.md",
@@ -517,7 +495,7 @@
       "id": "837486bdd6b55c2f",
       "text": "有监督学习：用带有正确答案的数据训练模型",
       "kind": "conclusion",
-      "weight": 1.383562
+      "weight": 1.394366
     },
     {
       "source": "content/blog/npm-mcp-guide.md",
@@ -528,7 +506,7 @@
       "id": "d0337994d6c7c7ae",
       "text": "JSON-RPC 2.0",
       "kind": "term",
-      "weight": 1.356164
+      "weight": 1.366197
     },
     {
       "source": "content/blog/npm-mcp-guide.md",
@@ -539,7 +517,7 @@
       "id": "db5663f9dbf05b8a",
       "text": "MCP（Model Context Protocol）",
       "kind": "term",
-      "weight": 1.356164
+      "weight": 1.366197
     },
     {
       "source": "content/blog/nodejs-agent-architecture.md",
@@ -550,7 +528,7 @@
       "id": "434851a2566626df",
       "text": "TF-IDF + 余弦相似度",
       "kind": "term",
-      "weight": 1.328767
+      "weight": 1.338028
     },
     {
       "source": "content/blog/nodejs-agent-architecture.md",
@@ -561,7 +539,7 @@
       "id": "ae770452e2aae52e",
       "text": "上下文截断",
       "kind": "term",
-      "weight": 1.328767
+      "weight": 1.338028
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -572,7 +550,7 @@
       "id": "34a0e98e574e7440",
       "text": "多阶段构建",
       "kind": "term",
-      "weight": 1.30137
+      "weight": 1.309859
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -583,7 +561,7 @@
       "id": "9f891f86b0325910",
       "text": "先复制依赖文件（package.json、pnpm-lock.yaml），再复制代码。",
       "kind": "principle",
-      "weight": 1.30137
+      "weight": 1.309859
     },
     {
       "source": "content/notes/engineering/claude-code-guide.md",
@@ -594,7 +572,7 @@
       "id": "5935e46ce43a9961",
       "text": "指定具体文件或目录，避免让 Claude 扫描整个代码库",
       "kind": "principle",
-      "weight": 1.30137
+      "weight": 1.309859
     },
     {
       "source": "content/notes/engineering/claude-code-guide.md",
@@ -605,7 +583,7 @@
       "id": "988767640e05363a",
       "text": "修改文件前先读取完整内容",
       "kind": "principle",
-      "weight": 1.30137
+      "weight": 1.309859
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -616,7 +594,7 @@
       "id": "0df1df36376f3c7b",
       "text": "Token 表按\"使用场景\"组织，而不是按字母顺序",
       "kind": "principle",
-      "weight": 1.246575
+      "weight": 1.253521
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -627,7 +605,7 @@
       "id": "cdafe7267a7fdeae",
       "text": "规则必须可验证，最好有代码对比",
       "kind": "principle",
-      "weight": 1.246575
+      "weight": 1.253521
     },
     {
       "source": "content/blog/vue-project-code-guidelines.md",
@@ -638,7 +616,7 @@
       "id": "098668a7c69f4f28",
       "text": "类型不确定时使用 unknown + 类型守卫。",
       "kind": "principle",
-      "weight": 1.246575
+      "weight": 1.253521
     },
     {
       "source": "content/blog/vue-project-code-guidelines.md",
@@ -649,7 +627,7 @@
       "id": "66318146d7191169",
       "text": "优先组合而非重复",
       "kind": "principle",
-      "weight": 1.246575
+      "weight": 1.253521
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -660,7 +638,7 @@
       "id": "2d79931e89c70f1e",
       "text": "语义化版本（SemVer）",
       "kind": "term",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -671,7 +649,7 @@
       "id": "e8a5d90c1fe6361f",
       "text": "CI 环境必须锁定依赖版本，避免锁文件不一致导致的构建问题",
       "kind": "principle",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -682,7 +660,7 @@
       "id": "5e2cc3aa325bc73a",
       "text": "测试下沉：能用 Node 就不走 jsdom，能走 jsdom 就不开浏览器",
       "kind": "principle",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -693,7 +671,7 @@
       "id": "7ba5bfeff3647cc0",
       "text": "用 import/no-restricted-paths 明确每个目录的职责和依赖方向。",
       "kind": "principle",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -704,7 +682,7 @@
       "id": "aa78cbc5b19f0923",
       "text": "通过最长递增子序列找出不需要移动的节点，只移动必须移动的节点，最小化 DOM 操作。",
       "kind": "conclusion",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -715,7 +693,7 @@
       "id": "ef19e9878e07922e",
       "text": "patchFlag 是在生成 VNode 阶段产生的，它标记了元素哪些部分是动态的，用来在 Diff 中进行性能优化。",
       "kind": "conclusion",
-      "weight": 1.191781
+      "weight": 1.197183
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -726,7 +704,7 @@
       "id": "c1deaeb6fa54ae6e",
       "text": "生成器不仅可以向外产出值，还可以通过 next(value) 向内部传入数据",
       "kind": "conclusion",
-      "weight": 1.109589
+      "weight": 1.112676
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -737,7 +715,7 @@
       "id": "e41ccd8aacd52b2c",
       "text": "生成器内的 return 会结束迭代，将 done 设为 true",
       "kind": "conclusion",
-      "weight": 1.109589
+      "weight": 1.112676
     },
     {
       "source": "content/blog/vue3-vs-vue2.md",
@@ -748,7 +726,7 @@
       "id": "c500dc803d3643cf",
       "text": "vue3的template模板支持多个根标签",
       "kind": "conclusion",
-      "weight": 1.082192
+      "weight": 1.084507
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -759,7 +737,7 @@
       "id": "5c6052c90010196a",
       "text": "Vue 2 的 diff 算法基于 snabbdom 修改而来，核心策略是同层比较和双端比较。",
       "kind": "conclusion",
-      "weight": 1.068493
+      "weight": 1.070423
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -770,7 +748,7 @@
       "id": "7d75bdbb995c66c7",
       "text": "避免使用 index 作为 key，当列表排序、插入、删除时会导致误判",
       "kind": "principle",
-      "weight": 1.068493
+      "weight": 1.070423
     },
     {
       "source": "content/blog/cross_origin_guide.md",
@@ -781,7 +759,7 @@
       "id": "5580a3b662902dc0",
       "text": "postMessage 必须验证 origin",
       "kind": "principle",
-      "weight": 1.041096
+      "weight": 1.042254
     },
     {
       "source": "content/blog/cross_origin_guide.md",
@@ -792,7 +770,7 @@
       "id": "6a400479a58b0611",
       "text": "如果两个 URL 的协议（protocol）、域名（host）、端口（port）都相同，则它们是同源的。",
       "kind": "conclusion",
-      "weight": 1.041096
+      "weight": 1.042254
     },
     {
       "source": "content/blog/js-type-check.md",
@@ -803,7 +781,7 @@
       "id": "59eaa593ae990990",
       "text": "Array.isArray 直接识别数组，跨 realm 也适用。",
       "kind": "conclusion",
-      "weight": 1.013699
+      "weight": 1.014085
     },
     {
       "source": "content/blog/js-type-check.md",
@@ -814,7 +792,7 @@
       "id": "c90cc3fe364c12fd",
       "text": "typeof null 会返回 \"object\"，所以检查 null 要用 value === null。",
       "kind": "conclusion",
-      "weight": 1.013699
+      "weight": 1.014085
     }
   ],
   "layouts": {
@@ -823,108 +801,98 @@
       "height": 320,
       "placements": [
         {
-          "id": "b801171aae5ecbb8",
-          "x": 115,
+          "id": "df549116f0186fb0",
+          "x": 47,
           "y": 148,
-          "width": 130,
+          "width": 266,
           "height": 24,
           "size": 17,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "852f023c20ebc64e",
-          "x": 158,
-          "y": 50,
-          "width": 29,
-          "height": 92,
-          "size": 22,
+          "id": "2ba3d51cba012b32",
+          "x": 164,
+          "y": 28,
+          "width": 24,
+          "height": 113,
+          "size": 17,
           "weight": 600,
-          "direction": "upright"
+          "direction": "rotated"
         },
         {
-          "id": "e8a5d90c1fe6361f",
-          "x": 18,
+          "id": "cdafe7267a7fdeae",
+          "x": 88,
           "y": 179,
-          "width": 332,
+          "width": 184,
           "height": 18,
           "size": 12,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "682d9addf8aacb6a",
-          "x": 89,
-          "y": 206,
-          "width": 167,
-          "height": 28,
-          "size": 21,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "098668a7c69f4f28",
-          "x": 23,
-          "y": 241,
-          "width": 306,
+          "id": "8e09699618b38b2d",
+          "x": 39,
+          "y": 205,
+          "width": 267,
           "height": 22,
           "size": 16,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "33ec999399f3a496",
-          "x": 21,
-          "y": 272,
-          "width": 303,
-          "height": 25,
-          "size": 18,
-          "weight": 750,
+          "id": "045c84dac362ea97",
+          "x": 195,
+          "y": 122,
+          "width": 74,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "1912e094eb6b658f",
-          "x": 93,
-          "y": 23,
-          "width": 199,
+          "id": "b801171aae5ecbb8",
+          "x": 54,
+          "y": 119,
+          "width": 101,
           "height": 19,
           "size": 13,
           "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "34a0e98e574e7440",
-          "x": 194,
-          "y": 109,
-          "width": 84,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2d79931e89c70f1e",
-          "x": 8,
-          "y": 115,
-          "width": 144,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ae770452e2aae52e",
-          "x": 197,
-          "y": 76,
-          "width": 94,
-          "height": 25,
-          "size": 18,
-          "weight": 750,
           "direction": "horizontal"
         },
         {
           "id": "82d4c4ca223d6a55",
-          "x": 90,
+          "x": 206,
+          "y": 28,
+          "width": 28,
+          "height": 88,
+          "size": 21,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "26e2f8e8af83667f",
+          "x": 84,
+          "y": 235,
+          "width": 160,
+          "height": 19,
+          "size": 13,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "7620c045681ded44",
+          "x": 31,
+          "y": 263,
+          "width": 315,
+          "height": 26,
+          "size": 19,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "852f023c20ebc64e",
+          "x": 98,
           "y": 86,
           "width": 60,
           "height": 20,
@@ -933,63 +901,73 @@
           "direction": "horizontal"
         },
         {
-          "id": "e22f35fc9da6fd55",
-          "x": 254,
-          "y": 143,
-          "width": 69,
-          "height": 19,
-          "size": 13,
+          "id": "a26ae5a34d3fceaf",
+          "x": 278,
+          "y": 9,
+          "width": 20,
+          "height": 118,
+          "size": 14,
           "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "045c84dac362ea97",
-          "x": 34,
-          "y": 147,
-          "width": 69,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "b423e0425653fd8d",
-          "x": 199,
-          "y": 51,
-          "width": 147,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e7423377d470d24c",
-          "x": 58,
-          "y": 50,
-          "width": 92,
-          "height": 29,
-          "size": 22,
-          "weight": 750,
-          "direction": "horizontal"
+          "direction": "rotated"
         },
         {
           "id": "0a4cb990764fe4cb",
-          "x": 265,
-          "y": 208,
-          "width": 78,
-          "height": 24,
-          "size": 17,
+          "x": 242,
+          "y": 21,
+          "width": 28,
+          "height": 94,
+          "size": 21,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "0455e39762ede2f3",
+          "x": 38,
+          "y": 58,
+          "width": 117,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "ae770452e2aae52e",
+          "x": 15,
+          "y": 90,
+          "width": 74,
+          "height": 20,
+          "size": 14,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "f6a7763427a72526",
-          "x": 284,
-          "y": 115,
-          "width": 56,
+          "id": "d0337994d6c7c7ae",
+          "x": 251,
+          "y": 235,
+          "width": 99,
           "height": 19,
           "size": 13,
           "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "684ecef8c87e48b5",
+          "x": 70,
+          "y": 31,
+          "width": 76,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "73bad7c9440ec663",
+          "x": 281,
+          "y": 179,
+          "width": 71,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
           "direction": "horizontal"
         }
       ]
@@ -999,129 +977,129 @@
       "height": 350,
       "placements": [
         {
-          "id": "b801171aae5ecbb8",
-          "x": 279,
+          "id": "df549116f0186fb0",
+          "x": 172,
           "y": 158,
-          "width": 202,
+          "width": 416,
           "height": 35,
           "size": 27,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "852f023c20ebc64e",
-          "x": 495,
+          "id": "2ba3d51cba012b32",
+          "x": 113,
+          "y": 39,
+          "width": 48,
+          "height": 246,
+          "size": 39,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "cdafe7267a7fdeae",
+          "x": 598,
           "y": 105,
-          "width": 44,
-          "height": 144,
-          "size": 35,
+          "width": 18,
+          "height": 184,
+          "size": 12,
           "weight": 600,
           "direction": "upright"
         },
         {
-          "id": "e8a5d90c1fe6361f",
-          "x": 141,
-          "y": 203,
-          "width": 332,
-          "height": 18,
-          "size": 12,
-          "weight": 750,
+          "id": "8e09699618b38b2d",
+          "x": 216,
+          "y": 202,
+          "width": 373,
+          "height": 30,
+          "size": 23,
+          "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "682d9addf8aacb6a",
-          "x": 332,
-          "y": 126,
+          "id": "045c84dac362ea97",
+          "x": 387,
+          "y": 68,
+          "width": 21,
+          "height": 79,
+          "size": 15,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "b801171aae5ecbb8",
+          "x": 237,
+          "y": 125,
           "width": 130,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "33ec999399f3a496",
-          "x": 144,
-          "y": 60,
-          "width": 427,
-          "height": 34,
-          "size": 26,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "1912e094eb6b658f",
-          "x": 68,
-          "y": 262,
-          "width": 619,
-          "height": 50,
-          "size": 41,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "34a0e98e574e7440",
-          "x": 88,
-          "y": 130,
-          "width": 179,
-          "height": 44,
-          "size": 35,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "253fb43941d96fed",
-          "x": 291,
-          "y": 25,
-          "width": 203,
           "height": 24,
           "size": 17,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "2d79931e89c70f1e",
-          "x": 58,
-          "y": 24,
-          "width": 218,
-          "height": 27,
-          "size": 20,
+          "id": "82d4c4ca223d6a55",
+          "x": 418,
+          "y": 118,
+          "width": 88,
+          "height": 28,
+          "size": 21,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "26e2f8e8af83667f",
+          "x": 212,
+          "y": 244,
+          "width": 340,
+          "height": 36,
+          "size": 28,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "c1deaeb6fa54ae6e",
+          "x": 96,
+          "y": 298,
+          "width": 652,
+          "height": 28,
+          "size": 21,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "5c2cdf8b4db958b0",
+          "x": 177,
+          "y": 27,
+          "width": 511,
+          "height": 31,
+          "size": 24,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "19e6db21c192eb14",
+          "x": 628,
+          "y": 128,
+          "width": 19,
+          "height": 119,
+          "size": 13,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "0a4cb990764fe4cb",
+          "x": 230,
+          "y": 74,
+          "width": 125,
+          "height": 36,
+          "size": 28,
           "weight": 750,
           "direction": "horizontal"
         },
         {
           "id": "ae770452e2aae52e",
-          "x": 343,
-          "y": 232,
-          "width": 79,
-          "height": 21,
-          "size": 15,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2ba3d51cba012b32",
-          "x": 231,
-          "y": 232,
-          "width": 102,
-          "height": 21,
-          "size": 15,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 550,
-          "y": 143,
-          "width": 164,
-          "height": 49,
-          "size": 40,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e22f35fc9da6fd55",
-          "x": 550,
-          "y": 217,
+          "x": 515,
+          "y": 127,
           "width": 74,
           "height": 20,
           "size": 14,
@@ -1129,72 +1107,72 @@
           "direction": "horizontal"
         },
         {
-          "id": "045c84dac362ea97",
-          "x": 550,
-          "y": 103,
-          "width": 114,
-          "height": 29,
-          "size": 22,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "b423e0425653fd8d",
-          "x": 527,
-          "y": 25,
-          "width": 191,
-          "height": 24,
-          "size": 17,
+          "id": "422c7d4d3cedc5f3",
+          "x": 427,
+          "y": 87,
+          "width": 141,
+          "height": 21,
+          "size": 15,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "0455e39762ede2f3",
-          "x": 112,
-          "y": 233,
-          "width": 110,
+          "id": "b423e0425653fd8d",
+          "x": 579,
+          "y": 73,
+          "width": 147,
           "height": 19,
           "size": 13,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "e7423377d470d24c",
-          "x": 16,
-          "y": 185,
-          "width": 112,
-          "height": 35,
-          "size": 27,
+          "id": "d0337994d6c7c7ae",
+          "x": 629,
+          "y": 258,
+          "width": 97,
+          "height": 19,
+          "size": 13,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "684ecef8c87e48b5",
-          "x": 636,
-          "y": 205,
-          "width": 103,
+          "id": "3c337c57ee27773c",
+          "x": 658,
+          "y": 168,
+          "width": 88,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "73bad7c9440ec663",
+          "x": 32,
+          "y": 168,
+          "width": 71,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "e7423377d470d24c",
+          "x": 24,
+          "y": 200,
+          "width": 76,
           "height": 25,
           "size": 18,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "04f9ea79dcafd5ac",
-          "x": 587,
-          "y": 73,
-          "width": 160,
-          "height": 19,
-          "size": 13,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "0a4cb990764fe4cb",
-          "x": 71,
-          "y": 98,
-          "width": 62,
-          "height": 19,
-          "size": 13,
+          "id": "34a0e98e574e7440",
+          "x": 660,
+          "y": 196,
+          "width": 84,
+          "height": 22,
+          "size": 16,
           "weight": 750,
           "direction": "horizontal"
         }
@@ -1205,402 +1183,372 @@
       "height": 420,
       "placements": [
         {
-          "id": "b801171aae5ecbb8",
-          "x": 494,
+          "id": "df549116f0186fb0",
+          "x": 317,
           "y": 183,
-          "width": 333,
+          "width": 686,
           "height": 55,
           "size": 45,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "852f023c20ebc64e",
-          "x": 433,
-          "y": 137,
-          "width": 48,
-          "height": 160,
-          "size": 39,
+          "id": "2ba3d51cba012b32",
+          "x": 1014,
+          "y": 63,
+          "width": 47,
+          "height": 249,
+          "size": 38,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "cdafe7267a7fdeae",
+          "x": 282,
+          "y": 115,
+          "width": 20,
+          "height": 214,
+          "size": 14,
           "weight": 600,
           "direction": "upright"
         },
         {
-          "id": "e8a5d90c1fe6361f",
-          "x": 843,
-          "y": 51,
-          "width": 18,
-          "height": 332,
-          "size": 12,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "682d9addf8aacb6a",
-          "x": 597,
-          "y": 249,
-          "width": 160,
-          "height": 27,
-          "size": 20,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "098668a7c69f4f28",
-          "x": 491,
-          "y": 151,
-          "width": 303,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "0df1df36376f3c7b",
-          "x": 872,
-          "y": 37,
-          "width": 20,
-          "height": 301,
-          "size": 14,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "5c6052c90010196a",
-          "x": 78,
-          "y": 93,
-          "width": 749,
-          "height": 28,
-          "size": 21,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "33ec999399f3a496",
-          "x": 499,
-          "y": 287,
-          "width": 237,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "1912e094eb6b658f",
-          "x": 903,
-          "y": 192,
-          "width": 229,
-          "height": 21,
-          "size": 15,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "34a0e98e574e7440",
-          "x": 235,
-          "y": 175,
-          "width": 184,
-          "height": 45,
-          "size": 36,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "231c17e1815631f4",
-          "x": 405,
-          "y": 318,
-          "width": 405,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "253fb43941d96fed",
-          "x": 199,
-          "y": 143,
-          "width": 27,
-          "height": 239,
-          "size": 20,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "05bd43d448603886",
-          "x": 901,
-          "y": 235,
-          "width": 303,
-          "height": 25,
-          "size": 18,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2d79931e89c70f1e",
-          "x": 270,
-          "y": 237,
-          "width": 154,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ae770452e2aae52e",
-          "x": 913,
-          "y": 137,
-          "width": 169,
-          "height": 41,
-          "size": 33,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ef19e9878e07922e",
-          "x": 55,
-          "y": 61,
-          "width": 754,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "833c39e0cfd5269f",
-          "x": 278,
-          "y": 349,
-          "width": 509,
-          "height": 27,
-          "size": 20,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "01b1495eaadeb7a8",
-          "x": 188,
-          "y": 15,
-          "width": 639,
-          "height": 35,
-          "size": 27,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2ba3d51cba012b32",
-          "x": 271,
-          "y": 133,
-          "width": 142,
-          "height": 29,
+          "id": "045c84dac362ea97",
+          "x": 668,
+          "y": 60,
+          "width": 29,
+          "height": 114,
           "size": 22,
           "weight": 600,
-          "direction": "horizontal"
+          "direction": "rotated"
         },
         {
-          "id": "456ff8d2bc6f19f1",
-          "x": 910,
-          "y": 273,
-          "width": 264,
-          "height": 19,
-          "size": 13,
+          "id": "b801171aae5ecbb8",
+          "x": 242,
+          "y": 127,
+          "width": 31,
+          "height": 180,
+          "size": 24,
           "weight": 600,
-          "direction": "horizontal"
+          "direction": "rotated"
         },
         {
           "id": "82d4c4ca223d6a55",
-          "x": 247,
-          "y": 276,
-          "width": 140,
-          "height": 43,
-          "size": 34,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e22f35fc9da6fd55",
-          "x": 903,
-          "y": 98,
-          "width": 109,
-          "height": 28,
-          "size": 21,
+          "x": 625,
+          "y": 249,
+          "width": 84,
+          "height": 27,
+          "size": 20,
           "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7c02d8120886e0c5",
-          "x": 904,
-          "y": 302,
-          "width": 326,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "045c84dac362ea97",
-          "x": 910,
-          "y": 333,
-          "width": 114,
-          "height": 29,
-          "size": 22,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "67bfbba8b01efeba",
-          "x": 910,
-          "y": 60,
-          "width": 244,
-          "height": 25,
-          "size": 18,
-          "weight": 750,
           "direction": "horizontal"
         },
         {
           "id": "26e2f8e8af83667f",
-          "x": 1091,
-          "y": 162,
-          "width": 172,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
+          "x": 1071,
+          "y": 104,
+          "width": 22,
+          "height": 196,
+          "size": 16,
+          "weight": 750,
+          "direction": "rotated"
         },
         {
-          "id": "b423e0425653fd8d",
-          "x": 1024,
-          "y": 98,
-          "width": 147,
-          "height": 19,
-          "size": 13,
+          "id": "5c2cdf8b4db958b0",
+          "x": 375,
+          "y": 325,
+          "width": 765,
+          "height": 45,
+          "size": 36,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "988767640e05363a",
-          "x": 889,
-          "y": 373,
-          "width": 256,
-          "height": 28,
-          "size": 21,
+          "id": "682d9addf8aacb6a",
+          "x": 505,
+          "y": 145,
+          "width": 145,
+          "height": 25,
+          "size": 18,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "eb06ec0a6510c5c4",
-          "x": 537,
-          "y": 387,
-          "width": 270,
-          "height": 20,
-          "size": 14,
+          "id": "19e6db21c192eb14",
+          "x": 728,
+          "y": 134,
+          "width": 239,
+          "height": 37,
+          "size": 29,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "c500dc803d3643cf",
-          "x": 296,
-          "y": 388,
-          "width": 222,
+          "id": "05bd43d448603886",
+          "x": 60,
+          "y": 55,
+          "width": 594,
+          "height": 45,
+          "size": 36,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "c90cc3fe364c12fd",
+          "x": 449,
+          "y": 293,
+          "width": 397,
           "height": 19,
           "size": 13,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "0455e39762ede2f3",
-          "x": 69,
-          "y": 202,
-          "width": 117,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
+          "id": "7620c045681ded44",
+          "x": 208,
+          "y": 118,
+          "width": 19,
+          "height": 228,
+          "size": 13,
+          "weight": 750,
+          "direction": "rotated"
         },
         {
-          "id": "83e17607274bb7ae",
-          "x": 65,
-          "y": 234,
-          "width": 124,
-          "height": 27,
-          "size": 20,
+          "id": "852f023c20ebc64e",
+          "x": 502,
+          "y": 247,
+          "width": 100,
+          "height": 31,
+          "size": 24,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "422c7d4d3cedc5f3",
-          "x": 1041,
-          "y": 333,
-          "width": 202,
-          "height": 29,
-          "size": 22,
+          "id": "5580a3b662902dc0",
+          "x": 737,
+          "y": 251,
+          "width": 221,
+          "height": 22,
+          "size": 16,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "1fffc6bab9e64352",
-          "x": 911,
-          "y": 24,
-          "width": 262,
+          "id": "a26ae5a34d3fceaf",
+          "x": 712,
+          "y": 83,
+          "width": 241,
+          "height": 39,
+          "size": 31,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "434851a2566626df",
+          "x": 477,
+          "y": 109,
+          "width": 181,
           "height": 26,
           "size": 19,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "684ecef8c87e48b5",
-          "x": 58,
-          "y": 142,
-          "width": 128,
-          "height": 30,
-          "size": 23,
+          "id": "0a4cb990764fe4cb",
+          "x": 412,
+          "y": 250,
+          "width": 20,
+          "height": 65,
+          "size": 14,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "0455e39762ede2f3",
+          "x": 332,
+          "y": 150,
+          "width": 140,
+          "height": 24,
+          "size": 17,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "04f9ea79dcafd5ac",
-          "x": 1147,
-          "y": 198,
-          "width": 160,
-          "height": 19,
-          "size": 13,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "3c337c57ee27773c",
-          "x": 55,
-          "y": 273,
-          "width": 135,
-          "height": 28,
-          "size": 21,
+          "id": "1912e094eb6b658f",
+          "x": 715,
+          "y": 13,
+          "width": 454,
+          "height": 38,
+          "size": 30,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "0a4cb990764fe4cb",
-          "x": 243,
-          "y": 331,
-          "width": 19,
-          "height": 62,
-          "size": 13,
+          "id": "ae770452e2aae52e",
+          "x": 1113,
+          "y": 128,
+          "width": 39,
+          "height": 159,
+          "size": 31,
           "weight": 750,
+          "direction": "upright"
+        },
+        {
+          "id": "253fb43941d96fed",
+          "x": 178,
+          "y": 138,
+          "width": 19,
+          "height": 158,
+          "size": 13,
+          "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "f6a7763427a72526",
-          "x": 527,
-          "y": 257,
-          "width": 60,
+          "id": "422c7d4d3cedc5f3",
+          "x": 88,
+          "y": 359,
+          "width": 258,
+          "height": 36,
+          "size": 28,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "7ba5bfeff3647cc0",
+          "x": 394,
+          "y": 382,
+          "width": 426,
+          "height": 20,
+          "size": 14,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "aa78cbc5b19f0923",
+          "x": 96,
+          "y": 22,
+          "width": 603,
+          "height": 21,
+          "size": 15,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "d0337994d6c7c7ae",
+          "x": 351,
+          "y": 117,
+          "width": 103,
           "height": 20,
           "size": 14,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "66318146d7191169",
-          "x": 1103,
-          "y": 128,
-          "width": 108,
+          "id": "33ec999399f3a496",
+          "x": 829,
+          "y": 380,
+          "width": 287,
+          "height": 24,
+          "size": 17,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "db5663f9dbf05b8a",
+          "x": 1071,
+          "y": 72,
+          "width": 223,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "73bad7c9440ec663",
+          "x": 338,
+          "y": 252,
+          "width": 19,
+          "height": 71,
+          "size": 13,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "e7423377d470d24c",
+          "x": 859,
+          "y": 283,
+          "width": 56,
           "height": 19,
           "size": 13,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "83e17607274bb7ae",
+          "x": 13,
+          "y": 309,
+          "width": 178,
+          "height": 37,
+          "size": 29,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "34a0e98e574e7440",
+          "x": 930,
+          "y": 292,
+          "width": 74,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "e22f35fc9da6fd55",
+          "x": 982,
+          "y": 88,
+          "width": 21,
+          "height": 79,
+          "size": 15,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "a6d12b95712594f2",
+          "x": 14,
+          "y": 193,
+          "width": 146,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "a96469af3d7e8361",
+          "x": 1163,
+          "y": 195,
+          "width": 98,
+          "height": 25,
+          "size": 18,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "f6a7763427a72526",
+          "x": 377,
+          "y": 247,
+          "width": 20,
+          "height": 60,
+          "size": 14,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "66318146d7191169",
+          "x": 1149,
+          "y": 299,
+          "width": 156,
+          "height": 26,
+          "size": 19,
           "weight": 750,
           "direction": "horizontal"
         }
