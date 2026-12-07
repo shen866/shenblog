@@ -19,17 +19,6 @@ description: "Claude Code 接入国产模型、工程化配置与高效使用指
 
 Anthropic Claude API 费用较高，生产环境推荐接入国产模型。编码能力与工程化效果已达到可用水平，成本却低一个数量级。
 
-### 模型推荐排序（2026-06）
-
-| 排名 | 模型 | 特点 | API 端点 |
-|------|------|------|----------|
-| 1 | **GLM-5.2** (智谱) | 编码能力最强，推理深度提升，适合大型工程 | `https://open.bigmodel.cn/api/paas/v4/` |
-| 2 | **Kimi K2.7** (月之暗面) | 长文本+推理增强，代码理解能力大幅提升 | `https://api.moonshot.cn/v1` |
-| 3 | **DeepSeek V4 Pro** | 数学/逻辑极强，性价比依然最高 | `https://api.deepseek.com/v1` |
-| 4 | **MiniMax M3** | 多模态+工具调用稳定，适合复杂 Agent 场景 | `https://api.minimax.chat/v1` |
-
-其他备选：Qwen3-Max、Baichuan5、Step-2。建议每个模型都重试 5 分钟自己的主力项目，看看哪个在自己代码库上表现最好。
-
 ### ccswitch 安装与配置
 
 推荐用 `ccswitch` 管理多个模型配置，一键切换。
