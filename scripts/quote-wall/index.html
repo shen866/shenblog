@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文字墙编辑器</title>
+<link rel="stylesheet" href="/wall.css">
+<style>
+  :root {
+    color-scheme: light;
+    font: 16px/1.5 system-ui, sans-serif;
+    color: #252038;
+    background: #f8f7fb;
+    --accent: #433394;
+    --muted: #5c536f;
+    --line: #e5deef;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { width: min(100% - 2rem, 88rem); margin: auto; padding-block: clamp(1.4rem, 4vw, 3.2rem); }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: clamp(1.65rem, 3vw, 2.35rem); letter-spacing: -.035em; margin-bottom: .35rem; }
+  h2 { font-size: 1.12rem; }
+  h3 { font-size: .85rem; color: var(--muted); font-weight: 650; margin-block: 0 .4rem; }
+  .description { color: var(--muted); font-size: .9rem; }
+  .workflow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin-block: 1.5rem; }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: .8rem; padding: clamp(.85rem, 2.2vw, 1.45rem); min-width: 0; }
+  .step.wide { grid-column: 1 / -1; }
+  .step-heading { display: flex; align-items: baseline; gap: .65rem; margin-bottom: .45rem; }
+  .step-number { display: inline-block; padding: .12rem .43rem; border-radius: .35rem; background: #efeaf8; color: var(--accent); font-size: .8rem; font-weight: 750; }
+  textarea, select, input, button { font: inherit; }
+  textarea, input, select { border: 1px solid #d7d0e5; border-radius: .4rem; background: #fff; }
+  textarea { display: block; width: 100%; resize: vertical; min-height: 8rem; padding: .7rem; margin-top: .85rem; font: .84rem/1.5 ui-monospace, monospace; color: inherit; }
+  textarea[readonly] { background: #faf8fd; }
+  button { cursor: pointer; color: white; background: var(--accent); border: 0; border-radius: .4rem; padding: .45rem .8rem; font-weight: 650; }
+  button:disabled { cursor: default; opacity: .48; }
+  button.secondary { color: #3c2e68; background: #eae4f5; }
+  :focus-visible { outline: 2px solid #6a50bd; outline-offset: 2px; }
+  .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-block: .8rem .2rem; }
+  #seed { width: 9.5rem; padding: .35rem .5rem; }
+  .notice { color: #4c3b7f; font-size: .88rem; overflow-wrap: anywhere; }
+  .notice:not(:empty) { margin-top: .5rem; }
+  .matches { display: grid; grid-template-columns: minmax(0, 1fr); gap: .35rem; padding-inline-start: 1.4rem; margin-bottom: 0; font-size: .88rem; }
+  .matches:empty { display: none; }
+  .matches li { padding-block: .35rem; border-top: 1px solid #ece7f3; overflow-wrap: anywhere; }
+  .matches li span, .matches select { margin-inline-start: .5rem; }
+  .matches select { max-width: calc(100% - .5rem); padding: .2rem; }
+  .problem { color: #962a40; }
+  .previews { display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 360px); gap: 1.25rem; margin-top: 1rem; }
+  .previews[hidden] { display: none; }
+  .previews article:first-child { grid-column: 1 / -1; }
+  .previews article { min-width: 0; }
+  .quote-wall-frame { border: 1px dashed #d7cee8; border-radius: .4rem; }
+  .measure { position: fixed; left: 0; top: 0; width: max-content; height: max-content; visibility: hidden; }
+  @media (max-width: 720px) {
+    .workflow, .previews { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+<main>
+  <header>
+    <h1>文字墙编辑器</h1>
+    <p class="description">为本站文章选摘录，试排后保存到仓库。</p>
+  </header>
+  <div class="workflow">
+    <section class="step" aria-labelledby="prompt-title">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">01</span><h2 id="prompt-title">在 AI Coding 工具里选句</h2></div>
+      <p class="description">打开 shenblog 项目，新建一个会话，把下面的提示词粘贴进去。</p>
+      <textarea id="prompt" readonly rows="7" aria-label="大模型选句提示词"></textarea>
+      <div class="actions"><button id="copy" type="button" disabled>复制提示词</button></div>
+      <p id="copy-status" class="notice" role="status"></p>
+    </section>
+    <section class="step" aria-labelledby="candidates-title">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">02</span><h2 id="candidates-title">粘贴候选摘录</h2></div>
+      <p class="description">复制工具返回的 JSON 数组，粘贴到这里。带 JSON 代码围栏也可以。</p>
+      <textarea id="entries" rows="7" aria-labelledby="candidates-title" placeholder='[{"text":"优先组合而非重复","kind":"principle","source":"content/blog/vue-project-code-guidelines.md"}]'></textarea>
+    </section>
+    <section class="step wide" aria-labelledby="match-title">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">03</span><h2 id="match-title">匹配原文</h2></div>
+      <p class="description">核对摘录是否出现在原文里。同一句出现在多篇文章时，可手动选择来源。</p>
+      <div class="actions"><button id="match" type="button" disabled>匹配原文</button></div>
+      <p id="match-status" class="notice" role="status"></p>
+      <ol id="matches" class="matches"></ol>
+    </section>
+    <section class="step wide" aria-labelledby="layout-title">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">04</span><h2 id="layout-title">试排并选用</h2></div>
+      <p class="description">匹配通过后，输入已有 Seed 或换一个随机 Seed。查看三种屏幕尺寸，选定后保存。</p>
+      <div class="actions">
+        <label>Seed <input id="seed" type="number" min="0" max="4294967295" step="1" inputmode="numeric" disabled></label>
+        <button id="try" type="button" class="secondary" disabled>用这个 Seed 试排</button>
+        <button id="random" type="button" class="secondary" disabled>换一个 Seed</button>
+        <button id="save" type="button" disabled>选用并保存</button>
+      </div>
+      <p id="status" class="notice" role="status"></p>
+      <div class="previews" id="previews" hidden>
+        <article><h3>桌面</h3><div class="quote-wall-frame" id="desktop"></div></article>
+        <article><h3>平板</h3><div class="quote-wall-frame" id="tablet"></div></article>
+        <article><h3>手机</h3><div class="quote-wall-frame" id="mobile"></div></article>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module" src="/editor.js"></script>
+</html>

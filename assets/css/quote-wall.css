@@ -1,0 +1,89 @@
+.quote-wall {
+  width: 100%;
+  margin-block: 0 clamp(2rem, 5vw, 4.5rem);
+  color: #35255c;
+}
+
+.dark .quote-wall { color: #e0d3fb; }
+
+.quote-wall-frame {
+  aspect-ratio: var(--wall-width) / var(--wall-height);
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+}
+
+.quote-wall-box {
+  position: absolute;
+  left: calc(var(--quote-x) * 1%);
+  top: calc(var(--quote-y) * 1%);
+  width: calc(var(--quote-w) * 1%);
+  height: calc(var(--quote-h) * 1%);
+  display: grid;
+  place-items: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.quote-wall-text {
+  white-space: nowrap;
+  font-family: system-ui, sans-serif;
+  font-size: calc(var(--quote-size) * 1cqw);
+  font-weight: var(--quote-weight);
+  line-height: 1.12;
+}
+
+[data-direction="upright"] > .quote-wall-text {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+[data-direction="rotated"] > .quote-wall-text {
+  position: absolute;
+  transform: rotate(90deg);
+}
+
+.quote-wall-box:is(:hover, :focus) { z-index: 2; }
+.quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #7350be; }
+.dark .quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #c3adff; }
+
+.quote-wall-tip {
+  --tip-width: min(18rem, 90cqw);
+  --tip-x: calc(var(--quote-x) * 1cqw);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: calc(clamp(0px, var(--tip-x), 100cqw - var(--tip-width)) - var(--tip-x));
+  width: var(--tip-width);
+  display: grid;
+  gap: .3rem;
+  padding: .75rem .9rem;
+  border-radius: .5rem;
+  background: #28213f;
+  color: #faf7ff;
+  font-size: .83rem;
+  line-height: 1.45;
+  white-space: normal;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.quote-wall-box[data-tip-above] > .quote-wall-tip { top: auto; bottom: calc(100% + 6px); }
+.quote-wall-box:is(:hover, :focus-visible) > .quote-wall-tip { visibility: visible; opacity: 1; }
+
+.quote-wall [data-layout] { display: none; }
+.quote-wall [data-layout="mobile"] { display: block; }
+@media (min-width: 650px) {
+  .quote-wall [data-layout="mobile"] { display: none; }
+  .quote-wall [data-layout="tablet"] { display: block; }
+}
+@media (min-width: 1050px) {
+  .quote-wall [data-layout="tablet"] { display: none; }
+  .quote-wall [data-layout="desktop"] { display: block; }
+}
+
+body:has(.quote-wall-home) #content {
+  max-width: min(90rem, 100%);
+}
+
+body:has(.quote-wall-home) .journal-intro { text-align: start; }

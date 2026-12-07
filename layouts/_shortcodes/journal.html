@@ -14,6 +14,7 @@
     <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
   {{- end }}
 {{- end }}
+{{ partial "quote-wall.html" . }}
 <div class="journal-columns">
   <section>
     <h2><a href="{{ "blog/" | relURL }}">最新文章</a></h2>
