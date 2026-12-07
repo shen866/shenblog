@@ -13,4 +13,7 @@ const notePosts = posts.filter((p) => p.url.startsWith('/notes/'))
   :lead="`共 ${notePosts.length} 条笔记，工具用法与速查备忘`"
 />
 
+[《动手学深度学习》中文版](https://zh.d2l.ai/)
+
+
 <PostList :posts="notePosts" />
