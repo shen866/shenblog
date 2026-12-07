@@ -13,13 +13,13 @@
         {{- range $index, $box := $layout.placements -}}
           {{- $entry := index $entries $box.id -}}
           {{- $tipID := printf "home-quote-%s-%d" $name $index -}}
-          {{- $style := printf "--quote-x:%.6f;--quote-y:%.6f;--quote-w:%.6f;--quote-h:%.6f;--quote-size:%.6f;--quote-weight:%v"
+          {{- $style := printf "--quote-x:%.6f;--quote-y:%.6f;--quote-w:%.6f;--quote-h:%.6f;--quote-size:%.6f;--quote-weight:%v;--quote-order:%d"
             (math.Div (mul 100.0 $box.x) $layout.width)
             (math.Div (mul 100.0 $box.y) $layout.height)
             (math.Div (mul 100.0 $box.width) $layout.width)
             (math.Div (mul 100.0 $box.height) $layout.height)
             (math.Div (mul 100.0 $box.size) $layout.width)
-            $box.weight -}}
+            $box.weight $index -}}
           <a class="quote-wall-box" href="{{ $entry.url }}" data-direction="{{ $box.direction }}"
             aria-describedby="{{ $tipID }}" style="{{ $style | safeCSS }}"
             {{- if gt (add $box.y (math.Div $box.height 2.0)) (mul $layout.height 0.52) }} data-tip-above{{ end }}>

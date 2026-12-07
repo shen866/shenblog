@@ -43,6 +43,17 @@
   transform: rotate(90deg);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .quote-wall-box:not(:focus-visible) > .quote-wall-text {
+    animation: quote-wall-enter 420ms ease-out min(calc(var(--quote-order) * 20ms), 480ms) backwards;
+  }
+
+  @keyframes quote-wall-enter {
+    from { opacity: 0; translate: 0 4px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+}
+
 .quote-wall-box:is(:hover, :focus) { z-index: 2; }
 .quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #7350be; }
 .dark .quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #c3adff; }
