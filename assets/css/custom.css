@@ -1,21 +1,28 @@
 .journal-intro {
-  background: linear-gradient(120deg, #111c3c, #312e81);
-  border-radius: 1rem;
-  color: white;
-  padding: clamp(1.5rem, 5vw, 3rem);
-  margin-block: 1.5rem 2rem;
+  display: grid;
+  align-items: center;
+  padding-block: clamp(2rem, 8vw, 5rem);
+  text-align: center;
 }
 
 .journal-intro p {
+  grid-area: 1 / 1;
   margin: 0;
-  color: #e0e7ff;
-}
-
-.journal-intro p:first-child {
-  color: white;
   font-size: clamp(1.5rem, 5vw, 2.5rem);
   font-weight: 700;
-  margin-bottom: .5rem;
+}
+
+.journal-intro p[data-phrase]:not(.is-current) {
+  visibility: hidden;
+}
+
+.journal-intro.is-typing .is-current {
+  color: transparent;
+}
+
+.journal-typing span {
+  border-inline-end: 2px solid #818cf8;
+  padding-inline-end: 3px;
 }
 
 .journal-columns {
