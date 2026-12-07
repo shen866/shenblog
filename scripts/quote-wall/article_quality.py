@@ -1,4 +1,4 @@
-"""Build and validate standalone article quality reviews for the local editor."""
+"""Cache and validate article quality reviews for published content."""
 
 import hashlib
 import json
@@ -23,14 +23,27 @@ def article_catalog(pages):
     return articles, revision
 
 
-def validate_review(payload, articles, revision):
+def reusable_reviews(saved, articles, revision):
+    if not saved:
+        return {}
+    return {
+        source: entry for entry in saved["entries"]
+        if (source := entry["source"]) in articles
+        and (entry["scores"] is not None or articles[source]["section"])
+        and (entry.get("digest") == articles[source]["digest"]
+             or ("digest" not in entry and saved["revision"] == revision))
+    }
+
+
+def validate_review(payload, articles, revision, previous=None):
     if payload.get("revision") != revision:
         raise ValueError("评分批次与当前文章不一致。请重新获取清单并复审变动内容。")
     entries = payload.get("entries")
-    if not isinstance(entries, list) or not entries:
-        raise ValueError("评分结果必须包含非空 entries 数组。")
+    if not isinstance(entries, list):
+        raise ValueError("评分结果必须包含 entries 数组。")
+    reusable = reusable_reviews(previous, articles, revision)
     reviews = {}
-    for index, entry in enumerate(entries, 1):
+    for index, entry in enumerate([*reusable.values(), *entries], 1):
         source = entry.get("source") if isinstance(entry, dict) else None
         if not isinstance(source, str) or source not in articles:
             raise ValueError(f"第 {index} 条的文章路径不在评审清单中。")
@@ -53,7 +66,7 @@ def validate_review(payload, articles, revision):
             raise ValueError(f"分项无效（准确性 0–40，其余各 0–20，均为整数）：{source}")
         reviews[source] = {
             "source": source, "title": page["title"], "url": page["url"],
-            "scores": scores, "total": total, "comment": comment.strip(),
+            "digest": page["digest"], "scores": scores, "total": total, "comment": comment.strip(),
         }
     missing = sorted(articles.keys() - reviews.keys())
     if missing:

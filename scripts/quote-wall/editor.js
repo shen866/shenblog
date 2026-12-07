@@ -93,6 +93,10 @@ void run(async () => {
   if (candidateError) {
     status.textContent = '请用 skill 修正候选后刷新页面。\n' + candidateError
   } else if (candidates.length) {
+    if (new URLSearchParams(location.search).get('trial') === '1') {
+      await trySeed(randomSeed())
+      return
+    }
     status.textContent = (saved ? '当前采用 Seed ' + saved.seed + '。' : '') + '已加载 ' + candidates.length + ' 条候选，可以试排。'
   } else {
     status.textContent = '请先用 $shenblog-quote-wall 准备候选，再刷新页面。'

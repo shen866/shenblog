@@ -1,0 +1,629 @@
+{
+  "revision": "7a6e1e1d24600b0a38fc559a90760b09b8c81a46d4f388f0901d3de42f4bbe02",
+  "entries": [
+    {
+      "source": "content/blog/ai-coding-ui-guidelines.md",
+      "title": "AI Coding：前端 UI 规范笔记",
+      "url": "/blog/ai-coding-ui-guidelines/",
+      "digest": "6fc9bcdfa1bcba7ff11ca34ec8997050ac77dc6a2f40dd224e753eae449c22c6",
+      "scores": {
+        "accuracy": 34,
+        "completeness": 19,
+        "clarity": 17,
+        "practicality": 20
+      },
+      "total": 90,
+      "comment": "Token、组件决策树和 Skill 分层给出了可直接采用的规则。把“每次都自动注入”限定到具体宿主和触发方式，再补一个有无 Skill 的实际对比。"
+    },
+    {
+      "source": "content/blog/ci-cd-practice.md",
+      "title": "从手动到自动化：前端项目 Commit 规范与 CI/CD 发布实践",
+      "url": "/blog/ci-cd-practice/",
+      "digest": "7370af94d8483602ec3d96638f64432b505da177a22bc3d24caea63a8fc1bff2",
+      "scores": {
+        "accuracy": 19,
+        "completeness": 18,
+        "clarity": 15,
+        "practicality": 16
+      },
+      "total": 68,
+      "comment": "覆盖从提交到发布的全链路。发布脚本生成的 release 提交会被本文的 hook 拦截，50 字限制也未生效，旧版 Automation Token 指引需更新。"
+    },
+    {
+      "source": "content/blog/cross_origin_guide.md",
+      "title": "跨域",
+      "url": "/blog/cross_origin_guide/",
+      "digest": "94ab0ffe5e9177c924c549f81c48d69c10f6815b8641aa38970c51ca7413711f",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 18,
+        "clarity": 16,
+        "practicality": 17
+      },
+      "total": 78,
+      "comment": "CORS、代理和 postMessage 的示例覆盖面广。应区分浏览器发出请求与脚本能否读取响应，旧式 window.name 的跨域保留行为需更正。"
+    },
+    {
+      "source": "content/blog/docker-compose-guide.md",
+      "title": "Docker 与 Docker Compose 实战指南",
+      "url": "/blog/docker-compose-guide/",
+      "digest": "1a9ca489f24923246f0fabddc612792d6f809dbd948e561d200eee775d8a4ff7",
+      "scores": {
+        "accuracy": 28,
+        "completeness": 18,
+        "clarity": 17,
+        "practicality": 18
+      },
+      "total": 81,
+      "comment": "多阶段构建、健康检查、备份和排障有实践价值。停止容器不会清空写入层，服务 env_file 不负责 Compose 文件插值，生产示例应写明变量来源。"
+    },
+    {
+      "source": "content/blog/genetator-iterator.md",
+      "title": "生成器和可迭代对象",
+      "url": "/blog/genetator-iterator/",
+      "digest": "b0f4a9616dcc6be60dabbd4e06fa85329b8212faac7d033b6f3ea08a9d312826",
+      "scores": {
+        "accuracy": 29,
+        "completeness": 18,
+        "clarity": 18,
+        "practicality": 19
+      },
+      "total": 84,
+      "comment": "同步与异步迭代的例子循序渐进。SSE 示例按网络分块切行，JSON 跨块时会解析失败，建议补事件缓冲与取消处理。"
+    },
+    {
+      "source": "content/blog/js-type-check.md",
+      "title": "js中判断数据类型的方法",
+      "url": "/blog/js-type-check/",
+      "digest": "a30d0c91ba60c219e5d9be6925b97e88a8c6dbc46b696cc26da691622b33f960",
+      "scores": {
+        "accuracy": 38,
+        "completeness": 19,
+        "clarity": 18,
+        "practicality": 19
+      },
+      "total": 94,
+      "comment": "类型选型表与 Node vm 示例补齐了跨 realm、数组识别和 Symbol.toStringTag 的边界。建议给 instanceof 增加一个自定义 Symbol.hasInstance 的最小示例。"
+    },
+    {
+      "source": "content/blog/nodejs-agent-architecture.md",
+      "title": "用 Node.js 从零构建一个 Agent 运行时：基于 aura-agent 的架构拆解",
+      "url": "/blog/nodejs-agent-architecture/",
+      "digest": "f0d5e3ab71dc0ac96409cce89c574762e53585bf2ee9221814a1e973eb7383fe",
+      "scores": {
+        "accuracy": 34,
+        "completeness": 18,
+        "clarity": 18,
+        "practicality": 18
+      },
+      "total": 88,
+      "comment": "工具注册、记忆和流式分层都有代码示例。Thread.trim 逐条删除旧消息时应按工具调用及其结果成组保留，并为读者标注源码版本。"
+    },
+    {
+      "source": "content/blog/npm-mcp-guide.md",
+      "title": "如何使用 npm 搭建一个 MCP 服务并接入 Claude Code",
+      "url": "/blog/npm-mcp-guide/",
+      "digest": "f43d1710efc5d15e35110205854ba3490295b3d513cb440acf6c40b4ae003640",
+      "scores": {
+        "accuracy": 23,
+        "completeness": 18,
+        "clarity": 16,
+        "practicality": 16
+      },
+      "total": 73,
+      "comment": "覆盖 TypeScript、工具定义、发布和客户端接入。Claude Code 的项目配置位置有误，握手测试缺少初始化完成通知，也未验证真正调用工具。"
+    },
+    {
+      "source": "content/blog/vue-diff.md",
+      "title": "Vue2和Vue3中diff算法对比",
+      "url": "/blog/vue-diff/",
+      "digest": "0f37e744e876fcc55d8c4ccda3f06a309f92b0a75d4eea32d557487dccf2af84",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 18,
+        "clarity": 17,
+        "practicality": 17
+      },
+      "total": 79,
+      "comment": "双端匹配和 Vue 3 的 LIS 示例直观。Vue 2 无 key 时有线性回退查找，不能统一写成 O(n)，静态树的对照也应补上 Vue 2 的缓存条件。"
+    },
+    {
+      "source": "content/blog/vue-engineering-patterns.md",
+      "title": "Vue 源码中的工程化设计：五个可复用的团队开发范式",
+      "url": "/blog/vue-engineering-patterns/",
+      "digest": "1d4b5650a6ff2966f4cc23b4f8fc5fa6d3a2f3616a1f4ac48ec8097cbee5a9e8",
+      "scores": {
+        "accuracy": 24,
+        "completeness": 18,
+        "clarity": 17,
+        "practicality": 18
+      },
+      "total": 77,
+      "comment": "Vite 的 import.meta.env 在构建时静态替换。发布章节还需要统一提交校验规则与脚本生成的 release 提交类型。"
+    },
+    {
+      "source": "content/blog/vue-project-code-guidelines.md",
+      "title": "Vue 项目代码与 UI 规范：从团队约定到可落地实践",
+      "url": "/blog/vue-project-code-guidelines/",
+      "digest": "67085c3872f4dc808039d6b6435c141718f03a58ac4666aae319694b5f1cc648",
+      "scores": {
+        "accuracy": 36,
+        "completeness": 19,
+        "clarity": 18,
+        "practicality": 20
+      },
+      "total": 93,
+      "comment": "组件、请求层、Token、布局和审查清单构成一套可用团队规范。建议标明行数限制等项目约定的例外，并补对应的自动检查或实际重构示例。"
+    },
+    {
+      "source": "content/blog/vue-questions.md",
+      "title": "关于vue的问题",
+      "url": "/blog/vue-questions/",
+      "digest": "50ec295c4f3989648e56a94f1ac8035bcd3611afffc7594eb4c78603836fa679",
+      "scores": {
+        "accuracy": 36,
+        "completeness": 5,
+        "clarity": 15,
+        "practicality": 7
+      },
+      "total": 63,
+      "comment": "基础与进阶两个栏目目前各有一个链接。建议把索引标题与实际范围对齐，并为两个问题各补一句答案摘要。"
+    },
+    {
+      "source": "content/blog/vue3-vdom-diff.md",
+      "title": "Vue3 虚拟 DOM 与 Diff 算法",
+      "url": "/blog/vue3-vdom-diff/",
+      "digest": "608915150722ca33fa84c4953e43925f14b2bc2461262f86c6f2901de96d597d",
+      "scores": {
+        "accuracy": 31,
+        "completeness": 18,
+        "clarity": 17,
+        "practicality": 19
+      },
+      "total": 85,
+      "comment": "从 patch 讲到组件更新、Fragment 和 Teleport，具备源码导读价值。按索引更新的无 key 路径有触发条件，建议区分编译标记和通用子节点路径。"
+    },
+    {
+      "source": "content/blog/vue3-vs-vue2.md",
+      "title": "vue3和vue2的区别",
+      "url": "/blog/vue3-vs-vue2/",
+      "digest": "d1216f5bd8bf2cd3d0b45affa3c15e5344625526fd81ce2b7968fb6e15a43225",
+      "scores": {
+        "accuracy": 20,
+        "completeness": 13,
+        "clarity": 13,
+        "practicality": 9
+      },
+      "total": 55,
+      "comment": "列出了响应式、编译和 API 迁移差异。Vue 2 setter 引用了未定义变量，Vue 3 Proxy 的 set trap 缺少成功返回值，部分说法也需区分 Options 与 Composition API。"
+    },
+    {
+      "source": "content/notes/ai/_index.md",
+      "title": "人工智能笔记序章",
+      "url": "/notes/ai/",
+      "digest": "2df5f69c00df2612a72d075878880d6447b49bb6e257e0fe5b39c1a475bc58c7",
+      "scores": null,
+      "total": null,
+      "comment": "人工智能系列的主题目录与延伸阅读入口，按纯导航章节处理。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/_index.md",
+      "title": "语言模型的实际应用",
+      "url": "/notes/ai/ai-applications/",
+      "digest": "d19757a5db9176a20502b2a8dbc07e00e3279d1ef9520c51abc35d043d863e27",
+      "scores": null,
+      "total": null,
+      "comment": "页面列举主题名称、覆盖的知识点和入口链接，按纯导航章节处理。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
+      "title": "Agent",
+      "url": "/notes/ai/ai-applications/ai-agent-loop/",
+      "digest": "68650f9ba8cbbe8c04578142c0ffad63d590f67450317d13057054fbb1dfefd3",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 12,
+        "clarity": 15,
+        "practicality": 13
+      },
+      "total": 67,
+      "comment": "记忆层和 ReAct 观察循环便于复习。工具调用三节是空标题，OTAC 缺出处，Agent 定义和向量式长期记忆也应注明适用范围。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-ai-products.md",
+      "title": "AI 产品概述",
+      "url": "/notes/ai/ai-applications/ai-ai-products/",
+      "digest": "fea4b9e9e334b6fd384c22397e690f6dbfa18343324315b2a4ba476ab0d181d9",
+      "scores": {
+        "accuracy": 26,
+        "completeness": 16,
+        "clarity": 15,
+        "practicality": 15
+      },
+      "total": 72,
+      "comment": "从产品界面到模型能力的拆解有案例。将分类、抽取和匹配统一为标签映射失之过宽，数据量与成本分档宜标成经验范围。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-extraction.md",
+      "title": "信息抽取",
+      "url": "/notes/ai/ai-applications/ai-extraction/",
+      "digest": "d360e5b556a9d94ec8ab27206db927b8c38ecdf3b8c8354962afc54a1a83da51",
+      "scores": {
+        "accuracy": 36,
+        "completeness": 19,
+        "clarity": 18,
+        "practicality": 20
+      },
+      "total": 93,
+      "comment": "从触发词、论元延伸到 BIO 约束、偏移对齐和入库校验。加一条包含多个事件的输入及完整标注输出，可让评估口径更易复用。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-matching.md",
+      "title": "匹配问题",
+      "url": "/notes/ai/ai-applications/ai-matching/",
+      "digest": "7bf09993053057d72815b696c9ea090a9084ed6411294d7321eb8212536f329b",
+      "scores": {
+        "accuracy": 28,
+        "completeness": 17,
+        "clarity": 16,
+        "practicality": 15
+      },
+      "total": 76,
+      "comment": "双塔召回与交叉编码器精排的取舍清楚。双塔未必共享权重，余弦相似度并不天然限制在 0 到 1，难负例一节只有标题。"
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-routing.md",
+      "title": "数据分流",
+      "url": "/notes/ai/ai-applications/ai-routing/",
+      "digest": "7604562f1b6a2adf6697cef5425a6d24b87e6f1107a4d6a1f107d6acd97676a7",
+      "scores": {
+        "accuracy": 38,
+        "completeness": 19,
+        "clarity": 18,
+        "practicality": 20
+      },
+      "total": 95,
+      "comment": "从标签定义、模型和置信度走到权限、复核、成本与实验口径。补一条具体路由记录和阈值选择过程，就能对照整条链验证。"
+    },
+    {
+      "source": "content/notes/ai/ai-foundations.md",
+      "title": "AI 概述",
+      "url": "/notes/ai/ai-foundations/",
+      "digest": "63941fa352668fdc59199b4e6df1d6d43b01336af82b241848abf346e00940ac",
+      "scores": {
+        "accuracy": 24,
+        "completeness": 14,
+        "clarity": 15,
+        "practicality": 11
+      },
+      "total": 64,
+      "comment": "AI、机器学习、深度学习的层级关系清楚。规则和数据的对比分法主要描述有监督学习，图灵机、图灵测试与 AI 学科起点也被压成了同一时间点。"
+    },
+    {
+      "source": "content/notes/ai/ai-language-models.md",
+      "title": "语言模型",
+      "url": "/notes/ai/ai-language-models/",
+      "digest": "862ea145ba99c2f885ea56ff1bcd2f9d08992ab713b90fefd58c7b5b2788d4a9",
+      "scores": {
+        "accuracy": 26,
+        "completeness": 15,
+        "clarity": 15,
+        "practicality": 15
+      },
+      "total": 71,
+      "comment": "从 N-gram、平滑一路过渡到 BERT，并给出了张量尺寸。注意力步骤应使用投影后的 Q、K、V，原始 BERT 的 15% 指被选中预测的位置。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/_index.md",
+      "title": "大语言模型",
+      "url": "/notes/ai/ai-llm/",
+      "digest": "bdafeff5145d2cc2dedbb17e29e47c6d5fbe425bb8f9f38f6420ed8406289757",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 15,
+        "clarity": 17,
+        "practicality": 13
+      },
+      "total": 72,
+      "comment": "章节串联和八点速查便于复习。“只换 mask”忽略训练目标与权重变化，“BERT 不能生成”和“能力有阈值”也需保留适用范围。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-api.md",
+      "title": "API 调用",
+      "url": "/notes/ai/ai-llm/ai-api/",
+      "digest": "b9788433009f3942fd71d3ff60607dbee51949ed4060929bddbdea15bf244f38",
+      "scores": {
+        "accuracy": 25,
+        "completeness": 17,
+        "clarity": 16,
+        "practicality": 16
+      },
+      "total": 74,
+      "comment": "三条落地路径和断路器状态便于选型。兼容 API 的默认值、思考字段、价格和首字时间应分平台注明版本或验证条件，生产失败处理应明确跳过 401 盲目重试。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-architectures.md",
+      "title": "三种架构范式",
+      "url": "/notes/ai/ai-llm/ai-architectures/",
+      "digest": "4b96dff406a80b788090d017997c79f70e4c934e2ece09cadd359ebf8ae178b5",
+      "scores": {
+        "accuracy": 28,
+        "completeness": 16,
+        "clarity": 16,
+        "practicality": 15
+      },
+      "total": 75,
+      "comment": "对比表覆盖掩码、训练目标、代表模型和场景。短板一行应把生成和理解的绝对结论改为典型用法，并解释交叉注意力如何连接编码输出与解码器。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-bert-generation.md",
+      "title": "BERT 为什么不适合生成",
+      "url": "/notes/ai/ai-llm/ai-bert-generation/",
+      "digest": "9fba7e5659f763d84ea8ff6d4bce3d077cc364dbfe7d50c35ca2027a0a23cf3f",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 17,
+        "clarity": 17,
+        "practicality": 16
+      },
+      "total": 77,
+      "comment": "把 MLM、因果掩码和生成循环保存在同一个解释中，KV Cache 部分有帮助。单换掩码不等于得到生成模型，缓存公式应注明算的是元素数并补每元素字节数。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-generation.md",
+      "title": "语言模型怎么做文本生成",
+      "url": "/notes/ai/ai-llm/ai-generation/",
+      "digest": "6c7ad611b07b0f3e0e1afcf939959ff895ce067609addfddb15fb6aa5ab57146",
+      "scores": {
+        "accuracy": 31,
+        "completeness": 14,
+        "clarity": 16,
+        "practicality": 15
+      },
+      "total": 76,
+      "comment": "生成循环、EOS 和停止上限讲得直观。比较表应补上温度、top-k 与 top-p 的计算或同一组 logits 的小例子，参数建议注明依赖模型和任务。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-scaling.md",
+      "title": "大模型的规模与效果",
+      "url": "/notes/ai/ai-llm/ai-scaling/",
+      "digest": "96ff7685dbf05f7868ef3516b5edf5ee41d12c62f06f0f92620253469cc2861a",
+      "scores": {
+        "accuracy": 21,
+        "completeness": 16,
+        "clarity": 14,
+        "practicality": 13
+      },
+      "total": 64,
+      "comment": "串联了 Scaling Law、ICL 和 CoT。固定参数量的涌现门槛与 GPT-4 规模缺可追溯的口径，CoT 对比数字需要回到各自的实验设置。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-sft/_index.md",
+      "title": "SFT：从续写器到问答助手",
+      "url": "/notes/ai/ai-llm/ai-sft/",
+      "digest": "454e2e96157b1cc10e78c66a1243d1cdd2e66fbc8538067487264f4cbb73a291",
+      "scores": {
+        "accuracy": 28,
+        "completeness": 18,
+        "clarity": 17,
+        "practicality": 16
+      },
+      "total": 79,
+      "comment": "用聊天模板、答案区 loss mask 和停止行为解释 SFT，适合入门。“同一套权重”应改为同架构、微调后权重，答案区 mask 和知识边界也应作为条件说明。"
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-sft/ai-training-stages.md",
+      "title": "大模型的三个阶段",
+      "url": "/notes/ai/ai-llm/ai-sft/ai-training-stages/",
+      "digest": "cce4812212d0c6bdebd014a8fc6744cc6616cff0371f611623ea965bf97bb6c5",
+      "scores": {
+        "accuracy": 30,
+        "completeness": 17,
+        "clarity": 16,
+        "practicality": 16
+      },
+      "total": 79,
+      "comment": "用数据、目标与产出区分预训练、SFT 和偏好优化。标题把对齐等同于 RL，与正文 DPO 有冲突，LoRA 节省量也受模型及配置影响。"
+    },
+    {
+      "source": "content/notes/ai/ai-machine-learning.md",
+      "title": "机器学习",
+      "url": "/notes/ai/ai-machine-learning/",
+      "digest": "b0d59c87437d85b75101431f7dd7a72a16a0be5017b18ed6ea2cb1f1ab090407",
+      "scores": {
+        "accuracy": 34,
+        "completeness": 16,
+        "clarity": 16,
+        "practicality": 15
+      },
+      "total": 81,
+      "comment": "数据、模型、目标函数和优化算法的框架适合入门。可用一个例子补齐验证集、超参数选择和最终测试，说明独立同分布是常见假设。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/_index.md",
+      "title": "深度学习",
+      "url": "/notes/ai/ai-training/",
+      "digest": "b314c1eb32fc63300351307d67430d3ba423cf7cfa06782cc95c3c05c07eb184",
+      "scores": {
+        "accuracy": 21,
+        "completeness": 15,
+        "clarity": 15,
+        "practicality": 13
+      },
+      "total": 64,
+      "comment": "章节覆盖从数据划分到 F1。交叉熵应明确真实标签和预测概率的下标，均方误差应写出平均项，并保留测试集用于最终评估的边界。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/_index.md",
+      "title": "深度学习组件",
+      "url": "/notes/ai/ai-training/ai-components/",
+      "digest": "a072805f5c1da6606eaca56511d02e33369579aa586dd63a52c8d6d2d4bb9b17",
+      "scores": {
+        "accuracy": 28,
+        "completeness": 12,
+        "clarity": 15,
+        "practicality": 12
+      },
+      "total": 67,
+      "comment": "卷积的局部感受野和参数共享解释明确，Dropout 已有一句训练阶段的定义。建议把归一化一节从防止数值过大扩展为统计维度与训练、推理行为的区别。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-adam.md",
+      "title": "Adam优化器",
+      "url": "/notes/ai/ai-training/ai-components/ai-adam/",
+      "digest": "914778d00dbeda714d93ccc527d66f0ccaa7fb6c509319573fedff7284f653df",
+      "scores": {
+        "accuracy": 20,
+        "completeness": 16,
+        "clarity": 16,
+        "practicality": 13
+      },
+      "total": 65,
+      "comment": "二阶矩的偏差修正分母应为 1−β₂ᵗ，最终更新应使用修正后的一阶矩和二阶矩。PyTorch 片段还需要定义输入、目标和 loss 才能运行。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-cnn.md",
+      "title": "CNN",
+      "url": "/notes/ai/ai-training/ai-components/ai-cnn/",
+      "digest": "e07e5cb40986d63653f5c7dc75131879d8548035dd6d74def425726516f1d748",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 10,
+        "clarity": 14,
+        "practicality": 10
+      },
+      "total": 61,
+      "comment": "图像与文本示意有帮助。“p=k/2 等长”缺 stride、dilation 和卷积核奇偶条件，可加一组具体输入输出尺寸。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
+      "title": "Embedding",
+      "url": "/notes/ai/ai-training/ai-components/ai-embedding/",
+      "digest": "12c7fd5b696902cd93bcc729bb88fce485c4bb34ae323ec26cbf83e877f2f6b4",
+      "scores": {
+        "accuracy": 33,
+        "completeness": 11,
+        "clarity": 15,
+        "practicality": 9
+      },
+      "total": 68,
+      "comment": "查表与 One-Hot 对比容易理解。可补矩阵形状和索引例子，说明语义邻近取决于训练目标。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-lstm.md",
+      "title": "LSTM 长短期记忆",
+      "url": "/notes/ai/ai-training/ai-components/ai-lstm/",
+      "digest": "b12d59608c64636c709281379a34609140dffb0e66ff0f3e5d60c3507749a0a7",
+      "scores": {
+        "accuracy": 32,
+        "completeness": 14,
+        "clarity": 15,
+        "practicality": 13
+      },
+      "total": 74,
+      "comment": "三道门与细胞状态有完整方程。可明确 sigmoid、逐元素乘法和维度，并区分梯度变小与早期信息被遗忘。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
+      "title": "BatchNorm 和 LayerNorm",
+      "url": "/notes/ai/ai-training/ai-components/ai-normalization/",
+      "digest": "774ab4b4455f68f8d3c828dbc4cf008ef35d4659dc88cc1c2c72c46b03312956",
+      "scores": {
+        "accuracy": 33,
+        "completeness": 12,
+        "clarity": 16,
+        "practicality": 12
+      },
+      "total": 73,
+      "comment": "卷积 BatchNorm 与 Transformer LayerNorm 的统计维度对照清楚。需补 BatchNorm 训练和推理的统计量差异，最好给出一个张量形状。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
+      "title": "RNN",
+      "url": "/notes/ai/ai-training/ai-components/ai-rnn/",
+      "digest": "bd9c78e76ae510040c1e57f7f04e7c3edbc7067198c2dc5d86c8856de4ffcca3",
+      "scores": {
+        "accuracy": 26,
+        "completeness": 10,
+        "clarity": 14,
+        "practicality": 10
+      },
+      "total": 60,
+      "comment": "递推公式说明了隐状态如何传递。CNN “无法处理长距离依赖”的前提过强，需限定单层和有限感受野，再补 RNN 的梯度限制。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
+      "title": "深度学习数学基础",
+      "url": "/notes/ai/ai-training/ai-deep-learning-math/",
+      "digest": "6617b353c782d503d9ef6be55cfb199cba0d83b338881e2de286c684883bea1c",
+      "scores": {
+        "accuracy": 30,
+        "completeness": 14,
+        "clarity": 15,
+        "practicality": 14
+      },
+      "total": 73,
+      "comment": "内积和 NumPy 示例易跟读。向量可以按行或列表示，梯度是各坐标偏导构成的向量，矩阵维度公式开头的美元符转义应修正。"
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-neural-networks.md",
+      "title": "神经网络",
+      "url": "/notes/ai/ai-training/ai-neural-networks/",
+      "digest": "afae306ce9b200a6a225f033db0c48e519a78197a0213b653da43a259775aaf4",
+      "scores": {
+        "accuracy": 27,
+        "completeness": 14,
+        "clarity": 15,
+        "practicality": 13
+      },
+      "total": 69,
+      "comment": "全连接形状和优化器速览有用。浅层网络也能学习特征，余弦退火的重启取决于调度器变体。"
+    },
+    {
+      "source": "content/notes/engineering/_index.md",
+      "title": "工程化笔记序章",
+      "url": "/notes/engineering/",
+      "digest": "5f13eefd0ddd1bf24ddd56e0f8eb115ad944c8822137fb5339849f288398320a",
+      "scores": null,
+      "total": null,
+      "comment": "工程化系列的序章说明和入口，按纯导航章节处理。"
+    },
+    {
+      "source": "content/notes/engineering/claude-code-guide.md",
+      "title": "Claude Code 实战笔记",
+      "url": "/notes/engineering/claude-code-guide/",
+      "digest": "1d6ae87c5826f9b5748005374147cef1c0cd5d8141cad624b18b9de80ce948e1",
+      "scores": {
+        "accuracy": 17,
+        "completeness": 17,
+        "clarity": 15,
+        "practicality": 10
+      },
+      "total": 59,
+      "comment": "全局和项目级指令有实际模板，手工配置字段及协议说明需校对。排障段建议删除整个用户配置目录，应换成可恢复、针对故障范围的做法。"
+    },
+    {
+      "source": "content/notes/tools/_index.md",
+      "title": "工具笔记序章",
+      "url": "/notes/tools/",
+      "digest": "df7ae8e251860bb4dc4c752603273c7b1c44af7aaa9d0fcff0444548ab2b8b9b",
+      "scores": null,
+      "total": null,
+      "comment": "工具笔记的用途说明和速查入口，按纯导航章节处理。"
+    },
+    {
+      "source": "content/notes/tools/agent-browser-skill.md",
+      "title": "agent-browser Skill 速查",
+      "url": "/notes/tools/agent-browser-skill/",
+      "digest": "cbb4dec7a9ded0d7e4e725c4cd2e6bc6c7ba92bb70af08f5c651b54c3a3f66c4",
+      "scores": {
+        "accuracy": 19,
+        "completeness": 9,
+        "clarity": 15,
+        "practicality": 9
+      },
+      "total": 52,
+      "comment": "笔记的 browser_* 命令与 Vercel agent-browser 官方 skill 的 CLI 入口不同。请先标明工具实现与版本，再补一条可独立验证的打开页面、读取快照和截图示例。"
+    }
+  ]
+}

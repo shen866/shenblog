@@ -22,12 +22,12 @@ hugo server
 
 ## 文字墙
 
-在 shenblog 项目的 Codex 会话中使用 [$shenblog-quote-wall](.agents/skills/shenblog-quote-wall/SKILL.md) 完成文章评分与选句。Skill 将评分写入 `data/articleQuality.json`，将已校验的摘录写入本地候选 `data/quoteWallCandidates.json`。
+在 shenblog 项目的 Codex 会话中使用 [$shenblog-quote-wall](.agents/skills/shenblog-quote-wall/SKILL.md) 重排文字墙。Skill 只给新增或变动的文章评分，将结果写入 `data/articleQuality.json`，更新本地候选 `data/quoteWallCandidates.json`，并打开浏览器试排。需要 Python 3.9+ 和 Hugo Extended。
 
-在站点预览之外，用另一个终端启动编辑器。需要 Python 3.9+，并确保 Hugo Extended 在 PATH 上。
+也可直接打开已有候选进行试排，运行：
 
 ```sh
-python3 scripts/quote-wall/serve.py
+python3 scripts/quote-wall/prepare.py open-preview
 ```
 
-打开或刷新 [本地文字墙试排页](http://127.0.0.1:1314/)，输入或随机尝试 Seed，确认三个宽度的预览，再点「选用并保存」。将生成的 `data/quoteWall.json` 随文字墙更新一并提交。站点使用已选用的排版。
+在[本地文字墙试排页](http://127.0.0.1:1314/)可以继续输入或随机尝试 Seed。确认三个宽度的预览后点击「选用并保存」。将生成的 `data/quoteWall.json` 随文字墙更新一并提交。站点使用已选用的排版。

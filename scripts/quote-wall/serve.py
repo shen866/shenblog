@@ -53,9 +53,9 @@ def published_pages(hugo):
         yield row, source.read_text(encoding="utf-8")
 
 
-def read_sources(hugo):
+def quote_sources(pages):
     sources = {}
-    for row, raw in published_pages(hugo):
+    for row, raw in pages:
         path = row["path"]
         front = re.match(r"^---\r?\n(.*?)\r?\n---\s*\n", raw, flags=re.S)
         metadata = front[1] if front else ""
@@ -80,6 +80,13 @@ def read_sources(hugo):
 def validate_candidates(entries, sources):
     if not isinstance(entries, list) or not 1 <= len(entries) <= 80:
         raise ValueError("请输入 1 至 80 条候选。")
+    accepted, errors = match_candidates(entries, sources)
+    if errors:
+        raise ValueError("\n".join(errors))
+    return accepted
+
+
+def match_candidates(entries, sources):
     errors = []
     accepted = []
     seen = set()
@@ -107,8 +114,6 @@ def validate_candidates(entries, sources):
         identifier = hashlib.sha256((source + "\n" + needle).encode()).hexdigest()[:16]
         selected = {key: value for key, value in page.items() if key != "search"}
         accepted.append({**selected, "id": identifier, "text": text, "kind": kind})
-    if errors:
-        raise ValueError("\n".join(errors))
     accepted.sort(key=lambda item: (item["source"], item["id"]))
     accepted.sort(key=lambda item: item["date"], reverse=True)
     rank = 0
@@ -116,7 +121,7 @@ def validate_candidates(entries, sources):
         if index and item["date"] != accepted[index - 1]["date"]:
             rank = index
         item["weight"] = round(2 - rank / max(len(accepted) - 1, 1), 6)
-    return accepted
+    return accepted, errors
 
 
 def read_json(path):
@@ -130,7 +135,7 @@ def preview_candidates(hugo, saved):
     entries = read_json(DRAFT)
     if entries is None and saved:
         entries = saved["candidates"]
-    return [] if entries is None else validate_candidates(entries, read_sources(hugo))
+    return [] if entries is None else validate_candidates(entries, quote_sources(published_pages(hugo)))
 
 
 def validate_layout(payload, candidates):
@@ -212,10 +217,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.allowed_host():
             return self.json_reply(403, {"error": "请通过 127.0.0.1 访问。"})
-        if self.path in FILES:
-            path, content_type = FILES[self.path]
+        route = urlsplit(self.path).path
+        if route in FILES:
+            path, content_type = FILES[route]
             return self.reply(200, path.read_bytes(), content_type)
-        if self.path == "/api/state":
+        if route == "/api/state":
             try:
                 saved = read_json(DATA)
             except (ValueError, OSError, subprocess.CalledProcessError) as error:
