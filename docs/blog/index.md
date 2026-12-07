@@ -13,4 +13,4 @@ const blogPosts = posts.filter((p) => p.url.startsWith('/blog/'))
   :lead="`共 ${blogPosts.length} 篇文章`"
 />
 
-<PostList :posts="blogPosts" />
+<PostList compact :posts="blogPosts" />

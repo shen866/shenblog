@@ -27,5 +27,5 @@ for (const post of notePosts) {
 <section v-for="[category, notes] in groups" :key="category">
   <h2>{{ category }}（{{ notes.length }}）</h2>
   <p v-if="intros[category]"><a :href="intros[category]">{{ category }}笔记序章与目录</a></p>
-  <PostList :posts="notes" />
+  <PostList compact :posts="notes" />
 </section>
