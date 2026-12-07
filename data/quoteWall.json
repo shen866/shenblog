@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "seed": 2620366406,
+  "seed": 944674154,
   "candidates": [
     {
       "source": "content/notes/ai/ai-applications/ai-ai-products.md",
@@ -14,14 +14,14 @@
       "weight": 2.0
     },
     {
-      "source": "content/notes/ai/ai-applications/ai-extraction.md",
-      "title": "信息抽取",
-      "url": "/notes/ai/ai-applications/ai-extraction/",
+      "source": "content/notes/ai/ai-applications/ai-ai-products.md",
+      "title": "AI 产品概述",
+      "url": "/notes/ai/ai-applications/ai-ai-products/",
       "date": "2026-12-07",
       "description": "",
-      "id": "98463007d236d818",
-      "text": "命名实体识别（NER）",
-      "kind": "term",
+      "id": "eb06ec0a6510c5c4",
+      "text": "同一批样本、同一套指标，方案之间才可比",
+      "kind": "principle",
       "weight": 2.0
     },
     {
@@ -30,9 +30,20 @@
       "url": "/notes/ai/ai-applications/ai-extraction/",
       "date": "2026-12-07",
       "description": "",
-      "id": "f9e47ffa15c91b5b",
-      "text": "事件 F1　严格匹配要求类型、触发词及全部论元均正确，用于衡量完整记录的质量。",
-      "kind": "conclusion",
+      "id": "5c2cdf8b4db958b0",
+      "text": "严格执行 BIO 规则需要在解码时屏蔽非法转移。",
+      "kind": "principle",
+      "weight": 2.0
+    },
+    {
+      "source": "content/notes/ai/ai-applications/ai-extraction.md",
+      "title": "信息抽取",
+      "url": "/notes/ai/ai-applications/ai-extraction/",
+      "date": "2026-12-07",
+      "description": "",
+      "id": "98463007d236d818",
+      "text": "命名实体识别（NER）",
+      "kind": "term",
       "weight": 2.0
     },
     {
@@ -63,9 +74,9 @@
       "url": "/notes/ai/ai-applications/ai-routing/",
       "date": "2026-12-07",
       "description": "",
-      "id": "8e09699618b38b2d",
-      "text": "Macro-F1 对各类别的 F1 等权平均。",
-      "kind": "conclusion",
+      "id": "1912e094eb6b658f",
+      "text": "模型自报的置信度需要单独验证。",
+      "kind": "principle",
       "weight": 2.0
     },
     {
@@ -74,9 +85,9 @@
       "url": "/notes/ai/ai-applications/ai-routing/",
       "date": "2026-12-07",
       "description": "",
-      "id": "af39e7aa08e423bb",
-      "text": "按误推、漏推和复核成本设定阈值。",
-      "kind": "principle",
+      "id": "8e09699618b38b2d",
+      "text": "Macro-F1 对各类别的 F1 等权平均。",
+      "kind": "conclusion",
       "weight": 2.0
     },
     {
@@ -195,9 +206,9 @@
       "url": "/notes/ai/ai-llm/ai-sft/",
       "date": "2026-12-07",
       "description": "",
-      "id": "67bfbba8b01efeba",
-      "text": "为什么 SFT 不能替代预训练？",
-      "kind": "question",
+      "id": "045c84dac362ea97",
+      "text": "灾难性遗忘",
+      "kind": "term",
       "weight": 2.0
     },
     {
@@ -206,9 +217,20 @@
       "url": "/notes/ai/ai-llm/ai-sft/",
       "date": "2026-12-07",
       "description": "",
-      "id": "6ce949f0b3b36b12",
-      "text": "SFT 做什么：改数据，不改结构",
-      "kind": "conclusion",
+      "id": "67bfbba8b01efeba",
+      "text": "为什么 SFT 不能替代预训练？",
+      "kind": "question",
+      "weight": 2.0
+    },
+    {
+      "source": "content/notes/ai/ai-llm/ai-sft/ai-training-stages.md",
+      "title": "大模型的三个阶段",
+      "url": "/notes/ai/ai-llm/ai-sft/ai-training-stages/",
+      "date": "2026-12-07",
+      "description": "",
+      "id": "456ff8d2bc6f19f1",
+      "text": "LoRA（Low-Rank Adaptation，低秩适配）",
+      "kind": "term",
       "weight": 2.0
     },
     {
@@ -219,17 +241,6 @@
       "description": "",
       "id": "833c39e0cfd5269f",
       "text": "DPO（Direct Preference Optimization，直接偏好优化）",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-sft/ai-training-stages.md",
-      "title": "大模型的三个阶段",
-      "url": "/notes/ai/ai-llm/ai-sft/ai-training-stages/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "d831d5aa3fe0c7fa",
-      "text": "参数高效微调 PEFT",
       "kind": "term",
       "weight": 2.0
     },
@@ -261,8 +272,8 @@
       "url": "/notes/ai/ai-training/ai-components/ai-lstm/",
       "date": "2026-12-07",
       "description": "",
-      "id": "0c6707e1b1332aba",
-      "text": "梯度消失",
+      "id": "0455e39762ede2f3",
+      "text": "LSTM 长短期记忆",
       "kind": "term",
       "weight": 2.0
     },
@@ -278,26 +289,15 @@
       "weight": 2.0
     },
     {
-      "source": "content/notes/ai/ai-training/ai-components/ai-transformer.md",
-      "title": "Transformer",
-      "url": "/notes/ai/ai-training/ai-components/ai-transformer/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "399c773e59cf34b3",
-      "text": "多头自注意力机制",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
       "source": "content/notes/ai/ai-language-models.md",
       "title": "语言模型",
       "url": "/notes/ai/ai-language-models/",
       "date": "2026-09-16",
       "description": "",
-      "id": "930b2a7646b0dca3",
-      "text": "FFN(x) = GELU(xW_1 + b_1)W_2 + b_2",
-      "kind": "formula",
-      "weight": 1.670886
+      "id": "a26ae5a34d3fceaf",
+      "text": "Kneser-Ney 平滑",
+      "kind": "term",
+      "weight": 1.638889
     },
     {
       "source": "content/notes/ai/ai-language-models.md",
@@ -308,18 +308,7 @@
       "id": "dd558ee7cde51d98",
       "text": "N-gram 语言模型",
       "kind": "term",
-      "weight": 1.670886
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-text-classification.md",
-      "title": "文本 P 分类问题实操笔记",
-      "url": "/notes/ai/ai-training/ai-text-classification/",
-      "date": "2026-09-02",
-      "description": "",
-      "id": "ab3363695e0d153d",
-      "text": "文本 P 分类问题",
-      "kind": "term",
-      "weight": 1.64557
+      "weight": 1.638889
     },
     {
       "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
@@ -330,7 +319,7 @@
       "id": "198a79654362236a",
       "text": "Agent = 模型 + 记忆 + 工具 + 规划 + 循环",
       "kind": "conclusion",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
@@ -341,7 +330,7 @@
       "id": "73bad7c9440ec663",
       "text": "ReAct 循环",
       "kind": "term",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-cnn.md",
@@ -352,18 +341,7 @@
       "id": "83e17607274bb7ae",
       "text": "文本上的卷积",
       "kind": "term",
-      "weight": 1.632911
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-dropout.md",
-      "title": "Dropout",
-      "url": "/notes/ai/ai-training/ai-components/ai-dropout/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "9a7c74b001a15e85",
-      "text": "Dropout",
-      "kind": "term",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
@@ -374,7 +352,7 @@
       "id": "684ecef8c87e48b5",
       "text": "BatchNorm",
       "kind": "term",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
@@ -385,7 +363,7 @@
       "id": "a96469af3d7e8361",
       "text": "LayerNorm",
       "kind": "term",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
@@ -396,7 +374,7 @@
       "id": "b801171aae5ecbb8",
       "text": "为什么需要 RNN",
       "kind": "question",
-      "weight": 1.632911
+      "weight": 1.611111
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
@@ -407,7 +385,7 @@
       "id": "1fffc6bab9e64352",
       "text": "Embedding 本质是一张查找表",
       "kind": "conclusion",
-      "weight": 1.544304
+      "weight": 1.527778
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
@@ -418,7 +396,7 @@
       "id": "3c337c57ee27773c",
       "text": "One-Hot 编码",
       "kind": "term",
-      "weight": 1.544304
+      "weight": 1.527778
     },
     {
       "source": "content/notes/ai/ai-training/_index.md",
@@ -426,10 +404,10 @@
       "url": "/notes/ai/ai-training/",
       "date": "2026-08-25",
       "description": "",
-      "id": "26b0c20b3e742f70",
-      "text": "反向传播：用链式法则从损失开始逐层向前计算梯度",
-      "kind": "conclusion",
-      "weight": 1.518987
+      "id": "bf405dbd0f5f7738",
+      "text": "过拟合",
+      "kind": "term",
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-training/_index.md",
@@ -437,10 +415,10 @@
       "url": "/notes/ai/ai-training/",
       "date": "2026-08-25",
       "description": "",
-      "id": "cce04f76d0b09b83",
-      "text": "F1 分数：$F1 = 2 \\times (Precision \\times Recall) / (Precision + Recall)$",
-      "kind": "formula",
-      "weight": 1.518987
+      "id": "f6a7763427a72526",
+      "text": "交叉验证",
+      "kind": "term",
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-training/ai-components/ai-adam.md",
@@ -451,7 +429,7 @@
       "id": "786f4a1ad2b5da62",
       "text": "Adam优化器",
       "kind": "term",
-      "weight": 1.518987
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
@@ -462,7 +440,7 @@
       "id": "01b1495eaadeb7a8",
       "text": "内积（点积）：对应位置相乘再相加，结果是一个标量",
       "kind": "conclusion",
-      "weight": 1.518987
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-training/ai-deep-learning-math.md",
@@ -473,18 +451,7 @@
       "id": "7c02d8120886e0c5",
       "text": "向量夹角的余弦值可以衡量两个向量方向的相似程度",
       "kind": "conclusion",
-      "weight": 1.518987
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-neural-networks.md",
-      "title": "神经网络",
-      "url": "/notes/ai/ai-training/ai-neural-networks/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "2b786f27c204a896",
-      "text": "余弦退火：按余弦曲线平滑衰减，周期性，末尾可自动重启",
-      "kind": "conclusion",
-      "weight": 1.518987
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-training/ai-neural-networks.md",
@@ -495,7 +462,18 @@
       "id": "33ec999399f3a496",
       "text": "小批量梯度下降（Mini-batch SGD）",
       "kind": "term",
-      "weight": 1.518987
+      "weight": 1.5
+    },
+    {
+      "source": "content/notes/ai/ai-training/ai-neural-networks.md",
+      "title": "神经网络",
+      "url": "/notes/ai/ai-training/ai-neural-networks/",
+      "date": "2026-08-25",
+      "description": "",
+      "id": "7620c045681ded44",
+      "text": "全连接层（Fully Connected Layer）",
+      "kind": "term",
+      "weight": 1.5
     },
     {
       "source": "content/notes/ai/ai-foundations.md",
@@ -506,18 +484,7 @@
       "id": "04f9ea79dcafd5ac",
       "text": "机器学习是人工智能的子集",
       "kind": "conclusion",
-      "weight": 1.43038
-    },
-    {
-      "source": "content/notes/ai/ai-machine-learning.md",
-      "title": "机器学习",
-      "url": "/notes/ai/ai-machine-learning/",
-      "date": "2026-08-15",
-      "description": "",
-      "id": "3d9e8b044b636033",
-      "text": "什么是有监督学习：用带有正确答案的数据训练模型",
-      "kind": "conclusion",
-      "weight": 1.417722
+      "weight": 1.402778
     },
     {
       "source": "content/notes/ai/ai-machine-learning.md",
@@ -528,7 +495,18 @@
       "id": "422c7d4d3cedc5f3",
       "text": "PCA（主成分分析）",
       "kind": "term",
-      "weight": 1.417722
+      "weight": 1.388889
+    },
+    {
+      "source": "content/notes/ai/ai-machine-learning.md",
+      "title": "机器学习",
+      "url": "/notes/ai/ai-machine-learning/",
+      "date": "2026-08-15",
+      "description": "",
+      "id": "837486bdd6b55c2f",
+      "text": "有监督学习：用带有正确答案的数据训练模型",
+      "kind": "conclusion",
+      "weight": 1.388889
     },
     {
       "source": "content/blog/npm-mcp-guide.md",
@@ -536,10 +514,10 @@
       "url": "/blog/npm-mcp-guide/",
       "date": "2026-07-02",
       "description": "视觉处理 MCP 项目实战经验总结。从零开始用 npm + TypeScript 构建一个 MCP（Model Context Protocol）服务，发布到 npm，并在 Claude Code / Claude Desktop 中调用它。",
-      "id": "53e421a1b5a011b9",
-      "text": "不同 LLM API 的请求格式不同。用 Strategy 模式封装",
-      "kind": "conclusion",
-      "weight": 1.392405
+      "id": "d0337994d6c7c7ae",
+      "text": "JSON-RPC 2.0",
+      "kind": "term",
+      "weight": 1.361111
     },
     {
       "source": "content/blog/npm-mcp-guide.md",
@@ -550,7 +528,7 @@
       "id": "db5663f9dbf05b8a",
       "text": "MCP（Model Context Protocol）",
       "kind": "term",
-      "weight": 1.392405
+      "weight": 1.361111
     },
     {
       "source": "content/blog/nodejs-agent-architecture.md",
@@ -561,7 +539,7 @@
       "id": "434851a2566626df",
       "text": "TF-IDF + 余弦相似度",
       "kind": "term",
-      "weight": 1.367089
+      "weight": 1.333333
     },
     {
       "source": "content/blog/nodejs-agent-architecture.md",
@@ -569,10 +547,10 @@
       "url": "/blog/nodejs-agent-architecture/",
       "date": "2026-06-18",
       "description": "基于真实开源项目 aura-agent，拆解 Agent 的六大核心要素：ReAct 循环、工具系统、记忆系统、MCP 协议、技能注入、流式传输。不讲故事，直接看代码。",
-      "id": "6537ae49acf97f43",
-      "text": "Agent 的本质：一个编排循环",
-      "kind": "conclusion",
-      "weight": 1.367089
+      "id": "ae770452e2aae52e",
+      "text": "上下文截断",
+      "kind": "term",
+      "weight": 1.333333
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -583,7 +561,7 @@
       "id": "34a0e98e574e7440",
       "text": "多阶段构建",
       "kind": "term",
-      "weight": 1.341772
+      "weight": 1.305556
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -591,10 +569,10 @@
       "url": "/blog/docker-compose-guide/",
       "date": "2026-06-17",
       "description": "以 tenant-hub 项目为例，讲解 Docker 容器化与 Docker Compose 多容器编排的实际应用",
-      "id": "7cd257c7bd3a8dd7",
-      "text": "容器是镜像的运行实例。",
-      "kind": "conclusion",
-      "weight": 1.341772
+      "id": "9f891f86b0325910",
+      "text": "先复制依赖文件（package.json、pnpm-lock.yaml），再复制代码。",
+      "kind": "principle",
+      "weight": 1.305556
     },
     {
       "source": "content/notes/engineering/claude-code-guide.md",
@@ -602,21 +580,10 @@
       "url": "/notes/engineering/claude-code-guide/",
       "date": "2026-06-17",
       "description": "Claude Code 接入国产模型、工程化配置与高效使用指南",
-      "id": "3ef41321ce164069",
-      "text": "限制范围 —— 指定具体文件或目录，避免让 Claude 扫描整个代码库",
+      "id": "5935e46ce43a9961",
+      "text": "指定具体文件或目录，避免让 Claude 扫描整个代码库",
       "kind": "principle",
-      "weight": 1.341772
-    },
-    {
-      "source": "content/notes/engineering/claude-code-guide.md",
-      "title": "Claude Code 实战笔记",
-      "url": "/notes/engineering/claude-code-guide/",
-      "date": "2026-06-17",
-      "description": "Claude Code 接入国产模型、工程化配置与高效使用指南",
-      "id": "5a6fae8d1c57c724",
-      "text": "把 Claude Code 当 IDE 用，而不是当聊天工具。",
-      "kind": "principle",
-      "weight": 1.341772
+      "weight": 1.305556
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -624,10 +591,10 @@
       "url": "/blog/ai-coding-ui-guidelines/",
       "date": "2026-06-16",
       "description": "前端在 AI Coding 中如何保证样式一致性——通过制定可被 AI 理解和遵循的 UI 规范体系，并将规范编码为 Skill 约束契约，让 Agent 写出的代码天然符合设计规范。",
-      "id": "6bfbcaf94f3a9d29",
-      "text": "禁止使用硬编码颜色值。所有颜色必须使用 CSS 变量。",
+      "id": "0df1df36376f3c7b",
+      "text": "Token 表按\"使用场景\"组织，而不是按字母顺序",
       "kind": "principle",
-      "weight": 1.291139
+      "weight": 1.263889
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -635,10 +602,21 @@
       "url": "/blog/ai-coding-ui-guidelines/",
       "date": "2026-06-16",
       "description": "前端在 AI Coding 中如何保证样式一致性——通过制定可被 AI 理解和遵循的 UI 规范体系，并将规范编码为 Skill 约束契约，让 Agent 写出的代码天然符合设计规范。",
-      "id": "dca206b6b83c78f0",
-      "text": "项目自定义组件  >  第三方组件库组件  >  手写组件",
+      "id": "cdafe7267a7fdeae",
+      "text": "规则必须可验证，最好有代码对比",
       "kind": "principle",
-      "weight": 1.291139
+      "weight": 1.263889
+    },
+    {
+      "source": "content/blog/vue-project-code-guidelines.md",
+      "title": "Vue 项目代码与 UI 规范：从团队约定到可落地实践",
+      "url": "/blog/vue-project-code-guidelines/",
+      "date": "2026-06-16",
+      "description": "总结一套面向 Vue + TypeScript + Element Plus 技术栈的项目级代码规范，覆盖组件架构、函数设计、TypeScript 约束、状态管理、API 请求层以及设计 Token 与布局模式，可直接作为团队开发约定与代码审查清单。",
+      "id": "098668a7c69f4f28",
+      "text": "类型不确定时使用 unknown + 类型守卫。",
+      "kind": "principle",
+      "weight": 1.263889
     },
     {
       "source": "content/blog/vue-project-code-guidelines.md",
@@ -649,18 +627,7 @@
       "id": "66318146d7191169",
       "text": "优先组合而非重复",
       "kind": "principle",
-      "weight": 1.291139
-    },
-    {
-      "source": "content/blog/vue-project-code-guidelines.md",
-      "title": "Vue 项目代码与 UI 规范：从团队约定到可落地实践",
-      "url": "/blog/vue-project-code-guidelines/",
-      "date": "2026-06-16",
-      "description": "总结一套面向 Vue + TypeScript + Element Plus 技术栈的项目级代码规范，覆盖组件架构、函数设计、TypeScript 约束、状态管理、API 请求层以及设计 Token 与布局模式，可直接作为团队开发约定与代码审查清单。",
-      "id": "cb38b37414a0cef3",
-      "text": "严禁直接修改 props。使用 emit + v-model 或回调 props。",
-      "kind": "principle",
-      "weight": 1.291139
+      "weight": 1.263889
     },
     {
       "source": "content/notes/tools/agent-browser-skill.md",
@@ -671,7 +638,7 @@
       "id": "a964e158ea062872",
       "text": "优先使用 browser_snapshot 而非截图来理解页面结构",
       "kind": "principle",
-      "weight": 1.240506
+      "weight": 1.208333
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -682,7 +649,7 @@
       "id": "2d79931e89c70f1e",
       "text": "语义化版本（SemVer）",
       "kind": "term",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -693,7 +660,7 @@
       "id": "e8a5d90c1fe6361f",
       "text": "CI 环境必须锁定依赖版本，避免锁文件不一致导致的构建问题",
       "kind": "principle",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -701,10 +668,10 @@
       "url": "/blog/vue-engineering-patterns/",
       "date": "2025-03-28",
       "description": "从 Vue 源码中提炼五个可落地的工程化设计范式，覆盖架构分层、条件编译、测试策略、代码规范与发布自动化",
-      "id": "549b564a6b85a464",
-      "text": "依赖方向：上层可引用下层，下层禁止引用上层",
+      "id": "5e2cc3aa325bc73a",
+      "text": "测试下沉：能用 Node 就不走 jsdom，能走 jsdom 就不开浏览器",
       "kind": "principle",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -715,7 +682,7 @@
       "id": "7ba5bfeff3647cc0",
       "text": "用 import/no-restricted-paths 明确每个目录的职责和依赖方向。",
       "kind": "principle",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -723,10 +690,10 @@
       "url": "/blog/vue3-vdom-diff/",
       "date": "2025-03-28",
       "description": "深入 Vue3 源码，解析虚拟 DOM 的实现机制与核心 Diff 算法的执行流程",
-      "id": "712e0fa63fba71af",
-      "text": "Fragment 用于处理多个根节点的情况",
+      "id": "aa78cbc5b19f0923",
+      "text": "通过最长递增子序列找出不需要移动的节点，只移动必须移动的节点，最小化 DOM 操作。",
       "kind": "conclusion",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -737,7 +704,7 @@
       "id": "ef19e9878e07922e",
       "text": "patchFlag 是在生成 VNode 阶段产生的，它标记了元素哪些部分是动态的，用来在 Diff 中进行性能优化。",
       "kind": "conclusion",
-      "weight": 1.227848
+      "weight": 1.194444
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -748,7 +715,7 @@
       "id": "c1deaeb6fa54ae6e",
       "text": "生成器不仅可以向外产出值，还可以通过 next(value) 向内部传入数据",
       "kind": "conclusion",
-      "weight": 1.151899
+      "weight": 1.111111
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -759,29 +726,7 @@
       "id": "e41ccd8aacd52b2c",
       "text": "生成器内的 return 会结束迭代，将 done 设为 true",
       "kind": "conclusion",
-      "weight": 1.151899
-    },
-    {
-      "source": "content/blog/vue-reactivity.md",
-      "title": "vue响应式原理",
-      "url": "/blog/vue-reactivity/",
-      "date": "2024-03-10",
-      "description": "从零实现一个简易 Vue，深入理解 Vue 响应式系统的核心原理",
-      "id": "2fb5271bf7f4f45c",
-      "text": "vue响应式原理",
-      "kind": "term",
-      "weight": 1.126582
-    },
-    {
-      "source": "content/blog/vue-reactivity.md",
-      "title": "vue响应式原理",
-      "url": "/blog/vue-reactivity/",
-      "date": "2024-03-10",
-      "description": "从零实现一个简易 Vue，深入理解 Vue 响应式系统的核心原理",
-      "id": "9514b9e6830834e1",
-      "text": "观察者模式",
-      "kind": "term",
-      "weight": 1.126582
+      "weight": 1.111111
     },
     {
       "source": "content/blog/vue3-vs-vue2.md",
@@ -792,7 +737,7 @@
       "id": "c500dc803d3643cf",
       "text": "vue3的template模板支持多个根标签",
       "kind": "conclusion",
-      "weight": 1.101266
+      "weight": 1.083333
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -803,7 +748,7 @@
       "id": "7d75bdbb995c66c7",
       "text": "避免使用 index 作为 key，当列表排序、插入、删除时会导致误判",
       "kind": "principle",
-      "weight": 1.088608
+      "weight": 1.069444
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -814,18 +759,7 @@
       "id": "837e1eebb602a868",
       "text": "双端比较（Double-Ended Diff）",
       "kind": "term",
-      "weight": 1.088608
-    },
-    {
-      "source": "content/blog/cross_origin_guide.md",
-      "title": "跨域",
-      "url": "/blog/cross_origin_guide/",
-      "date": "2024-01-20",
-      "description": "深入理解浏览器的同源策略及多种跨域解决方案",
-      "id": "33cfe415b13190f2",
-      "text": "什么是跨域？",
-      "kind": "question",
-      "weight": 1.063291
+      "weight": 1.069444
     },
     {
       "source": "content/blog/cross_origin_guide.md",
@@ -836,51 +770,40 @@
       "id": "5580a3b662902dc0",
       "text": "postMessage 必须验证 origin",
       "kind": "principle",
-      "weight": 1.063291
+      "weight": 1.041667
     },
     {
-      "source": "content/blog/js-type-check.md",
-      "title": "js中判断数据类型的方法",
-      "url": "/blog/js-type-check/",
-      "date": "2024-01-15",
-      "description": "介绍 JavaScript 中判断数据类型的多种方法，包括 typeof、constructor、instanceof、Object.prototype.toString 等",
-      "id": "bb6a1ef3f65cda5e",
-      "text": "constructor属性可以被改写。",
-      "kind": "conclusion",
-      "weight": 1.037975
-    },
-    {
-      "source": "content/blog/js-type-check.md",
-      "title": "js中判断数据类型的方法",
-      "url": "/blog/js-type-check/",
-      "date": "2024-01-15",
-      "description": "介绍 JavaScript 中判断数据类型的多种方法，包括 typeof、constructor、instanceof、Object.prototype.toString 等",
-      "id": "ebe4eac3123a9ced",
-      "text": "typeof null会返回\"object\"",
-      "kind": "conclusion",
-      "weight": 1.037975
-    },
-    {
-      "source": "content/notes/ai/ai-deep-learning-history.md",
-      "title": "深度学习的发展",
-      "url": "/notes/ai/ai-deep-learning-history/",
-      "date": "",
-      "description": "",
-      "id": "ad76dedfb5ac639a",
-      "text": "深度学习从何而来？",
-      "kind": "question",
-      "weight": 1.012658
-    },
-    {
-      "source": "content/notes/ai/ai-pytorch.md",
-      "title": "PyTorch",
-      "url": "/notes/ai/ai-pytorch/",
-      "date": "",
-      "description": "",
-      "id": "92fb21bfe78d42c6",
-      "text": "PyTorch",
+      "source": "content/blog/cross_origin_guide.md",
+      "title": "跨域",
+      "url": "/blog/cross_origin_guide/",
+      "date": "2024-01-20",
+      "description": "深入理解浏览器的同源策略及多种跨域解决方案",
+      "id": "f4657332a50ba1d9",
+      "text": "跨域资源共享（CORS）",
       "kind": "term",
-      "weight": 1.012658
+      "weight": 1.041667
+    },
+    {
+      "source": "content/blog/js-type-check.md",
+      "title": "js中判断数据类型的方法",
+      "url": "/blog/js-type-check/",
+      "date": "2024-01-15",
+      "description": "用 typeof、Array.isArray、instanceof 等方法判断 JavaScript 值的类型，理解跨运行环境、原型链与自定义类型标签的边界。",
+      "id": "59eaa593ae990990",
+      "text": "Array.isArray 直接识别数组，跨 realm 也适用。",
+      "kind": "conclusion",
+      "weight": 1.013889
+    },
+    {
+      "source": "content/blog/js-type-check.md",
+      "title": "js中判断数据类型的方法",
+      "url": "/blog/js-type-check/",
+      "date": "2024-01-15",
+      "description": "用 typeof、Array.isArray、instanceof 等方法判断 JavaScript 值的类型，理解跨运行环境、原型链与自定义类型标签的边界。",
+      "id": "c90cc3fe364c12fd",
+      "text": "typeof null 会返回 \"object\"，所以检查 null 要用 value === null。",
+      "kind": "conclusion",
+      "weight": 1.013889
     }
   ],
   "layouts": {
@@ -889,172 +812,172 @@
       "height": 320,
       "placements": [
         {
-          "id": "33cfe415b13190f2",
-          "x": 127,
+          "id": "b423e0425653fd8d",
+          "x": 85,
           "y": 148,
-          "width": 106,
+          "width": 191,
           "height": 24,
           "size": 17,
           "weight": 750,
           "direction": "horizontal"
         },
         {
+          "id": "a96469af3d7e8361",
+          "x": 165,
+          "y": 183,
+          "width": 22,
+          "height": 91,
+          "size": 16,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "ae770452e2aae52e",
+          "x": 178,
+          "y": 27,
+          "width": 29,
+          "height": 114,
+          "size": 22,
+          "weight": 750,
+          "direction": "upright"
+        },
+        {
+          "id": "0a4cb990764fe4cb",
+          "x": 85,
+          "y": 115,
+          "width": 86,
+          "height": 26,
+          "size": 19,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
           "id": "98463007d236d818",
-          "x": 68,
-          "y": 181,
-          "width": 233,
+          "x": 282,
+          "y": 57,
+          "width": 29,
+          "height": 223,
+          "size": 22,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "b801171aae5ecbb8",
+          "x": 38,
+          "y": 186,
+          "width": 116,
+          "height": 21,
+          "size": 15,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "e22f35fc9da6fd55",
+          "x": 196,
+          "y": 180,
+          "width": 32,
+          "height": 129,
+          "size": 25,
+          "weight": 600,
+          "direction": "upright"
+        },
+        {
+          "id": "d0337994d6c7c7ae",
+          "x": 12,
+          "y": 77,
+          "width": 160,
           "height": 30,
           "size": 23,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "9514b9e6830834e1",
-          "x": 149,
-          "y": 21,
-          "width": 30,
-          "height": 119,
-          "size": 23,
-          "weight": 600,
-          "direction": "upright"
-        },
-        {
-          "id": "0a4cb990764fe4cb",
-          "x": 191,
-          "y": 51,
-          "width": 27,
-          "height": 90,
-          "size": 20,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "930b2a7646b0dca3",
-          "x": 20,
-          "y": 220,
-          "width": 312,
-          "height": 24,
-          "size": 17,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "852f023c20ebc64e",
-          "x": 243,
-          "y": 86,
-          "width": 27,
-          "height": 84,
-          "size": 20,
-          "weight": 750,
-          "direction": "upright"
-        },
-        {
-          "id": "ab3363695e0d153d",
-          "x": 101,
-          "y": 253,
-          "width": 174,
+          "id": "f6a7763427a72526",
+          "x": 58,
+          "y": 217,
+          "width": 100,
           "height": 31,
           "size": 24,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "2fb5271bf7f4f45c",
-          "x": 93,
-          "y": 60,
-          "width": 22,
-          "height": 112,
-          "size": 16,
+          "id": "19e6db21c192eb14",
+          "x": 39,
+          "y": 50,
+          "width": 131,
+          "height": 21,
+          "size": 15,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "852f023c20ebc64e",
+          "x": 216,
+          "y": 68,
+          "width": 24,
+          "height": 72,
+          "size": 17,
           "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "0c6707e1b1332aba",
-          "x": 47,
-          "y": 62,
-          "width": 34,
-          "height": 108,
-          "size": 26,
-          "weight": 600,
+          "id": "684ecef8c87e48b5",
+          "x": 237,
+          "y": 180,
+          "width": 30,
+          "height": 128,
+          "size": 23,
+          "weight": 750,
           "direction": "rotated"
         },
         {
           "id": "34a0e98e574e7440",
-          "x": 123,
+          "x": 247,
           "y": 70,
           "width": 19,
           "height": 69,
           "size": 13,
-          "weight": 750,
-          "direction": "rotated"
+          "weight": 600,
+          "direction": "upright"
         },
         {
-          "id": "9a7c74b001a15e85",
-          "x": 277,
-          "y": 132,
-          "width": 70,
-          "height": 24,
-          "size": 17,
+          "id": "3c337c57ee27773c",
+          "x": 17,
+          "y": 254,
+          "width": 135,
+          "height": 28,
+          "size": 21,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "e7423377d470d24c",
-          "x": 228,
-          "y": 59,
-          "width": 56,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
+          "id": "2ba3d51cba012b32",
+          "x": 50,
+          "y": 20,
+          "width": 117,
+          "height": 24,
+          "size": 17,
+          "weight": 750,
           "direction": "horizontal"
         },
         {
           "id": "82d4c4ca223d6a55",
-          "x": 278,
-          "y": 106,
-          "width": 60,
-          "height": 20,
-          "size": 14,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "253fb43941d96fed",
-          "x": 80,
-          "y": 290,
-          "width": 169,
-          "height": 20,
-          "size": 14,
+          "x": 220,
+          "y": 18,
+          "width": 88,
+          "height": 28,
+          "size": 21,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "19e6db21c192eb14",
-          "x": 190,
-          "y": 22,
-          "width": 124,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "83e17607274bb7ae",
-          "x": 59,
-          "y": 35,
-          "width": 82,
+          "id": "73bad7c9440ec663",
+          "x": 113,
+          "y": 291,
+          "width": 71,
           "height": 19,
           "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "a96469af3d7e8361",
-          "x": 13,
-          "y": 250,
-          "width": 79,
-          "height": 20,
-          "size": 14,
           "weight": 600,
           "direction": "horizontal"
         }
@@ -1065,202 +988,172 @@
       "height": 350,
       "placements": [
         {
-          "id": "c1deaeb6fa54ae6e",
-          "x": 160,
-          "y": 165,
-          "width": 441,
-          "height": 20,
-          "size": 14,
+          "id": "b423e0425653fd8d",
+          "x": 230,
+          "y": 158,
+          "width": 301,
+          "height": 35,
+          "size": 27,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "53e421a1b5a011b9",
-          "x": 133,
-          "y": 33,
-          "width": 18,
-          "height": 299,
-          "size": 12,
-          "weight": 750,
+          "id": "a96469af3d7e8361",
+          "x": 544,
+          "y": 90,
+          "width": 36,
+          "height": 145,
+          "size": 28,
+          "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "98463007d236d818",
-          "x": 206,
-          "y": 200,
-          "width": 363,
-          "height": 45,
-          "size": 36,
+          "id": "ae770452e2aae52e",
+          "x": 177,
+          "y": 100,
+          "width": 40,
+          "height": 164,
+          "size": 32,
           "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "9514b9e6830834e1",
-          "x": 613,
-          "y": 105,
-          "width": 38,
-          "height": 154,
-          "size": 30,
-          "weight": 600,
           "direction": "upright"
         },
         {
-          "id": "930b2a7646b0dca3",
-          "x": 196,
-          "y": 54,
-          "width": 513,
-          "height": 37,
-          "size": 29,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "dd558ee7cde51d98",
-          "x": 269,
-          "y": 104,
-          "width": 297,
-          "height": 47,
-          "size": 38,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "33cfe415b13190f2",
-          "x": 259,
-          "y": 259,
-          "width": 226,
+          "id": "098668a7c69f4f28",
+          "x": 16,
+          "y": 29,
+          "width": 693,
           "height": 46,
           "size": 37,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "2ba3d51cba012b32",
-          "x": 501,
-          "y": 257,
-          "width": 102,
-          "height": 21,
-          "size": 15,
-          "weight": 600,
+          "id": "0a4cb990764fe4cb",
+          "x": 272,
+          "y": 206,
+          "width": 150,
+          "height": 43,
+          "size": 34,
+          "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "ab3363695e0d153d",
-          "x": 504,
-          "y": 293,
-          "width": 216,
-          "height": 38,
-          "size": 30,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2fb5271bf7f4f45c",
-          "x": 321,
-          "y": 21,
-          "width": 112,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "0c6707e1b1332aba",
-          "x": 20,
-          "y": 146,
-          "width": 104,
-          "height": 32,
-          "size": 25,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "dca206b6b83c78f0",
-          "x": 170,
-          "y": 317,
-          "width": 324,
+          "id": "98463007d236d818",
+          "x": 280,
+          "y": 127,
+          "width": 155,
           "height": 21,
           "size": 15,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "b423e0425653fd8d",
-          "x": 443,
-          "y": 22,
-          "width": 169,
-          "height": 21,
-          "size": 15,
+          "id": "b801171aae5ecbb8",
+          "x": 123,
+          "y": 92,
+          "width": 39,
+          "height": 231,
+          "size": 31,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "e22f35fc9da6fd55",
+          "x": 295,
+          "y": 87,
+          "width": 124,
+          "height": 31,
+          "size": 24,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "9a7c74b001a15e85",
-          "x": 195,
-          "y": 117,
-          "width": 65,
-          "height": 21,
-          "size": 15,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e7423377d470d24c",
-          "x": 24,
-          "y": 197,
-          "width": 96,
-          "height": 30,
-          "size": 23,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 165,
-          "y": 254,
-          "width": 84,
-          "height": 27,
-          "size": 20,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "83e17607274bb7ae",
-          "x": 30,
-          "y": 112,
-          "width": 94,
+          "id": "61d006af42109d64",
+          "x": 229,
+          "y": 262,
+          "width": 357,
           "height": 21,
           "size": 15,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "a96469af3d7e8361",
-          "x": 661,
-          "y": 157,
-          "width": 82,
-          "height": 20,
-          "size": 14,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "3c337c57ee27773c",
-          "x": 223,
-          "y": 23,
-          "width": 88,
+          "id": "d0337994d6c7c7ae",
+          "x": 434,
+          "y": 213,
+          "width": 97,
           "height": 19,
           "size": 13,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "73bad7c9440ec663",
-          "x": 25,
-          "y": 240,
-          "width": 95,
-          "height": 25,
-          "size": 18,
+          "id": "f6a7763427a72526",
+          "x": 436,
+          "y": 88,
+          "width": 92,
+          "height": 29,
+          "size": 22,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "dc5ac6bb2ce71c21",
+          "x": 212,
+          "y": 293,
+          "width": 381,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "684ecef8c87e48b5",
+          "x": 592,
+          "y": 137,
+          "width": 20,
+          "height": 81,
+          "size": 14,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "db5663f9dbf05b8a",
+          "x": 622,
+          "y": 94,
+          "width": 21,
+          "height": 236,
+          "size": 15,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "34a0e98e574e7440",
+          "x": 453,
+          "y": 127,
+          "width": 79,
+          "height": 21,
+          "size": 15,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "bf405dbd0f5f7738",
+          "x": 237,
+          "y": 99,
+          "width": 20,
+          "height": 46,
+          "size": 14,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "83e17607274bb7ae",
+          "x": 31,
+          "y": 163,
+          "width": 82,
+          "height": 19,
+          "size": 13,
           "weight": 600,
           "direction": "horizontal"
         }
@@ -1271,350 +1164,210 @@
       "height": 420,
       "placements": [
         {
-          "id": "c1deaeb6fa54ae6e",
-          "x": 440,
-          "y": 200,
-          "width": 441,
-          "height": 20,
-          "size": 14,
+          "id": "b423e0425653fd8d",
+          "x": 411,
+          "y": 183,
+          "width": 499,
+          "height": 55,
+          "size": 45,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "53e421a1b5a011b9",
-          "x": 408,
-          "y": 63,
-          "width": 18,
-          "height": 299,
-          "size": 12,
+          "id": "a96469af3d7e8361",
+          "x": 924,
+          "y": 157,
+          "width": 27,
+          "height": 110,
+          "size": 20,
           "weight": 750,
           "direction": "rotated"
         },
         {
-          "id": "98463007d236d818",
-          "x": 898,
-          "y": 45,
-          "width": 38,
-          "height": 304,
-          "size": 30,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "9514b9e6830834e1",
-          "x": 587,
-          "y": 230,
-          "width": 31,
-          "height": 124,
-          "size": 24,
+          "id": "ae770452e2aae52e",
+          "x": 360,
+          "y": 140,
+          "width": 34,
+          "height": 134,
+          "size": 26,
           "weight": 600,
           "direction": "upright"
         },
         {
-          "id": "0a4cb990764fe4cb",
-          "x": 628,
-          "y": 233,
-          "width": 98,
-          "height": 29,
-          "size": 22,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "930b2a7646b0dca3",
-          "x": 489,
-          "y": 153,
-          "width": 386,
-          "height": 29,
-          "size": 22,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "852f023c20ebc64e",
-          "x": 743,
-          "y": 238,
-          "width": 88,
-          "height": 28,
-          "size": 21,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "dd558ee7cde51d98",
-          "x": 505,
-          "y": 94,
-          "width": 294,
-          "height": 46,
-          "size": 37,
+          "id": "098668a7c69f4f28",
+          "x": 438,
+          "y": 102,
+          "width": 619,
+          "height": 41,
+          "size": 33,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "db5663f9dbf05b8a",
-          "x": 370,
-          "y": 56,
-          "width": 24,
-          "height": 263,
-          "size": 17,
+          "id": "0a4cb990764fe4cb",
+          "x": 609,
+          "y": 253,
+          "width": 37,
+          "height": 128,
+          "size": 29,
           "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "33cfe415b13190f2",
-          "x": 653,
-          "y": 281,
-          "width": 208,
+          "id": "98463007d236d818",
+          "x": 290,
+          "y": 26,
+          "width": 45,
+          "height": 363,
+          "size": 36,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "b801171aae5ecbb8",
+          "x": 984,
+          "y": 156,
+          "width": 27,
+          "height": 152,
+          "size": 20,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "e22f35fc9da6fd55",
+          "x": 690,
+          "y": 251,
+          "width": 174,
           "height": 43,
           "size": 34,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "2ba3d51cba012b32",
-          "x": 473,
-          "y": 232,
-          "width": 99,
-          "height": 20,
-          "size": 14,
+          "id": "61d006af42109d64",
+          "x": 418,
+          "y": 64,
+          "width": 449,
+          "height": 26,
+          "size": 19,
           "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ab3363695e0d153d",
-          "x": 946,
-          "y": 132,
-          "width": 32,
-          "height": 181,
-          "size": 25,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "2fb5271bf7f4f45c",
-          "x": 106,
-          "y": 179,
-          "width": 253,
-          "height": 46,
-          "size": 37,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "0c6707e1b1332aba",
-          "x": 509,
-          "y": 263,
-          "width": 56,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7ba5bfeff3647cc0",
-          "x": 497,
-          "y": 63,
-          "width": 391,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "34a0e98e574e7440",
-          "x": 458,
-          "y": 118,
-          "width": 19,
-          "height": 69,
-          "size": 13,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "dca206b6b83c78f0",
-          "x": 439,
-          "y": 365,
-          "width": 386,
-          "height": 25,
-          "size": 18,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "b423e0425653fd8d",
-          "x": 146,
-          "y": 240,
-          "width": 202,
-          "height": 25,
-          "size": 18,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "9a7c74b001a15e85",
-          "x": 435,
-          "y": 267,
-          "width": 65,
-          "height": 21,
-          "size": 15,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e7423377d470d24c",
-          "x": 465,
-          "y": 301,
-          "width": 104,
-          "height": 32,
-          "size": 25,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "6ce949f0b3b36b12",
-          "x": 34,
-          "y": 137,
-          "width": 327,
-          "height": 30,
-          "size": 23,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 989,
-          "y": 202,
-          "width": 96,
-          "height": 30,
-          "size": 23,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "253fb43941d96fed",
-          "x": 1097,
-          "y": 81,
-          "width": 30,
-          "height": 273,
-          "size": 23,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "19e6db21c192eb14",
-          "x": 136,
-          "y": 285,
-          "width": 223,
-          "height": 35,
-          "size": 27,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "6bfbcaf94f3a9d29",
-          "x": 428,
-          "y": 32,
-          "width": 348,
-          "height": 20,
-          "size": 14,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "5a6fae8d1c57c724",
-          "x": 841,
-          "y": 364,
-          "width": 432,
-          "height": 27,
-          "size": 20,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "d831d5aa3fe0c7fa",
-          "x": 40,
-          "y": 80,
-          "width": 314,
-          "height": 45,
-          "size": 36,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "83e17607274bb7ae",
-          "x": 991,
-          "y": 168,
-          "width": 82,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "bb6a1ef3f65cda5e",
-          "x": 186,
-          "y": 332,
-          "width": 212,
-          "height": 21,
-          "size": 15,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e41ccd8aacd52b2c",
-          "x": 951,
-          "y": 47,
-          "width": 343,
-          "height": 21,
-          "size": 15,
-          "weight": 600,
           "direction": "horizontal"
         },
         {
           "id": "422c7d4d3cedc5f3",
-          "x": 200,
-          "y": 363,
-          "width": 194,
-          "height": 28,
-          "size": 21,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "837e1eebb602a868",
-          "x": 115,
-          "y": 46,
-          "width": 245,
-          "height": 22,
-          "size": 16,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7c02d8120886e0c5",
-          "x": 824,
-          "y": 12,
-          "width": 326,
-          "height": 20,
-          "size": 14,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "a96469af3d7e8361",
-          "x": 988,
-          "y": 245,
-          "width": 19,
-          "height": 74,
-          "size": 13,
+          "x": 254,
+          "y": 95,
+          "width": 27,
+          "height": 184,
+          "size": 20,
           "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "af39e7aa08e423bb",
-          "x": 636,
-          "y": 333,
-          "width": 212,
+          "id": "eb06ec0a6510c5c4",
+          "x": 659,
+          "y": 320,
+          "width": 346,
+          "height": 25,
+          "size": 18,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "d0337994d6c7c7ae",
+          "x": 349,
+          "y": 290,
+          "width": 247,
+          "height": 44,
+          "size": 35,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "f6a7763427a72526",
+          "x": 1030,
+          "y": 198,
+          "width": 164,
+          "height": 49,
+          "size": 40,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "f4657332a50ba1d9",
+          "x": 1023,
+          "y": 159,
+          "width": 209,
+          "height": 26,
+          "size": 19,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "19e6db21c192eb14",
+          "x": 212,
+          "y": 149,
+          "width": 20,
+          "height": 127,
+          "size": 14,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "05bd43d448603886",
+          "x": 664,
+          "y": 359,
+          "width": 596,
+          "height": 46,
+          "size": 37,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "c90cc3fe364c12fd",
+          "x": 422,
+          "y": 152,
+          "width": 461,
+          "height": 21,
+          "size": 15,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "852f023c20ebc64e",
+          "x": 512,
+          "y": 252,
+          "width": 60,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "684ecef8c87e48b5",
+          "x": 382,
+          "y": 47,
+          "width": 20,
+          "height": 81,
+          "size": 14,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "db5663f9dbf05b8a",
+          "x": 175,
+          "y": 63,
+          "width": 25,
+          "height": 278,
+          "size": 18,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "34a0e98e574e7440",
+          "x": 433,
+          "y": 248,
+          "width": 69,
           "height": 19,
           "size": 13,
           "weight": 600,
@@ -1622,81 +1375,181 @@
         },
         {
           "id": "3c337c57ee27773c",
-          "x": 992,
-          "y": 138,
-          "width": 90,
-          "height": 19,
-          "size": 13,
+          "x": 345,
+          "y": 16,
+          "width": 24,
+          "height": 113,
+          "size": 17,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "253fb43941d96fed",
+          "x": 386,
+          "y": 346,
+          "width": 193,
+          "height": 22,
+          "size": 16,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "198a79654362236a",
-          "x": 163,
-          "y": 18,
-          "width": 249,
-          "height": 19,
-          "size": 13,
+          "id": "aa78cbc5b19f0923",
+          "x": 411,
+          "y": 32,
+          "width": 563,
+          "height": 20,
+          "size": 14,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "434851a2566626df",
-          "x": 948,
-          "y": 103,
-          "width": 128,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "73bad7c9440ec663",
-          "x": 1137,
-          "y": 189,
-          "width": 101,
+          "id": "67bfbba8b01efeba",
+          "x": 1024,
+          "y": 259,
+          "width": 257,
           "height": 26,
           "size": 19,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "684ecef8c87e48b5",
-          "x": 1018,
-          "y": 243,
-          "width": 19,
-          "height": 78,
-          "size": 13,
-          "weight": 750,
-          "direction": "rotated"
+          "id": "8e09699618b38b2d",
+          "x": 879,
+          "y": 64,
+          "width": 326,
+          "height": 27,
+          "size": 20,
+          "weight": 600,
+          "direction": "horizontal"
         },
         {
-          "id": "786f4a1ad2b5da62",
-          "x": 1137,
-          "y": 228,
-          "width": 81,
+          "id": "198a79654362236a",
+          "x": 1024,
+          "y": 297,
+          "width": 266,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "2ba3d51cba012b32",
+          "x": 1067,
+          "y": 113,
+          "width": 141,
+          "height": 28,
+          "size": 21,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "33ec999399f3a496",
+          "x": 1033,
+          "y": 326,
+          "width": 268,
+          "height": 22,
+          "size": 16,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "66318146d7191169",
+          "x": 398,
+          "y": 377,
+          "width": 188,
+          "height": 30,
+          "size": 23,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "82d4c4ca223d6a55",
+          "x": 877,
+          "y": 277,
+          "width": 60,
+          "height": 20,
+          "size": 14,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "04f9ea79dcafd5ac",
+          "x": 983,
+          "y": 30,
+          "width": 208,
+          "height": 24,
+          "size": 17,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "837486bdd6b55c2f",
+          "x": 15,
+          "y": 353,
+          "width": 264,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "bf405dbd0f5f7738",
+          "x": 231,
+          "y": 293,
+          "width": 43,
           "height": 19,
           "size": 13,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "92fb21bfe78d42c6",
-          "x": 1053,
-          "y": 243,
-          "width": 29,
-          "height": 89,
-          "size": 22,
+          "id": "045c84dac362ea97",
+          "x": 213,
+          "y": 28,
+          "width": 28,
+          "height": 109,
+          "size": 21,
           "weight": 750,
-          "direction": "rotated"
+          "direction": "upright"
         },
         {
-          "id": "e22f35fc9da6fd55",
-          "x": 950,
-          "y": 331,
-          "width": 84,
+          "id": "e7423377d470d24c",
+          "x": 98,
+          "y": 196,
+          "width": 68,
           "height": 22,
           "size": 16,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "dd558ee7cde51d98",
+          "x": 18,
+          "y": 230,
+          "width": 148,
+          "height": 25,
+          "size": 18,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "83e17607274bb7ae",
+          "x": 29,
+          "y": 153,
+          "width": 136,
+          "height": 29,
+          "size": 22,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "786f4a1ad2b5da62",
+          "x": 77,
+          "y": 268,
+          "width": 81,
+          "height": 19,
+          "size": 13,
           "weight": 750,
           "direction": "horizontal"
         }

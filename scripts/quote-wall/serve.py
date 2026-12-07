@@ -19,6 +19,8 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[2]
 EDITOR = Path(__file__).resolve().parent
 DATA = ROOT / "data/quoteWall.json"
+QUALITY_DATA = ROOT / "data/articleQuality.json"
+DRAFT = ROOT / "data/quoteWallCandidates.json"
 FILES = {
     "/": (EDITOR / "index.html", "text/html; charset=utf-8"),
     "/editor.js": (EDITOR / "editor.js", "text/javascript; charset=utf-8"),
@@ -36,33 +38,25 @@ def normalize(value):
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", html.unescape(value)))
 
 
-def selection_prompt():
-    instructions = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-    heading = "## 首页文字墙选句\n"
-    _, _, rules = instructions.partition(heading)
-    return (
-        "请读取当前项目 content/blog 和 content/notes 中已发布的 Markdown，"
-        "根据下方规则从原文精选最多 80 条适合首页文字墙的摘录。\n\n"
-        + heading + rules.split("\n## ", 1)[0].strip()
-        + "\n\n只返回 JSON 数组，每条包含 text、kind、source。"
-        "kind 可为 term、question、conclusion、formula、principle，source 使用仓库相对路径。"
-    )
-
-
-def read_sources(hugo):
+def published_pages(hugo):
     result = subprocess.run(
         [hugo, "list", "published", "--noBuildLock"], cwd=ROOT,
         capture_output=True, text=True, check=True,
     )
-    sources = {}
-    for row in csv.DictReader(result.stdout.splitlines()):
+    for row in csv.DictReader(result.stdout.splitlines(keepends=True)):
         path = row["path"]
         if row["section"] not in {"blog", "notes"} or not path.endswith(".md"):
             continue
         source = (ROOT / path).resolve()
         if not source.is_relative_to(ROOT / "content"):
             continue
-        raw = source.read_text(encoding="utf-8")
+        yield row, source.read_text(encoding="utf-8")
+
+
+def read_sources(hugo):
+    sources = {}
+    for row, raw in published_pages(hugo):
+        path = row["path"]
         front = re.match(r"^---\r?\n(.*?)\r?\n---\s*\n", raw, flags=re.S)
         metadata = front[1] if front else ""
         body = raw[front.end():] if front else raw
@@ -83,46 +77,38 @@ def read_sources(hugo):
     return sources
 
 
-def match_entries(entries, sources):
+def validate_candidates(entries, sources):
     if not isinstance(entries, list) or not 1 <= len(entries) <= 80:
         raise ValueError("请输入 1 至 80 条候选。")
-    rows = []
+    errors = []
     accepted = []
     seen = set()
     counts = Counter()
-    for item in entries:
+    for index, item in enumerate(entries, 1):
         text = item.get("text", "").strip() if isinstance(item, dict) and isinstance(item.get("text"), str) else ""
         kind = item.get("kind") if isinstance(item, dict) else None
         source = item.get("source", "") if isinstance(item, dict) else ""
-        row = {"text": text, "kind": kind, "source": source, "options": []}
-        rows.append(row)
         if not normalize(text) or len(text) > 140 or not isinstance(kind, str) or kind not in KINDS or not isinstance(source, str):
-            row["error"] = "摘录、类别或来源格式不正确。"
+            errors.append(f"第 {index} 条摘录、类别或来源格式不正确。")
             continue
         needle = normalize(text)
-        options = [
-            {key: value for key, value in page.items() if key != "search"}
-            for page in sources.values()
-            if any(needle in version for version in page["search"])
-        ]
-        row["options"] = options
-        selected = next((option for option in options if option["source"] == source), None)
-        if not source and len(options) == 1:
-            selected = options[0]
-        if selected is None:
-            row["error"] = "请选择匹配的来源。" if options else "没有找到对应原文。"
+        page = sources.get(source)
+        if page is None or not any(needle in version for version in page["search"]):
+            errors.append(f"第 {index} 条与来源不匹配：{text}（{source}）")
             continue
-        row["source"] = selected["source"]
         if needle in seen:
-            row["error"] = "这句与前面的候选重复。"
+            errors.append(f"第 {index} 条摘录重复：{text}")
             continue
-        if counts[selected["source"]] >= 2:
-            row["error"] = "同一篇文章最多保留两条。"
+        if counts[source] >= 2:
+            errors.append(f"第 {index} 条来源已达到每篇两条上限：{source}")
             continue
         seen.add(needle)
-        counts[selected["source"]] += 1
-        identifier = hashlib.sha256((selected["source"] + "\n" + needle).encode()).hexdigest()[:16]
+        counts[source] += 1
+        identifier = hashlib.sha256((source + "\n" + needle).encode()).hexdigest()[:16]
+        selected = {key: value for key, value in page.items() if key != "search"}
         accepted.append({**selected, "id": identifier, "text": text, "kind": kind})
+    if errors:
+        raise ValueError("\n".join(errors))
     accepted.sort(key=lambda item: (item["source"], item["id"]))
     accepted.sort(key=lambda item: item["date"], reverse=True)
     rank = 0
@@ -130,7 +116,21 @@ def match_entries(entries, sources):
         if index and item["date"] != accepted[index - 1]["date"]:
             rank = index
         item["weight"] = round(2 - rank / max(len(accepted) - 1, 1), 6)
-    return {"rows": rows, "candidates": accepted}
+    return accepted
+
+
+def read_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return None
+
+
+def preview_candidates(hugo, saved):
+    entries = read_json(DRAFT)
+    if entries is None and saved:
+        entries = saved["candidates"]
+    return [] if entries is None else validate_candidates(entries, read_sources(hugo))
 
 
 def validate_layout(payload, candidates):
@@ -174,21 +174,26 @@ def validate_layout(payload, candidates):
     return {"version": VERSION, "seed": seed, "candidates": candidates, "layouts": layouts}
 
 
-def write_data(data):
-    DATA.parent.mkdir(parents=True, exist_ok=True)
+def write_data(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
-        mode="w", encoding="utf-8", dir=DATA.parent, prefix=".quote-wall-", delete=False,
+        mode="w", encoding="utf-8", dir=path.parent, prefix=f".{path.stem}-", delete=False,
     ) as file:
         try:
             json.dump(data, file, ensure_ascii=False, indent=2, allow_nan=False)
             file.write("\n")
             file.close()
-            os.replace(file.name, DATA)
+            os.replace(file.name, path)
         finally:
             Path(file.name).unlink(missing_ok=True)
 
 
 class Handler(BaseHTTPRequestHandler):
+    def report_error(self, error):
+        if isinstance(error, subprocess.CalledProcessError):
+            return self.json_reply(500, {"error": "Hugo 无法读取站点内容。 " + error.stderr.strip()})
+        return self.json_reply(400 if isinstance(error, ValueError) else 500, {"error": str(error)})
+
     def reply(self, status, content, content_type):
         self.send_response(status)
         self.send_header("Content-Type", content_type)
@@ -211,14 +216,23 @@ class Handler(BaseHTTPRequestHandler):
             path, content_type = FILES[self.path]
             return self.reply(200, path.read_bytes(), content_type)
         if self.path == "/api/state":
-            data = json.loads(DATA.read_text()) if DATA.exists() else None
-            return self.json_reply(200, {"saved": data, "prompt": selection_prompt()})
+            try:
+                saved = read_json(DATA)
+            except (ValueError, OSError, subprocess.CalledProcessError) as error:
+                return self.report_error(error)
+            try:
+                candidates = preview_candidates(self.server.hugo, saved)
+            except ValueError as error:
+                return self.json_reply(200, {"saved": saved, "candidates": [], "candidateError": str(error)})
+            except (OSError, subprocess.CalledProcessError) as error:
+                return self.report_error(error)
+            return self.json_reply(200, {"saved": saved, "candidates": candidates})
         self.json_reply(404, {"error": "页面不存在。"})
 
     def do_POST(self):
         if not self.allowed_host() or self.headers.get("Origin") != f"http://127.0.0.1:{self.server.server_port}":
             return self.json_reply(403, {"error": "请求需要来自本地编辑页。"})
-        if self.path not in {"/api/match", "/api/save"}:
+        if self.path != "/api/save":
             return self.json_reply(404, {"error": "页面不存在。"})
         try:
             length = int(self.headers.get("Content-Length", "0"))
@@ -227,22 +241,14 @@ class Handler(BaseHTTPRequestHandler):
             payload = json.loads(self.rfile.read(length))
             if not isinstance(payload, dict):
                 raise ValueError("请求格式不正确。")
-            result = match_entries(payload.get("entries"), read_sources(self.server.hugo))
-            if self.path == "/api/match":
-                return self.json_reply(200, result)
-            if any("error" in row for row in result["rows"]):
-                raise ValueError("候选与原文未全部匹配，请重新确认来源。")
-            if payload.get("candidates") != result["candidates"]:
-                raise ValueError("候选来源有变化，请重新匹配和试排。")
-            data = validate_layout(payload, result["candidates"])
-            write_data(data)
+            candidates = preview_candidates(self.server.hugo, read_json(DATA))
+            if payload.get("candidates") != candidates:
+                raise ValueError("候选有变动，请刷新页面并重新试排。")
+            data = validate_layout(payload, candidates)
+            write_data(DATA, data)
             self.json_reply(200, {"path": str(DATA.relative_to(ROOT)), "seed": data["seed"]})
-        except ValueError as error:
-            self.json_reply(400, {"error": str(error)})
-        except subprocess.CalledProcessError as error:
-            self.json_reply(500, {"error": "Hugo 无法读取站点内容。 " + error.stderr.strip()})
-        except OSError as error:
-            self.json_reply(500, {"error": str(error)})
+        except (ValueError, OSError, subprocess.CalledProcessError) as error:
+            self.report_error(error)
 
 
 if __name__ == "__main__":

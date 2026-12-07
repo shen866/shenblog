@@ -124,5 +124,3 @@ $$
 [深度学习组件](/notes/ai/ai-training/ai-components/)
 
 [神经网络](/notes/ai/ai-training/ai-neural-networks/)
-
-[文本 P 分类问题实操笔记](/notes/ai/ai-training/ai-text-classification/)

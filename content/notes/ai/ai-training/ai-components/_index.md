@@ -37,12 +37,6 @@ linkTitle: "深度学习组件"
 
 训练时让一部分神经元沉默，强迫网络不能依赖特定神经元
 
-[Dropout](/notes/ai/ai-training/ai-components/ai-dropout/)
-
 ### Embedding
 
 [Embedding](/notes/ai/ai-training/ai-components/ai-embedding/)
-
-### Transformer
-
-[Transformer](/notes/ai/ai-training/ai-components/ai-transformer/)
