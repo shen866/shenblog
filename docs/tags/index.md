@@ -1,4 +1,5 @@
 ---
+aside: false
 title: 标签
 ---
 
@@ -38,8 +39,7 @@ const filtered = computed(() => (active.value ? tagMap.get(active.value) || [] :
 </script>
 
 <PageBanner
-  kicker="Explore"
-  title="Tags"
+  title="标签"
   :lead="`共 ${tags.length} 个标签，点击标签筛选文章`"
 />
 

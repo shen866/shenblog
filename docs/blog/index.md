@@ -1,4 +1,5 @@
 ---
+aside: false
 title: 博客
 ---
 
@@ -8,9 +9,8 @@ const blogPosts = posts.filter((p) => p.url.startsWith('/blog/'))
 </script>
 
 <PageBanner
-  kicker="Journal"
-  title="Blog"
-  :lead="`共 ${blogPosts.length} 篇文章，记录前端技术与个人成长`"
+  title="博客文章"
+  :lead="`共 ${blogPosts.length} 篇文章`"
 />
 
 <PostList :posts="blogPosts" />

@@ -23,15 +23,6 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'alternate icon', type: 'image/x-icon', href: '/favicon.ico' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    [
-      'link',
-      {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Serif+SC:wght@400;700&display=swap',
-      },
-    ],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'shen 的博客' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
@@ -41,8 +32,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'shen 的博客',
     nav: [
-      { text: '首页', link: '/' },
-      { text: '博客', link: '/blog/' },
+      { text: '文章', link: '/blog/' },
       { text: '笔记', link: '/notes/' },
       { text: '标签', link: '/tags/' },
       { text: '归档', link: '/archives/' },

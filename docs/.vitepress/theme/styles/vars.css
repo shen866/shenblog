@@ -1,50 +1,23 @@
-/* ============================================================
-   设计令牌（Design Tokens）
-   源自首页 Banner 的深空蓝渐变体系，全站统一引用
-   ============================================================ */
-
 :root {
-  /* 品牌色（浅色模式）：亮蓝系 */
-  --vp-c-brand-1: #1d4ed8;
-  --vp-c-brand-2: #2563eb;
-  --vp-c-brand-3: #3b82f6;
-  --vp-c-brand-soft: rgba(59, 130, 246, 0.14);
-
-  /* Banner 渐变体系（跨亮暗模式复用，与 HomeBanner 保持一致） */
-  --banner-bg-1: #0f172a; /* 渐变起点 - 深空蓝 */
-  --banner-bg-2: #1e3a8a; /* 渐变中点 - 皇家蓝 */
-  --banner-bg-3: #3730a3; /* 渐变终点 - 靛紫 */
-  --banner-glow-blue: #3b82f6; /* 左侧光晕 - 亮蓝 */
-  --banner-glow-indigo: #818cf8; /* 右侧光晕 - 淡靛 */
-  --banner-accent-1: #60a5fa; /* 装饰线 - 天蓝 */
-  --banner-accent-2: #818cf8; /* 装饰线 - 淡靛 */
-  --banner-text: #ffffff; /* 主标题色 */
-  --banner-text-dim: #93c5fd; /* 标语色 */
-  --banner-grid-dot: rgba(255, 255, 255, 0.08); /* 网格点阵 */
-
-  /* 全局基础字体：与 Banner 一致的 Inter + 中文回退 */
-  --vp-font-family-base:
-    'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI',
-    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --vp-c-bg: #faf9f5;
+  --vp-c-bg-alt: #f3f2ec;
+  --vp-c-bg-soft: #eeeee7;
+  --vp-c-text-1: #202c27;
+  --vp-c-text-2: #566059;
+  --vp-c-brand-1: #25654e;
+  --vp-c-brand-2: #36755e;
+  --vp-c-brand-3: #337359;
+  --vp-c-divider: #d4d7cd;
+  --journal-serif: Georgia, 'Songti SC', 'Noto Serif CJK SC', 'SimSun', serif;
 }
-
 .dark {
-  /* 品牌色（深色模式）：淡蓝系 */
-  --vp-c-brand-1: #93c5fd;
-  --vp-c-brand-2: #60a5fa;
-  --vp-c-brand-3: #3b82f6;
-  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
-}
-
-/* 标题使用衬线字体，呼应站内文章标题风格 */
-.vp-doc h1,
-.vp-doc h2,
-.post-card-title,
-.archive-year-title,
-.section-title {
-  font-family:
-    'Noto Serif SC',
-    'Songti SC',
-    'SimSun',
-    serif;
+  --vp-c-bg: #18201d;
+  --vp-c-bg-alt: #141b18;
+  --vp-c-bg-soft: #232e28;
+  --vp-c-text-1: #e8ebe1;
+  --vp-c-text-2: #b3bfb6;
+  --vp-c-brand-1: #98d4b4;
+  --vp-c-brand-2: #80c3a1;
+  --vp-c-brand-3: #418363;
+  --vp-c-divider: #38463d;
 }

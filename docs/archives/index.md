@@ -1,4 +1,5 @@
 ---
+aside: false
 title: 归档
 ---
 
@@ -15,8 +16,7 @@ const years = [...byYear.keys()].sort((a, b) => Number(b) - Number(a))
 </script>
 
 <PageBanner
-  kicker="Timeline"
-  title="Archives"
+  title="归档"
   :lead="`共 ${posts.length} 篇文章，按年份归档`"
 />
 
