@@ -1,10 +1,13 @@
 <script setup lang="ts">
 import { useData } from 'vitepress'
-import { ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import PostMeta from './PostMeta.vue'
 import ReadingLinks from './ReadingLinks.vue'
 
 const { page, frontmatter } = useData()
+const isNote = computed(() => page.value.relativePath.startsWith('notes/'))
+const chapterLabel = computed(() => isNote.value ? '章节目录' : '本文章节')
+const seriesLabel = computed(() => isNote.value ? '笔记目录' : '同系列目录')
 const expanded = ref('')
 function closeOnLink(event: MouseEvent) {
   if (event.target instanceof Element && event.target.closest('a')) expanded.value = ''
@@ -14,9 +17,9 @@ watch(() => page.value.relativePath, () => { expanded.value = '' })
 
 <template>
   <div class="reading-grid">
-    <nav v-if="page.headers.length" class="chapters reading-nav" aria-label="本文章节">
-      <h2>本文章节</h2>
-      <button :aria-expanded="expanded === 'chapters'" @click="expanded = expanded === 'chapters' ? '' : 'chapters'">本文章节</button>
+    <nav v-if="page.headers.length" class="chapters reading-nav" :aria-label="chapterLabel">
+      <h2>{{ chapterLabel }}</h2>
+      <button :aria-expanded="expanded === 'chapters'" @click="expanded = expanded === 'chapters' ? '' : 'chapters'">{{ chapterLabel }}</button>
       <div :class="{ expanded: expanded === 'chapters' }" @click="closeOnLink">
         <ReadingLinks :entries="page.headers" current="" />
       </div>
@@ -25,9 +28,9 @@ watch(() => page.value.relativePath, () => { expanded.value = '' })
       <PostMeta />
       <Content class="vp-doc" />
     </main>
-    <nav class="series reading-nav" aria-label="同系列目录">
-      <h2>{{ frontmatter.readingSeries.text }}</h2>
-      <button :aria-expanded="expanded === 'series'" @click="expanded = expanded === 'series' ? '' : 'series'">同系列目录</button>
+    <nav class="series reading-nav" :aria-label="seriesLabel">
+      <h2>{{ isNote ? seriesLabel : frontmatter.readingSeries.text }}</h2>
+      <button :aria-expanded="expanded === 'series'" @click="expanded = expanded === 'series' ? '' : 'series'">{{ seriesLabel }}</button>
       <div :class="{ expanded: expanded === 'series' }">
         <ReadingLinks :entries="frontmatter.readingSeries.items" :current="'/' + page.relativePath.replace(/\.md$/, '')" />
       </div>
