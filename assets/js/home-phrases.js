@@ -12,19 +12,9 @@ function finishTyping() {
   stage.classList.remove('is-typing')
 }
 
-reducedMotion.addEventListener('change', finishTyping)
-
-setInterval(() => {
-  if (document.hidden || reducedMotion.matches) return
-
+function playTyping(phrase) {
   finishTyping()
-  phrases[current].classList.remove('is-current')
-  phrases[current].setAttribute('aria-hidden', 'true')
-  current = (current + 1) % phrases.length
-  phrases[current].removeAttribute('aria-hidden')
-  phrases[current].classList.add('is-current')
-
-  const characters = [...phrases[current].textContent]
+  const characters = [...phrase.textContent]
   let typed = 1
   output.textContent = characters[0]
   typing.hidden = false
@@ -37,4 +27,21 @@ setInterval(() => {
     }
     output.textContent += characters[typed++]
   }, 65)
-}, 4000)
+}
+
+reducedMotion.addEventListener('change', finishTyping)
+
+if (!reducedMotion.matches) playTyping(phrases[current])
+
+if (phrases.length > 1) {
+  setInterval(() => {
+    if (document.hidden || reducedMotion.matches) return
+
+    phrases[current].classList.remove('is-current')
+    phrases[current].setAttribute('aria-hidden', 'true')
+    current = (current + 1) % phrases.length
+    phrases[current].removeAttribute('aria-hidden')
+    phrases[current].classList.add('is-current')
+    playTyping(phrases[current])
+  }, 7000)
+}

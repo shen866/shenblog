@@ -5,14 +5,10 @@
     {{- range $index, $text := . }}
       <p data-phrase{{ if not $index }} class="is-current"{{ else }} aria-hidden="true"{{ end }}>{{ $text }}</p>
     {{- end }}
-    {{- if gt (len .) 1 }}
-      <p class="journal-typing" aria-hidden="true" hidden><span></span></p>
-    {{- end }}
+    <p class="journal-typing" aria-hidden="true" hidden><span></span></p>
   </div>
-  {{- if gt (len .) 1 }}
-    {{- $script := resources.Get "js/home-phrases.js" | minify | fingerprint }}
-    <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
-  {{- end }}
+  {{- $script := resources.Get "js/home-phrases.js" | minify | fingerprint }}
+  <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
 {{- end }}
 {{ partial "quote-wall.html" . }}
 <div class="journal-columns">

@@ -65,7 +65,7 @@ params:
     - 不积跬步无以至千里
     - 知之不若行之
   navbar:
-    displayTitle: false
+    title: shen
     logo:
       path: site-mark.svg
       width: 24
