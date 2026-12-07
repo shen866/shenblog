@@ -18,12 +18,19 @@ function formatDate(d?: string) {
 </script>
 
 <template>
-  <ul class="journal-list">
-    <li v-for="post in posts" :key="post.url">
-      <a :href="post.url">
-        <span>{{ post.frontmatter.title }}</span>
+  <div class="post-grid">
+    <a v-for="post in posts" :key="post.url" :href="post.url" class="post-card">
+      <div class="post-card-meta">
+        <span v-if="post.frontmatter.category" class="post-pill">
+          {{ post.frontmatter.category }}
+        </span>
         <time :datetime="post.frontmatter.date">{{ formatDate(post.frontmatter.date) }}</time>
-      </a>
-    </li>
-  </ul>
+      </div>
+      <h2 class="post-card-title">{{ post.frontmatter.title }}</h2>
+      <p v-if="post.frontmatter.description" class="post-card-desc">
+        {{ post.frontmatter.description }}
+      </p>
+      <span class="post-card-more">Continue reading →</span>
+    </a>
+  </div>
 </template>

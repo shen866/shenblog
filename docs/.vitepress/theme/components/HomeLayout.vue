@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
+import HomeBanner from './HomeBanner.vue'
 import PostMeta from './PostMeta.vue'
 import PostList from './PostList.vue'
 import { data as posts } from '../data/posts.data.js'
@@ -13,18 +14,11 @@ const notes = posts.filter(post => post.url.startsWith('/notes/'))
 <template>
   <DefaultTheme.Layout>
     <template v-if="frontmatter.layout === 'home'" #home-hero-before>
+      <HomeBanner />
       <div class="journal">
-        <header class="masthead">
-          <h1>shen 的博客</h1>
-          <p>前端开发、工程实践与人工智能笔记</p>
-        </header>
         <section v-if="articles.length" class="featured">
-          <div class="feature-label">最新文章</div>
-          <a :href="articles[0].url">
-            <h2>{{ articles[0].frontmatter.title }}</h2>
-            <p v-if="articles[0].frontmatter.description">{{ articles[0].frontmatter.description }}</p>
-            <time :datetime="articles[0].frontmatter.date">{{ articles[0].frontmatter.date }}</time>
-          </a>
+          <h2>最新文章</h2>
+          <PostList :posts="articles.slice(0, 1)" />
         </section>
         <div class="journal-columns">
           <section>
@@ -41,3 +35,36 @@ const notes = posts.filter(post => post.url.startsWith('/notes/'))
     <template #doc-before><PostMeta /></template>
   </DefaultTheme.Layout>
 </template>
+
+<style scoped>
+.journal {
+  width: min(100% - 40px, 68rem);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 64px) 0;
+}
+.journal h2 {
+  font: 700 1.5rem/1.5 'Noto Serif SC', 'Songti SC', serif;
+}
+.featured :deep(.post-grid), .journal-columns :deep(.post-grid) {
+  grid-template-columns: 1fr;
+}
+.journal-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.journal-columns header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.journal-columns header a {
+  color: var(--vp-c-brand-1);
+  font-size: .875rem;
+}
+@media (max-width: 740px) {
+  .journal-columns { grid-template-columns: 1fr; }
+}
+</style>
