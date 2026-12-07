@@ -6,6 +6,9 @@ import ReadingLinks from './ReadingLinks.vue'
 
 const { page, frontmatter } = useData()
 const expanded = ref('')
+function closeOnLink(event: MouseEvent) {
+  if (event.target instanceof Element && event.target.closest('a')) expanded.value = ''
+}
 watch(() => page.value.relativePath, () => { expanded.value = '' })
 </script>
 
@@ -14,7 +17,7 @@ watch(() => page.value.relativePath, () => { expanded.value = '' })
     <nav v-if="page.headers.length" class="chapters reading-nav" aria-label="本文章节">
       <h2>本文章节</h2>
       <button :aria-expanded="expanded === 'chapters'" @click="expanded = expanded === 'chapters' ? '' : 'chapters'">本文章节</button>
-      <div :class="{ expanded: expanded === 'chapters' }" @click="expanded = ''">
+      <div :class="{ expanded: expanded === 'chapters' }" @click="closeOnLink">
         <ReadingLinks :entries="page.headers" current="" />
       </div>
     </nav>
