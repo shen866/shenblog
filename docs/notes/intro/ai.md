@@ -1,34 +1,39 @@
 # 人工智能笔记序章
 
-读这组笔记，可以从一个问题开始：模型怎样从数据里学到规律？先读机器学习和深度学习的基础，再看神经网络如何表示输入、提取特征和更新参数。读到语言模型时，可以回头对照 Embedding 和循环层；想把各层串成一个文本分类模型，可以直接打开《实操笔记》。
+按主题浏览人工智能笔记，各章的子页面列在对应主题下。
 
 ## 目录
 
-### 基础概念
-
-- [AI人工智能](../ai-foundations)
-- [机器学习](../ai-machine-learning)
-- [深度学习的发展](../ai-deep-learning-history)
-- [深度学习数学基础](../ai-deep-learning-math)
-- [深度学习](../ai-training)
-
-### 神经网络与训练
-
-- [神经网络](../ai-neural-networks)
-- [Embedding](../ai-embedding)
-- [卷积层（CNN）](../ai-cnn)
-- [循环层](../ai-rnn)
-- [归一化层](../ai-normalization)
-- [Dropout](../ai-dropout)
-- [Adam优化器](../ai-adam)
-
-### 实践与应用
-
-- [PyTorch](../ai-pytorch)
-- [实操笔记](../ai-text-classification)
-- [语言模型](../ai-language-models)
-- [大语言模型](../ai-llm)
-- [Agent](../ai-agent-loop)
+- [AI 概述](/notes/ai-foundations)
+- [机器学习](/notes/ai-machine-learning)
+- [深度学习](/notes/ai-training)
+  - [深度学习数学基础](/notes/ai-deep-learning-math)
+  - [深度学习组件](/notes/ai-components)
+    - [BatchNorm 和 LayerNorm](/notes/ai-normalization)
+    - [CNN](/notes/ai-cnn)
+    - [RNN](/notes/ai-rnn)
+    - [LSTM 长短期记忆](/notes/ai-lstm)
+    - [Adam优化器](/notes/ai-adam)
+    - [Dropout](/notes/ai-dropout)
+    - [Embedding](/notes/ai-embedding)
+    - [Transformer](/notes/ai-transformer)
+  - [神经网络](/notes/ai-neural-networks)
+  - [文本 P 分类问题实操笔记](/notes/ai-text-classification)
+- [语言模型](/notes/ai-language-models)
+- [大语言模型](/notes/ai-llm)
+  - [语言模型怎么做文本生成](/notes/ai-generation)
+  - [BERT 为什么不适合生成](/notes/ai-bert-generation)
+  - [三种架构范式](/notes/ai-architectures)
+  - [大模型的规模与效果](/notes/ai-scaling)
+  - [SFT：从续写器到问答助手](/notes/ai-sft)
+    - [大模型的三个阶段](/notes/ai-training-stages)
+  - [API 调用](/notes/ai-api)
+- [语言模型的实际应用](/notes/ai-applications)
+  - [AI 产品概述](/notes/ai-ai-products)
+  - [数据分流](/notes/ai-routing)
+  - [信息抽取](/notes/ai-extraction)
+  - [匹配问题](/notes/ai-matching)
+  - [Agent](/notes/ai-agent-loop)
 
 ## 延伸阅读
 

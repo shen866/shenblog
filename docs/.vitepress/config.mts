@@ -17,6 +17,7 @@ function tokenize(text: string): string[] {
 }
 
 export default defineConfig({
+  markdown: { math: true },
   lang: 'zh-CN',
   title: 'shen 的博客',
   description: '一个前端程序员的个人博客，记录个人成长与前端技术',

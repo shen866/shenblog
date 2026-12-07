@@ -7,25 +7,29 @@ tags: [人工智能]
 
 # 大语言模型
 
+<b>同一个 Transformer，只换一张 L×L 的可见性表格（mask），就能从理解模型走到生成模型。</b>
 
-BERT不适合做生成式任务。
-1. 预训练目标不匹配，MLM做的是完形填空，给定双向上下文
-2. 注意力是双向的
-3. 输出长度固定。
+[语言模型怎么做文本生成](/notes/ai-generation)
 
-让模型能够生成
+[BERT 为什么不适合生成](/notes/ai-bert-generation)
 
-预训练目标换成next-token
-禁止每个token看到未来的词
-生成时可以一个一个输出
+[三种架构范式](/notes/ai-architectures)
 
-Attention回顾
-$$
+[大模型的规模与效果](/notes/ai-scaling)
 
-soft(\frac{Q \cdot K^t}{\sqrt{d_k}}) \cdot V
+[SFT：从续写器到问答助手](/notes/ai-sft)
 
-$$
+[API 调用](/notes/ai-api)
 
-全可见：BERT，理解任务
-下三角：GPT、llama,自回归
-前缀双向+后缀因果：T5、GLM，条件生成
+## 总结：八条要点速查
+
+1. <b>BERT 不能生成</b>：目标、mask、长度三处都不匹配
+2. <b>一个矩阵定任务</b>：全可见 = 理解，下三角 = 生成
+3. <b>训练并行、推理串行</b>：teacher forcing 与 KV cache
+4. <b>生成 = 受约束抽样</b>：T / top-k / top-p 三件套
+5. <b>三范式各有主场</b>：通用助手这条赛道 decoder-only 赢
+6. <b>规模可预测、能力有阈值</b>：Scaling Law + 涌现
+7. <b>知识 vs 形式</b>：预训练给知识，SFT 给形式，对齐给偏好
+8. <b>API 三件套</b>：base\_url / key / model + 重试与故障转移
+
+<b>结构几乎不变，变的是「mask、数据、loss 落在哪、参数怎么采样」。</b>
