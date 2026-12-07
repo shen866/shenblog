@@ -1,6 +1,6 @@
 ---
 title: "从词向量到语言模型"
-date: "2026-12-07"
+date: "2026-08-26"
 category: "人工智能"
 tags: [语言模型, 深度学习, NLP]
 description: "沿着文本分类的数据流理解 Embedding、RNN、LSTM，再看 BERT 和自回归生成。"

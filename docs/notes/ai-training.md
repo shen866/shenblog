@@ -1,6 +1,6 @@
 ---
 title: "神经网络怎样训练"
-date: "2026-12-07"
+date: "2026-08-25"
 category: "人工智能"
 tags: [深度学习, 神经网络, PyTorch]
 description: "从矩阵乘法、反向传播到 Adam 更新，再用验证集理解训练结果。"
