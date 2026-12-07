@@ -388,3 +388,16 @@ body.has-dark-hero .VPNavScreen .container .menu a:hover {
     font-size: 2rem;
   }
 }
+
+/* 与主导航共用展开断点，直接显示主题切换和 GitHub 链接。 */
+@media (min-width: 768px) {
+  .VPNav .VPNavBar .VPNavBarAppearance,
+  .VPNav .VPNavBar .VPNavBarSocialLinks {
+    display: flex;
+    align-items: center;
+  }
+
+  .VPNav .VPNavBar .VPNavBarExtra {
+    display: none;
+  }
+}
