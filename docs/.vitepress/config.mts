@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { seriesSidebar } from "./series-sidebar.mts"
 
 const hostname = 'https://page.shen00.top'
 
@@ -40,6 +41,7 @@ export default defineConfig({
   cleanUrls: true,
   sitemap: { hostname },
   themeConfig: {
+    sidebar: seriesSidebar(),
     siteTitle: 'shen 的博客',
     nav: [
       { text: '文章', link: '/blog/' },
@@ -70,7 +72,7 @@ export default defineConfig({
     outline: { level: [2, 3], label: '本页目录' },
     docFooter: { prev: '上一篇', next: '下一篇' },
     returnToTopLabel: '回到顶部',
-    sidebarMenuLabel: '菜单',
+    sidebarMenuLabel: '系列目录',
     darkModeSwitchLabel: '外观',
     lightModeSwitchTitle: '切换到浅色模式',
     darkModeSwitchTitle: '切换到深色模式',
