@@ -17,8 +17,17 @@ function tokenize(text: string): string[] {
   return tokens
 }
 
+const seriesByPage = seriesSidebar()
+
 export default defineConfig({
-  markdown: { math: true },
+  markdown: { math: true, headers: { level: [2, 3, 4] } },
+  transformPageData(page) {
+    const path = '/' + page.relativePath
+    const groups = seriesByPage[path] ?? (path.startsWith('/notes/ai-') ? seriesByPage['/notes/ai-'] : undefined)
+    if (Array.isArray(groups)) {
+      Object.assign(page.frontmatter, { layout: 'ReadingPage', outline: false, readingSeries: groups[0] })
+    }
+  },
   lang: 'zh-CN',
   title: 'shen 的博客',
   description: '一个前端程序员的个人博客，记录个人成长与前端技术',
@@ -41,7 +50,6 @@ export default defineConfig({
   cleanUrls: true,
   sitemap: { hostname },
   themeConfig: {
-    sidebar: seriesSidebar(),
     siteTitle: 'shen 的博客',
     nav: [
       { text: '文章', link: '/blog/' },
