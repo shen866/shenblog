@@ -2,7 +2,7 @@
 title: "BERT 为什么不适合生成"
 date: "2026-12-07"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # BERT 为什么不适合生成

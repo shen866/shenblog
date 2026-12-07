@@ -2,7 +2,7 @@
 title: "Adam优化器"
 date: "2026-08-25"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # Adam优化器

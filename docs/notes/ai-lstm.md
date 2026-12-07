@@ -2,7 +2,7 @@
 title: "LSTM 长短期记忆"
 date: "2026-12-07"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # LSTM 长短期记忆

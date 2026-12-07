@@ -2,7 +2,7 @@
 title: "SFT：从续写器到问答助手"
 date: "2026-12-07"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # SFT：从续写器到问答助手

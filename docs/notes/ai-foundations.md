@@ -2,7 +2,7 @@
 title: "AI 概述"
 date: "2026-08-17"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # AI 概述

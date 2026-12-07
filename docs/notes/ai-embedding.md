@@ -2,7 +2,7 @@
 title: "Embedding"
 date: "2026-08-26"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # Embedding

@@ -2,7 +2,7 @@
 title: "信息抽取"
 date: "2026-12-07"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # 信息抽取

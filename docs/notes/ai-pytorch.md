@@ -1,7 +1,7 @@
 ---
 title: "PyTorch"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # PyTorch

@@ -2,7 +2,7 @@
 title: "机器学习"
 date: "2026-08-15"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # 机器学习

@@ -2,7 +2,7 @@
 title: "BatchNorm 和 LayerNorm"
 date: "2026-08-31"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # BatchNorm 和 LayerNorm

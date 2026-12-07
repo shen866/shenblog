@@ -27,7 +27,8 @@ const activeTag = ref('')
 
 function readActiveTag() {
   if (typeof window === 'undefined') return
-  activeTag.value = new URLSearchParams(window.location.search).get('tag') || ''
+  const tag = new URLSearchParams(window.location.search).get('tag') || ''
+  activeTag.value = tag === '人工智能' ? 'AI' : tag
 }
 
 onMounted(readActiveTag)

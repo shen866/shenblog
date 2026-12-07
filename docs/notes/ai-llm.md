@@ -2,7 +2,7 @@
 title: "大语言模型"
 date: "2026-09-25"
 category: "人工智能"
-tags: [人工智能]
+tags: [AI]
 ---
 
 # 大语言模型
