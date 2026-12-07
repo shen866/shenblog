@@ -1,0 +1,7 @@
+{{- $pages := union (where (site.GetPage "/blog").RegularPages "Date.IsZero" false) (partial "published-notes.html" .) -}}
+{{ range $pages.GroupByDate "2006" "desc" }}
+  <section>
+    <h2>{{ .Key }}</h2>
+    {{ partial "dated-links.html" .Pages }}
+  </section>
+{{ end }}

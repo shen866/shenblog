@@ -26,7 +26,7 @@ for (let i = 0; i < sizes.length; i++) {
 }
 
 fs.writeFileSync(
-  'docs/public/favicon.ico',
+  'static/favicon.ico',
   Buffer.concat([header, ...entries, ...pngs])
 )
 console.log('favicon.ico 生成完成')

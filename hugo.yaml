@@ -1,0 +1,87 @@
+baseURL: https://page.shen00.top/
+title: shen 的博客
+theme: hextra-0.13.0
+defaultContentLanguage: zh-cn
+hasCJKLanguage: true
+timeZone: Asia/Shanghai
+enableRobotsTXT: true
+
+languages:
+  zh-cn:
+    locale: zh-CN
+
+markup:
+  tableOfContents:
+    startLevel: 2
+    endLevel: 4
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+    parser:
+      attribute:
+        title: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['$$', '$$'], ['\[', '\]']]
+          inline: [['$', '$'], ['\(', '\)']]
+
+menu:
+  main:
+    - name: 文章
+      pageRef: /blog
+      weight: 10
+    - name: 笔记
+      pageRef: /notes
+      weight: 20
+    - name: 标签
+      pageRef: /tags
+      weight: 30
+    - name: 归档
+      pageRef: /archives
+      weight: 40
+    - name: 搜索
+      params:
+        type: search
+      weight: 50
+    - name: GitHub
+      url: https://github.com/shen866
+      params:
+        icon: github
+      weight: 60
+    - name: 外观
+      params:
+        type: theme-toggle
+        icon: sun
+      weight: 70
+
+params:
+  description: 一个前端程序员的个人博客，记录个人成长与前端技术
+  navbar:
+    logo:
+      path: site-mark.svg
+      width: 24
+      height: 24
+  footer:
+    displayCopyright: true
+    displayPoweredBy: false
+  blog:
+    list:
+      sortBy: date
+      sortOrder: desc
+      displayTags: true
+      pagerSize: 20
+  dateFormat: '2006/01/02'
+  search:
+    enable: true
+    flexsearch:
+      js: vendor/flexsearch-0.8.143.js
+  mermaid:
+    js: vendor/mermaid-11.12.2.js
+  math:
+    engine: katex
+    katex:
+      base: /vendor/katex-0.16.27

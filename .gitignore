@@ -1,8 +1,10 @@
 node_modules/
-docs/.vitepress/dist/
-docs/.vitepress/cache/
+/public/
+/resources/_gen/
+/themes/hextra-*/
+/assets/vendor/
+/static/vendor/
+/.hugo_build.lock
 .DS_Store
 *.log
-# VitePress 开发时生成的临时 timestamp 缓存文件
-*.timestamp-*.mjs
 .workbuddy/

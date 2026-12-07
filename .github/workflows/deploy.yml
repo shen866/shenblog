@@ -1,4 +1,4 @@
-name: Deploy VitePress site to Pages
+name: Deploy Hugo site to Pages
 
 on:
   push:
@@ -19,28 +19,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0 # Not needed unless using lastUpdated
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.160.1'
+          extended: true
 
-      - name: Build with VitePress
-        run: npm run build
+      - name: Download theme and assets
+        run: bash scripts/setup-hugo.sh
+
+      - name: Build with Hugo
+        run: hugo --gc --minify --printPathWarnings
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: public
 
   deploy:
     environment:

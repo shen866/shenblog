@@ -1,0 +1,2 @@
+{{- /* Hugo assigns a section the newest descendant date when its own date is absent. */ -}}
+{{- return (where (where site.Pages "Section" "notes") "Params.date" "ne" nil) -}}

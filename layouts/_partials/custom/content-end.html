@@ -1,0 +1,15 @@
+{{- if and (eq .Section "blog") .IsPage -}}
+  {{- $series := .Params.series | default .Params.category -}}
+  {{- $related := slice -}}
+  {{- range (site.GetPage "/blog").RegularPages.ByTitle -}}
+    {{- if and (ne .RelPermalink $.RelPermalink) (eq (.Params.series | default .Params.category) $series) -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $related -}}
+    <details class="related-posts">
+      <summary>{{ $series }} · 系列目录</summary>
+      {{ partial "dated-links.html" $related }}
+    </details>
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,16 @@
+{{- $articles := (site.GetPage "/blog").RegularPages.ByDate.Reverse -}}
+{{- $notes := partial "published-notes.html" . -}}
+<section class="journal-intro">
+  <p>探索 · 创造 · 分享</p>
+  <p>{{ site.Params.description }}</p>
+</section>
+<div class="journal-columns">
+  <section>
+    <h2><a href="{{ "blog/" | relURL }}">最新文章</a></h2>
+    {{ partial "dated-links.html" (first 6 $articles) }}
+  </section>
+  <section>
+    <h2><a href="{{ "notes/" | relURL }}">最近笔记</a></h2>
+    {{ partial "dated-links.html" (first 5 $notes.ByDate.Reverse) }}
+  </section>
+</div>

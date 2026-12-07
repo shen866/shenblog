@@ -1,0 +1,8 @@
+{{- if and (eq .Section "notes") (isset .Params "date") -}}
+  <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006/01/02" }}</time></p>
+{{- end -}}
+{{- if and (in (slice "blog" "notes") .Section) (ne .Path (printf "/%s" .Section)) -}}
+  {{- with .GetTerms "tags" -}}
+    <p class="post-tags">{{ range . }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a> {{ end }}</p>
+  {{- end -}}
+{{- end -}}

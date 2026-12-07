@@ -1,0 +1,47 @@
+.journal-intro {
+  background: linear-gradient(120deg, #111c3c, #312e81);
+  border-radius: 1rem;
+  color: white;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  margin-block: 1.5rem 2rem;
+}
+
+.journal-intro p {
+  margin: 0;
+  color: #e0e7ff;
+}
+
+.journal-intro p:first-child {
+  color: white;
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: .5rem;
+}
+
+.journal-columns {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dated-links time {
+  color: inherit;
+  opacity: .72;
+  font-size: .85em;
+  margin-inline-start: .6rem;
+  white-space: nowrap;
+}
+
+.post-tags a {
+  margin-inline-end: .6rem;
+}
+
+.related-posts {
+  margin-block: 2rem;
+}
+
+@media (max-width: 650px) {
+  .journal-columns {
+    grid-template-columns: 1fr;
+  }
+}
