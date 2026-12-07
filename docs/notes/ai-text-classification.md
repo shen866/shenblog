@@ -50,5 +50,3 @@ tags: [人工智能]
 \*\*Dropout：\*\*torch 处理
 
 <b>FC：</b>(P, embedding\_dim) × (P, output\_dim) →
-
-> 待核对 · FC 行的两个张量按当前写法能否相乘？从一个 batch 的句子到每条句子的 P 个分类分数，各步张量的形状是什么？
