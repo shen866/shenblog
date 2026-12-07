@@ -1,8 +1,16 @@
+.journal-home {
+  width: min(calc(100% - 2 * clamp(1.25rem, 4vw, 4rem)), 90rem);
+  margin-inline: auto;
+  min-height: calc(100vh - var(--hextra-navbar-height));
+  padding-bottom: 2rem;
+  overflow-wrap: anywhere;
+}
+
 .journal-intro {
   display: grid;
   align-items: center;
   padding-block: clamp(2rem, 8vw, 5rem);
-  text-align: center;
+  text-align: start;
 }
 
 .journal-intro p {

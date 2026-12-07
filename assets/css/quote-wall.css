@@ -81,9 +81,3 @@
   .quote-wall [data-layout="tablet"] { display: none; }
   .quote-wall [data-layout="desktop"] { display: block; }
 }
-
-body:has(.quote-wall-home) #content {
-  max-width: min(90rem, 100%);
-}
-
-body:has(.quote-wall-home) .journal-intro { text-align: start; }

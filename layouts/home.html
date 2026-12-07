@@ -1,0 +1,12 @@
+{{ define "main" }}
+  {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
+  <main id="content" class="journal-home">
+    {{ partial "custom/page-begin.html" . }}
+    <div class="content">
+      {{ partial "custom/content-begin.html" . }}
+      {{ .Content }}
+      {{ partial "custom/content-end.html" . }}
+    </div>
+    {{ partial "custom/page-end.html" . }}
+  </main>
+{{ end }}
