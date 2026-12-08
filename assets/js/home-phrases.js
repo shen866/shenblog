@@ -16,6 +16,7 @@ function playTyping(phrase) {
   finishTyping()
   const characters = [...phrase.textContent]
   let typed = 1
+  typing.dataset.text = phrase.textContent
   output.textContent = characters[0]
   typing.hidden = false
   stage.classList.add('is-typing')

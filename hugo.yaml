@@ -59,7 +59,7 @@ menu:
       weight: 70
 
 params:
-  description: 我和 AI 一起把想法做成产品。这里记录我做了什么、怎么做，以及一路上学到了什么。
+  description: 这里记录我做了什么、怎么做，以及一路上学到了什么。
   homePhrases:
     - 与AI一起成长
     - 不积跬步无以至千里

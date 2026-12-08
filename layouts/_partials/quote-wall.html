@@ -6,7 +6,7 @@
   {{- end -}}
   {{- $css := resources.Get "css/quote-wall.css" | minify | fingerprint -}}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-  <section class="quote-wall" aria-label="精选文章摘录">
+  <section class="quote-wall" aria-label="精选文章摘录" data-quote-wall>
     {{- range $name, $layout := $wall.layouts -}}
       <div class="quote-wall-frame" data-layout="{{ $name }}"
         style="{{ printf "--wall-width:%v;--wall-height:%v" $layout.width $layout.height | safeCSS }}">
@@ -34,4 +34,6 @@
       </div>
     {{- end -}}
   </section>
+  {{- $script := resources.Get "js/quote-wall-depth.js" | minify | fingerprint -}}
+  <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
 {{- end -}}

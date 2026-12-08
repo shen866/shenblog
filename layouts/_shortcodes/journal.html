@@ -1,23 +1,28 @@
 {{- $articles := (site.GetPage "/blog").RegularPages.ByDate.Reverse -}}
 {{- $notes := partial "published-notes.html" . -}}
-{{- with site.Params.homePhrases }}
-  <div class="journal-intro" data-home-phrases>
-    {{- range $index, $text := . }}
-      <p data-phrase{{ if not $index }} class="is-current"{{ else }} aria-hidden="true"{{ end }}>{{ $text }}</p>
-    {{- end }}
-    <p class="journal-typing" aria-hidden="true" hidden><span></span></p>
-  </div>
-  {{- $script := resources.Get "js/home-phrases.js" | minify | fingerprint }}
-  <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
-{{- end }}
+<header class="journal-hero not-prose">
+  {{- with site.Params.homePhrases }}
+    <h1 class="journal-intro" data-home-phrases>
+      {{- range $index, $text := . }}
+        <span data-phrase{{ if not $index }} class="is-current"{{ else }} aria-hidden="true"{{ end }}>{{ $text }}</span>
+      {{- end }}
+      <span class="journal-typing" aria-hidden="true" hidden><span></span></span>
+    </h1>
+    {{- $script := resources.Get "js/home-phrases.js" | minify | fingerprint }}
+    <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+  {{- end }}
+  {{- with site.Params.description }}
+    <p>{{ . }}</p>
+  {{- end }}
+</header>
 {{ partial "quote-wall.html" . }}
-<div class="journal-columns">
+<div class="journal-columns not-prose">
   <section>
-    <h2><a href="{{ "blog/" | relURL }}">最新文章</a></h2>
+    <h2><a href="{{ "blog/" | relURL }}">最新文章 <span aria-hidden="true">↗</span></a></h2>
     {{ partial "dated-links.html" (first 6 $articles) }}
   </section>
   <section>
-    <h2><a href="{{ "notes/" | relURL }}">最新笔记</a></h2>
+    <h2><a href="{{ "notes/" | relURL }}">最新笔记 <span aria-hidden="true">↗</span></a></h2>
     {{ partial "dated-links.html" (first 5 $notes.ByDate.Reverse) }}
   </section>
 </div>

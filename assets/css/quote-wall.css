@@ -1,19 +1,65 @@
 .quote-wall {
   width: 100%;
-  margin-block: 0 clamp(2rem, 5vw, 4.5rem);
-  color: #35255c;
+  margin-block: 0 clamp(2.6rem, 5.2vw, 5rem);
 }
 
-.dark .quote-wall { color: #e0d3fb; }
-
 .quote-wall-frame {
+  --wall-surface: #f0edf8;
+  --wall-light: #fffeff;
+  --wall-haze: #d1c5ef;
+  --wall-tint: #d7e0f7;
+  --wall-line: #7b66ad26;
+  --wall-grid: #78669d13;
+  --quote-ink: #53446c;
+  --quote-distant: #65567c;
+  --quote-near: #40305f;
+  --quote-center: #2b1c49;
+  --quote-active: #5733a3;
   aspect-ratio: var(--wall-width) / var(--wall-height);
   position: relative;
   isolation: isolate;
   container-type: inline-size;
+  border-radius: clamp(.85rem, 2vw, 1.5rem);
+  background:
+    radial-gradient(ellipse at 49% 51%, var(--wall-light) 0%, transparent 59%),
+    radial-gradient(ellipse at 7% 100%, var(--wall-haze), transparent 62%),
+    radial-gradient(ellipse at 100% 0%, var(--wall-tint), transparent 60%),
+    var(--wall-surface);
+  box-shadow: inset 0 0 0 1px var(--wall-line);
+}
+
+.dark .quote-wall-frame {
+  --wall-surface: #191625;
+  --wall-light: #2c2440;
+  --wall-haze: #352658;
+  --wall-tint: #252d4b;
+  --wall-line: #bba5f335;
+  --wall-grid: #bba5f318;
+  --quote-ink: #c1b4da;
+  --quote-distant: #ac9dc4;
+  --quote-near: #e2d6f8;
+  --quote-center: #faf5ff;
+  --quote-active: #d6beff;
+}
+
+.quote-wall-frame::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  z-index: -1;
+  border-radius: inherit;
+  background-image:
+    linear-gradient(var(--wall-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--wall-grid) 1px, transparent 1px);
+  background-size: clamp(16px, 3.3cqw, 42px) clamp(16px, 3.3cqw, 42px);
+  background-position: center;
+  mask-image: radial-gradient(ellipse, transparent 21%, #000 76%);
+  pointer-events: none;
 }
 
 .quote-wall-box {
+  --quote-plane: 2px;
+  --quote-blur: 0px;
   position: absolute;
   left: calc(var(--quote-x) * 1%);
   top: calc(var(--quote-y) * 1%);
@@ -21,8 +67,25 @@
   height: calc(var(--quote-h) * 1%);
   display: grid;
   place-items: center;
-  color: inherit;
+  color: var(--quote-ink);
   text-decoration: none;
+}
+
+.quote-wall-box:nth-child(3n + 2) {
+  --quote-plane: 4px;
+  --quote-blur: .28px;
+  color: var(--quote-near);
+}
+
+.quote-wall-box:nth-child(3n + 3) {
+  --quote-plane: -2px;
+  --quote-blur: .65px;
+  color: var(--quote-distant);
+}
+
+.quote-wall-box:first-child {
+  --quote-plane: 0px;
+  color: var(--quote-center);
 }
 
 .quote-wall-text {
@@ -31,6 +94,14 @@
   font-size: calc(var(--quote-size) * 1cqw);
   font-weight: var(--quote-weight);
   line-height: 1.12;
+}
+
+.quote-wall-box > .quote-wall-text {
+  filter: blur(var(--quote-blur));
+}
+
+.quote-wall-box:first-child > .quote-wall-text {
+  text-shadow: 0 0 .85em var(--wall-haze);
 }
 
 [data-direction="upright"] > .quote-wall-text {
@@ -54,9 +125,33 @@
   }
 }
 
+.quote-wall-box:is(:hover, :focus-visible) > .quote-wall-text {
+  color: var(--quote-active);
+  filter: none;
+}
+
 .quote-wall-box:is(:hover, :focus) { z-index: 2; }
-.quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #7350be; }
-.dark .quote-wall-box:is(:hover, :focus-visible) .quote-wall-text { color: #c3adff; }
+
+.quote-wall-box:focus-visible {
+  outline: 2px solid var(--quote-active);
+  outline-offset: 2px;
+  border-radius: .15rem;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .quote-wall-frame::before {
+    background-position-x: calc(50% + var(--wall-pan-x, 0) * -12px);
+    background-position-y: calc(50% + var(--wall-pan-y, 0) * -9px);
+  }
+
+  .quote-wall-box {
+    transform: translate(
+      calc(var(--wall-pan-x, 0) * var(--quote-plane)),
+      calc(var(--wall-pan-y, 0) * var(--quote-plane))
+    );
+    transition: transform 180ms ease-out;
+  }
+}
 
 .quote-wall-tip {
   --tip-width: min(18rem, 90cqw);
@@ -77,10 +172,15 @@
   pointer-events: none;
   visibility: hidden;
   opacity: 0;
+  transition: none;
 }
 
 .quote-wall-box[data-tip-above] > .quote-wall-tip { top: auto; bottom: calc(100% + 6px); }
 .quote-wall-box:is(:hover, :focus-visible) > .quote-wall-tip { visibility: visible; opacity: 1; }
+
+.quote-wall-box:hover:not(:focus-visible) > .quote-wall-tip {
+  transition: visibility 0s 500ms, opacity 0s 500ms;
+}
 
 .quote-wall [data-layout] { display: none; }
 .quote-wall [data-layout="mobile"] { display: block; }
@@ -91,4 +191,8 @@
 @media (min-width: 1050px) {
   .quote-wall [data-layout="tablet"] { display: none; }
   .quote-wall [data-layout="desktop"] { display: block; }
+}
+
+@media (max-width: 649px) {
+  .quote-wall-box:nth-child(3n + 3) { --quote-blur: .38px; }
 }
