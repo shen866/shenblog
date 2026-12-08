@@ -1,4 +1,5 @@
 import { keepMusicDuringNavigation } from "./music-navigation.js";
+import { createMusicPulse } from "./music-pulse.js";
 
 const player = document.querySelector("[data-music-player]");
 
@@ -23,11 +24,17 @@ function startPlayer(root) {
   let currentIndex = 0;
   let playRequest = 0;
   let playbackError = "";
+  let pulse = 0;
+  const preparePulse = createMusicPulse(audio, (level) => {
+    pulse = level;
+    view.container.style.setProperty("--music-pulse", pulse);
+  });
 
   function syncView() {
     const track = tracks[currentIndex];
     const playing = !audio.paused && !audio.ended;
     const label = playing ? "暂停" : "播放";
+    view.ball.setAttribute("aria-label", playing ? `音乐播放器：${track.title}播放中` : "音乐播放器");
     view.title.textContent = track.title;
     view.artist.textContent = track.artist;
     if (track.cover && view.cover.getAttribute("src") !== track.cover) {
@@ -54,6 +61,7 @@ function startPlayer(root) {
   async function playTrack(index) {
     const request = ++playRequest;
     playbackError = "";
+    preparePulse();
 
     if (index !== currentIndex || !audio.hasAttribute("src") || audio.error) {
       currentIndex = index;
@@ -70,6 +78,8 @@ function startPlayer(root) {
 
   function connectPlayer(container) {
     const controls = {
+      container,
+      ball: container.querySelector("[data-music-ball]"),
       title: container.querySelector("[data-title]"),
       artist: container.querySelector("[data-artist]"),
       cover: container.querySelector("[data-cover]"),
@@ -79,6 +89,38 @@ function startPlayer(root) {
       pauseIcon: container.querySelector("[data-pause-icon]"),
       status: container.querySelector("[data-playback-status]"),
     };
+
+    const panel = container.querySelector("#music-panel");
+    const page = container.ownerDocument;
+
+    function setPanelOpen(open) {
+      if (!open && panel.contains(page.activeElement)) controls.ball.focus({ preventScroll: true });
+      panel.inert = !open;
+      container.toggleAttribute("data-open", open);
+      controls.ball.setAttribute("aria-expanded", String(open));
+    }
+
+    container.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") setPanelOpen(true);
+    });
+
+    container.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse") setPanelOpen(false);
+    });
+
+    controls.ball.addEventListener("click", (event) => {
+      setPanelOpen(event.pointerType === "mouse" || panel.inert);
+    });
+
+    page.addEventListener("click", (event) => {
+      if (!panel.inert && !container.contains(event.target)) setPanelOpen(false);
+    });
+
+    container.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || panel.inert) return;
+      event.stopPropagation();
+      setPanelOpen(false);
+    });
 
     controls.toggle.addEventListener("click", () => {
       if (audio.paused || audio.ended) {
@@ -110,6 +152,7 @@ function startPlayer(root) {
     if (controls.cover.complete && !controls.cover.naturalWidth) showCoverPlaceholder();
 
     view = controls;
+    view.container.style.setProperty("--music-pulse", pulse);
     syncView();
   }
 
