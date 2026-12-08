@@ -12,6 +12,10 @@
         style="{{ printf "--wall-width:%v;--wall-height:%v" $layout.width $layout.height | safeCSS }}">
         {{- range $index, $box := $layout.placements -}}
           {{- $entry := index $entries $box.id -}}
+          {{- $page := site.GetPage (strings.TrimSuffix "/" $entry.url) -}}
+          {{- if not (and $page $page.File $page.RelPermalink) -}}
+            {{- continue -}}
+          {{- end -}}
           {{- $tipID := printf "home-quote-%s-%d" $name $index -}}
           {{- $style := printf "--quote-x:%.6f;--quote-y:%.6f;--quote-w:%.6f;--quote-h:%.6f;--quote-size:%.6f;--quote-weight:%v;--quote-order:%d"
             (math.Div (mul 100.0 $box.x) $layout.width)

@@ -34,9 +34,6 @@ menu:
     - name: 文章
       pageRef: /blog
       weight: 10
-    - name: 笔记
-      pageRef: /notes
-      weight: 20
     - name: 标签
       pageRef: /tags
       weight: 30

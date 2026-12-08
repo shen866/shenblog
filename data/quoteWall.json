@@ -1,502 +1,7 @@
 {
   "version": 1,
-  "seed": 815661487,
+  "seed": 3070551675,
   "candidates": [
-    {
-      "source": "content/notes/ai/ai-applications/ai-ai-products.md",
-      "title": "AI 产品概述",
-      "url": "/notes/ai/ai-applications/ai-ai-products/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "0a4cb990764fe4cb",
-      "text": "RAG 检索",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-ai-products.md",
-      "title": "AI 产品概述",
-      "url": "/notes/ai/ai-applications/ai-ai-products/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "eb06ec0a6510c5c4",
-      "text": "同一批样本、同一套指标，方案之间才可比",
-      "kind": "principle",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-extraction.md",
-      "title": "信息抽取",
-      "url": "/notes/ai/ai-applications/ai-extraction/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "5c2cdf8b4db958b0",
-      "text": "严格执行 BIO 规则需要在解码时屏蔽非法转移。",
-      "kind": "principle",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-extraction.md",
-      "title": "信息抽取",
-      "url": "/notes/ai/ai-applications/ai-extraction/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "8e9e032087e12c8f",
-      "text": "约束解码可保证 JSON 语法或字段结构合法。字段值是否来自原文、角色是否属于当前事件，仍需单独校验。",
-      "kind": "conclusion",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-matching.md",
-      "title": "匹配问题",
-      "url": "/notes/ai/ai-applications/ai-matching/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "852f023c20ebc64e",
-      "text": "双塔模型",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-matching.md",
-      "title": "匹配问题",
-      "url": "/notes/ai/ai-applications/ai-matching/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "df549116f0186fb0",
-      "text": "双塔粗召回 + Cross-Encoder精排",
-      "kind": "principle",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-routing.md",
-      "title": "数据分流",
-      "url": "/notes/ai/ai-applications/ai-routing/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "1912e094eb6b658f",
-      "text": "模型自报的置信度需要单独验证。",
-      "kind": "principle",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-routing.md",
-      "title": "数据分流",
-      "url": "/notes/ai/ai-applications/ai-routing/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "8e09699618b38b2d",
-      "text": "Macro-F1 对各类别的 F1 等权平均。",
-      "kind": "conclusion",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-api.md",
-      "title": "API 调用",
-      "url": "/notes/ai/ai-llm/ai-api/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "61d006af42109d64",
-      "text": "费用 ≈ 输入 tokens × 输入价 + 输出 tokens × 输出价",
-      "kind": "formula",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-api.md",
-      "title": "API 调用",
-      "url": "/notes/ai/ai-llm/ai-api/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "e7423377d470d24c",
-      "text": "指数退避",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-architectures.md",
-      "title": "三种架构范式",
-      "url": "/notes/ai/ai-llm/ai-architectures/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "19e6db21c192eb14",
-      "text": "Encoder-Decoder",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-architectures.md",
-      "title": "三种架构范式",
-      "url": "/notes/ai/ai-llm/ai-architectures/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "2ba3d51cba012b32",
-      "text": "Decoder-only",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-bert-generation.md",
-      "title": "BERT 为什么不适合生成",
-      "url": "/notes/ai/ai-llm/ai-bert-generation/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "82d4c4ca223d6a55",
-      "text": "因果掩码",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-bert-generation.md",
-      "title": "BERT 为什么不适合生成",
-      "url": "/notes/ai/ai-llm/ai-bert-generation/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "a6d12b95712594f2",
-      "text": "BERT 为什么不适合生成",
-      "kind": "question",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-generation.md",
-      "title": "语言模型怎么做文本生成",
-      "url": "/notes/ai/ai-llm/ai-generation/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "682d9addf8aacb6a",
-      "text": "Top-P（核采样）",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-generation.md",
-      "title": "语言模型怎么做文本生成",
-      "url": "/notes/ai/ai-llm/ai-generation/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "b423e0425653fd8d",
-      "text": "语言模型怎么做文本生成",
-      "kind": "question",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-scaling.md",
-      "title": "大模型的规模与效果",
-      "url": "/notes/ai/ai-llm/ai-scaling/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "05bd43d448603886",
-      "text": "CoT（Chain-of-Thought，思维链）",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-scaling.md",
-      "title": "大模型的规模与效果",
-      "url": "/notes/ai/ai-llm/ai-scaling/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "231c17e1815631f4",
-      "text": "ICL（In-Context Learning，上下文学习）：不改权重，用示例换任务",
-      "kind": "conclusion",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-sft/_index.md",
-      "title": "SFT：从续写器到问答助手",
-      "url": "/notes/ai/ai-llm/ai-sft/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "045c84dac362ea97",
-      "text": "灾难性遗忘",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-sft/_index.md",
-      "title": "SFT：从续写器到问答助手",
-      "url": "/notes/ai/ai-llm/ai-sft/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "67bfbba8b01efeba",
-      "text": "为什么 SFT 不能替代预训练？",
-      "kind": "question",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-sft/ai-training-stages.md",
-      "title": "大模型的三个阶段",
-      "url": "/notes/ai/ai-llm/ai-sft/ai-training-stages/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "456ff8d2bc6f19f1",
-      "text": "LoRA（Low-Rank Adaptation，低秩适配）",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-llm/ai-sft/ai-training-stages.md",
-      "title": "大模型的三个阶段",
-      "url": "/notes/ai/ai-llm/ai-sft/ai-training-stages/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "833c39e0cfd5269f",
-      "text": "DPO（Direct Preference Optimization，直接偏好优化）",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/_index.md",
-      "title": "深度学习组件",
-      "url": "/notes/ai/ai-training/ai-components/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "dc5ac6bb2ce71c21",
-      "text": "权重共享：同一个卷积核在整个序列上滑动，参数量不随输入变大",
-      "kind": "conclusion",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/_index.md",
-      "title": "深度学习组件",
-      "url": "/notes/ai/ai-training/ai-components/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "e22f35fc9da6fd55",
-      "text": "局部感受野",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-lstm.md",
-      "title": "LSTM 长短期记忆",
-      "url": "/notes/ai/ai-training/ai-components/ai-lstm/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "0455e39762ede2f3",
-      "text": "LSTM 长短期记忆",
-      "kind": "term",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-lstm.md",
-      "title": "LSTM 长短期记忆",
-      "url": "/notes/ai/ai-training/ai-components/ai-lstm/",
-      "date": "2026-12-07",
-      "description": "",
-      "id": "253fb43941d96fed",
-      "text": "LSTM：三个门控制信息流",
-      "kind": "conclusion",
-      "weight": 2.0
-    },
-    {
-      "source": "content/notes/ai/ai-language-models.md",
-      "title": "语言模型",
-      "url": "/notes/ai/ai-language-models/",
-      "date": "2026-09-16",
-      "description": "",
-      "id": "a26ae5a34d3fceaf",
-      "text": "Kneser-Ney 平滑",
-      "kind": "term",
-      "weight": 1.633803
-    },
-    {
-      "source": "content/notes/ai/ai-language-models.md",
-      "title": "语言模型",
-      "url": "/notes/ai/ai-language-models/",
-      "date": "2026-09-16",
-      "description": "",
-      "id": "dd558ee7cde51d98",
-      "text": "N-gram 语言模型",
-      "kind": "term",
-      "weight": 1.633803
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
-      "title": "Agent",
-      "url": "/notes/ai/ai-applications/ai-agent-loop/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "198a79654362236a",
-      "text": "Agent = 模型 + 记忆 + 工具 + 规划 + 循环",
-      "kind": "conclusion",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-applications/ai-agent-loop.md",
-      "title": "Agent",
-      "url": "/notes/ai/ai-applications/ai-agent-loop/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "73bad7c9440ec663",
-      "text": "ReAct 循环",
-      "kind": "term",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-cnn.md",
-      "title": "CNN",
-      "url": "/notes/ai/ai-training/ai-components/ai-cnn/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "83e17607274bb7ae",
-      "text": "文本上的卷积",
-      "kind": "term",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
-      "title": "BatchNorm 和 LayerNorm",
-      "url": "/notes/ai/ai-training/ai-components/ai-normalization/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "684ecef8c87e48b5",
-      "text": "BatchNorm",
-      "kind": "term",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-normalization.md",
-      "title": "BatchNorm 和 LayerNorm",
-      "url": "/notes/ai/ai-training/ai-components/ai-normalization/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "a96469af3d7e8361",
-      "text": "LayerNorm",
-      "kind": "term",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
-      "title": "RNN",
-      "url": "/notes/ai/ai-training/ai-components/ai-rnn/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "131fc8a6b62b2829",
-      "text": "隐状态充当记忆，在序列中传递信息",
-      "kind": "conclusion",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-rnn.md",
-      "title": "RNN",
-      "url": "/notes/ai/ai-training/ai-components/ai-rnn/",
-      "date": "2026-08-31",
-      "description": "",
-      "id": "b801171aae5ecbb8",
-      "text": "为什么需要 RNN",
-      "kind": "question",
-      "weight": 1.605634
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
-      "title": "Embedding",
-      "url": "/notes/ai/ai-training/ai-components/ai-embedding/",
-      "date": "2026-08-26",
-      "description": "",
-      "id": "1fffc6bab9e64352",
-      "text": "Embedding 本质是一张查找表",
-      "kind": "conclusion",
-      "weight": 1.507042
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-components/ai-embedding.md",
-      "title": "Embedding",
-      "url": "/notes/ai/ai-training/ai-components/ai-embedding/",
-      "date": "2026-08-26",
-      "description": "",
-      "id": "3c337c57ee27773c",
-      "text": "One-Hot 编码",
-      "kind": "term",
-      "weight": 1.507042
-    },
-    {
-      "source": "content/notes/ai/ai-training/_index.md",
-      "title": "深度学习",
-      "url": "/notes/ai/ai-training/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "a174dc3e3d9e969c",
-      "text": "测试集：最终评估模型水平，从未见过的新数据",
-      "kind": "conclusion",
-      "weight": 1.478873
-    },
-    {
-      "source": "content/notes/ai/ai-training/_index.md",
-      "title": "深度学习",
-      "url": "/notes/ai/ai-training/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "f6a7763427a72526",
-      "text": "交叉验证",
-      "kind": "term",
-      "weight": 1.478873
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-neural-networks.md",
-      "title": "神经网络",
-      "url": "/notes/ai/ai-training/ai-neural-networks/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "33ec999399f3a496",
-      "text": "小批量梯度下降（Mini-batch SGD）",
-      "kind": "term",
-      "weight": 1.478873
-    },
-    {
-      "source": "content/notes/ai/ai-training/ai-neural-networks.md",
-      "title": "神经网络",
-      "url": "/notes/ai/ai-training/ai-neural-networks/",
-      "date": "2026-08-25",
-      "description": "",
-      "id": "7620c045681ded44",
-      "text": "全连接层（Fully Connected Layer）",
-      "kind": "term",
-      "weight": 1.478873
-    },
-    {
-      "source": "content/notes/ai/ai-foundations.md",
-      "title": "AI 概述",
-      "url": "/notes/ai/ai-foundations/",
-      "date": "2026-08-17",
-      "description": "",
-      "id": "04f9ea79dcafd5ac",
-      "text": "机器学习是人工智能的子集",
-      "kind": "conclusion",
-      "weight": 1.422535
-    },
-    {
-      "source": "content/notes/ai/ai-foundations.md",
-      "title": "AI 概述",
-      "url": "/notes/ai/ai-foundations/",
-      "date": "2026-08-17",
-      "description": "",
-      "id": "26e2f8e8af83667f",
-      "text": "深度学习是机器学习的子集",
-      "kind": "conclusion",
-      "weight": 1.422535
-    },
-    {
-      "source": "content/notes/ai/ai-machine-learning.md",
-      "title": "机器学习",
-      "url": "/notes/ai/ai-machine-learning/",
-      "date": "2026-08-15",
-      "description": "",
-      "id": "422c7d4d3cedc5f3",
-      "text": "PCA（主成分分析）",
-      "kind": "term",
-      "weight": 1.394366
-    },
-    {
-      "source": "content/notes/ai/ai-machine-learning.md",
-      "title": "机器学习",
-      "url": "/notes/ai/ai-machine-learning/",
-      "date": "2026-08-15",
-      "description": "",
-      "id": "837486bdd6b55c2f",
-      "text": "有监督学习：用带有正确答案的数据训练模型",
-      "kind": "conclusion",
-      "weight": 1.394366
-    },
     {
       "source": "content/blog/npm-mcp-guide.md",
       "title": "如何使用 npm 搭建一个 MCP 服务并接入 Claude Code",
@@ -506,7 +11,7 @@
       "id": "d0337994d6c7c7ae",
       "text": "JSON-RPC 2.0",
       "kind": "term",
-      "weight": 1.366197
+      "weight": 2
     },
     {
       "source": "content/blog/npm-mcp-guide.md",
@@ -517,7 +22,18 @@
       "id": "db5663f9dbf05b8a",
       "text": "MCP（Model Context Protocol）",
       "kind": "term",
-      "weight": 1.366197
+      "weight": 2
+    },
+    {
+      "source": "content/blog/nodejs-agent-architecture.md",
+      "title": "用 Node.js 从零构建一个 Agent 运行时：基于 aura-agent 的架构拆解",
+      "url": "/blog/nodejs-agent-architecture/",
+      "date": "2026-06-18",
+      "description": "基于真实开源项目 aura-agent，拆解 Agent 的六大核心要素：ReAct 循环、工具系统、记忆系统、MCP 协议、技能注入、流式传输。不讲故事，直接看代码。",
+      "id": "41a0b0256f42a885",
+      "text": "对话历史与上下文截断",
+      "kind": "term",
+      "weight": 1.916667
     },
     {
       "source": "content/blog/nodejs-agent-architecture.md",
@@ -528,18 +44,7 @@
       "id": "434851a2566626df",
       "text": "TF-IDF + 余弦相似度",
       "kind": "term",
-      "weight": 1.338028
-    },
-    {
-      "source": "content/blog/nodejs-agent-architecture.md",
-      "title": "用 Node.js 从零构建一个 Agent 运行时：基于 aura-agent 的架构拆解",
-      "url": "/blog/nodejs-agent-architecture/",
-      "date": "2026-06-18",
-      "description": "基于真实开源项目 aura-agent，拆解 Agent 的六大核心要素：ReAct 循环、工具系统、记忆系统、MCP 协议、技能注入、流式传输。不讲故事，直接看代码。",
-      "id": "ae770452e2aae52e",
-      "text": "上下文截断",
-      "kind": "term",
-      "weight": 1.338028
+      "weight": 1.916667
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -550,7 +55,7 @@
       "id": "34a0e98e574e7440",
       "text": "多阶段构建",
       "kind": "term",
-      "weight": 1.309859
+      "weight": 1.833333
     },
     {
       "source": "content/blog/docker-compose-guide.md",
@@ -561,29 +66,7 @@
       "id": "9f891f86b0325910",
       "text": "先复制依赖文件（package.json、pnpm-lock.yaml），再复制代码。",
       "kind": "principle",
-      "weight": 1.309859
-    },
-    {
-      "source": "content/notes/engineering/claude-code-guide.md",
-      "title": "Claude Code 实战笔记",
-      "url": "/notes/engineering/claude-code-guide/",
-      "date": "2026-06-17",
-      "description": "Claude Code 接入国产模型、工程化配置与高效使用指南",
-      "id": "5935e46ce43a9961",
-      "text": "指定具体文件或目录，避免让 Claude 扫描整个代码库",
-      "kind": "principle",
-      "weight": 1.309859
-    },
-    {
-      "source": "content/notes/engineering/claude-code-guide.md",
-      "title": "Claude Code 实战笔记",
-      "url": "/notes/engineering/claude-code-guide/",
-      "date": "2026-06-17",
-      "description": "Claude Code 接入国产模型、工程化配置与高效使用指南",
-      "id": "988767640e05363a",
-      "text": "修改文件前先读取完整内容",
-      "kind": "principle",
-      "weight": 1.309859
+      "weight": 1.833333
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -594,7 +77,7 @@
       "id": "0df1df36376f3c7b",
       "text": "Token 表按\"使用场景\"组织，而不是按字母顺序",
       "kind": "principle",
-      "weight": 1.253521
+      "weight": 1.75
     },
     {
       "source": "content/blog/ai-coding-ui-guidelines.md",
@@ -605,7 +88,7 @@
       "id": "cdafe7267a7fdeae",
       "text": "规则必须可验证，最好有代码对比",
       "kind": "principle",
-      "weight": 1.253521
+      "weight": 1.75
     },
     {
       "source": "content/blog/vue-project-code-guidelines.md",
@@ -616,7 +99,7 @@
       "id": "098668a7c69f4f28",
       "text": "类型不确定时使用 unknown + 类型守卫。",
       "kind": "principle",
-      "weight": 1.253521
+      "weight": 1.75
     },
     {
       "source": "content/blog/vue-project-code-guidelines.md",
@@ -627,7 +110,7 @@
       "id": "66318146d7191169",
       "text": "优先组合而非重复",
       "kind": "principle",
-      "weight": 1.253521
+      "weight": 1.75
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -638,7 +121,7 @@
       "id": "2d79931e89c70f1e",
       "text": "语义化版本（SemVer）",
       "kind": "term",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/ci-cd-practice.md",
@@ -649,7 +132,7 @@
       "id": "e8a5d90c1fe6361f",
       "text": "CI 环境必须锁定依赖版本，避免锁文件不一致导致的构建问题",
       "kind": "principle",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -660,7 +143,7 @@
       "id": "5e2cc3aa325bc73a",
       "text": "测试下沉：能用 Node 就不走 jsdom，能走 jsdom 就不开浏览器",
       "kind": "principle",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/vue-engineering-patterns.md",
@@ -671,7 +154,7 @@
       "id": "7ba5bfeff3647cc0",
       "text": "用 import/no-restricted-paths 明确每个目录的职责和依赖方向。",
       "kind": "principle",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -682,7 +165,7 @@
       "id": "aa78cbc5b19f0923",
       "text": "通过最长递增子序列找出不需要移动的节点，只移动必须移动的节点，最小化 DOM 操作。",
       "kind": "conclusion",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/vue3-vdom-diff.md",
@@ -693,7 +176,7 @@
       "id": "ef19e9878e07922e",
       "text": "patchFlag 是在生成 VNode 阶段产生的，它标记了元素哪些部分是动态的，用来在 Diff 中进行性能优化。",
       "kind": "conclusion",
-      "weight": 1.197183
+      "weight": 1.583333
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -704,7 +187,7 @@
       "id": "c1deaeb6fa54ae6e",
       "text": "生成器不仅可以向外产出值，还可以通过 next(value) 向内部传入数据",
       "kind": "conclusion",
-      "weight": 1.112676
+      "weight": 1.333333
     },
     {
       "source": "content/blog/genetator-iterator.md",
@@ -715,7 +198,7 @@
       "id": "e41ccd8aacd52b2c",
       "text": "生成器内的 return 会结束迭代，将 done 设为 true",
       "kind": "conclusion",
-      "weight": 1.112676
+      "weight": 1.333333
     },
     {
       "source": "content/blog/vue3-vs-vue2.md",
@@ -726,7 +209,7 @@
       "id": "c500dc803d3643cf",
       "text": "vue3的template模板支持多个根标签",
       "kind": "conclusion",
-      "weight": 1.084507
+      "weight": 1.25
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -737,7 +220,7 @@
       "id": "5c6052c90010196a",
       "text": "Vue 2 的 diff 算法基于 snabbdom 修改而来，核心策略是同层比较和双端比较。",
       "kind": "conclusion",
-      "weight": 1.070423
+      "weight": 1.208333
     },
     {
       "source": "content/blog/vue-diff.md",
@@ -748,7 +231,7 @@
       "id": "7d75bdbb995c66c7",
       "text": "避免使用 index 作为 key，当列表排序、插入、删除时会导致误判",
       "kind": "principle",
-      "weight": 1.070423
+      "weight": 1.208333
     },
     {
       "source": "content/blog/cross_origin_guide.md",
@@ -759,7 +242,7 @@
       "id": "5580a3b662902dc0",
       "text": "postMessage 必须验证 origin",
       "kind": "principle",
-      "weight": 1.042254
+      "weight": 1.125
     },
     {
       "source": "content/blog/cross_origin_guide.md",
@@ -770,7 +253,7 @@
       "id": "6a400479a58b0611",
       "text": "如果两个 URL 的协议（protocol）、域名（host）、端口（port）都相同，则它们是同源的。",
       "kind": "conclusion",
-      "weight": 1.042254
+      "weight": 1.125
     },
     {
       "source": "content/blog/js-type-check.md",
@@ -781,7 +264,7 @@
       "id": "59eaa593ae990990",
       "text": "Array.isArray 直接识别数组，跨 realm 也适用。",
       "kind": "conclusion",
-      "weight": 1.014085
+      "weight": 1.041667
     },
     {
       "source": "content/blog/js-type-check.md",
@@ -792,7 +275,7 @@
       "id": "c90cc3fe364c12fd",
       "text": "typeof null 会返回 \"object\"，所以检查 null 要用 value === null。",
       "kind": "conclusion",
-      "weight": 1.014085
+      "weight": 1.041667
     }
   ],
   "layouts": {
@@ -801,174 +284,94 @@
       "height": 320,
       "placements": [
         {
-          "id": "df549116f0186fb0",
-          "x": 47,
+          "id": "66318146d7191169",
+          "x": 110,
           "y": 148,
-          "width": 266,
+          "width": 140,
           "height": 24,
           "size": 17,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "2ba3d51cba012b32",
-          "x": 164,
-          "y": 28,
-          "width": 24,
-          "height": 113,
-          "size": 17,
+          "id": "41a0b0256f42a885",
+          "x": 257,
+          "y": 39,
+          "width": 30,
+          "height": 234,
+          "size": 23,
           "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "cdafe7267a7fdeae",
-          "x": 88,
-          "y": 179,
-          "width": 184,
-          "height": 18,
-          "size": 12,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "8e09699618b38b2d",
-          "x": 39,
-          "y": 205,
-          "width": 267,
-          "height": 22,
-          "size": 16,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "045c84dac362ea97",
-          "x": 195,
-          "y": 122,
-          "width": 74,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "b801171aae5ecbb8",
-          "x": 54,
-          "y": 119,
-          "width": 101,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 206,
-          "y": 28,
-          "width": 28,
-          "height": 88,
-          "size": 21,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "26e2f8e8af83667f",
-          "x": 84,
-          "y": 235,
-          "width": 160,
-          "height": 19,
-          "size": 13,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7620c045681ded44",
-          "x": 31,
-          "y": 263,
-          "width": 315,
-          "height": 26,
-          "size": 19,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "852f023c20ebc64e",
-          "x": 98,
-          "y": 86,
-          "width": 60,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "a26ae5a34d3fceaf",
-          "x": 278,
-          "y": 9,
-          "width": 20,
-          "height": 118,
-          "size": 14,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "0a4cb990764fe4cb",
-          "x": 242,
-          "y": 21,
-          "width": 28,
-          "height": 94,
-          "size": 21,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "0455e39762ede2f3",
-          "x": 38,
-          "y": 58,
-          "width": 117,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ae770452e2aae52e",
-          "x": 15,
-          "y": 90,
-          "width": 74,
-          "height": 20,
-          "size": 14,
-          "weight": 750,
-          "direction": "horizontal"
+          "direction": "upright"
         },
         {
           "id": "d0337994d6c7c7ae",
-          "x": 251,
-          "y": 235,
-          "width": 99,
-          "height": 19,
-          "size": 13,
+          "x": 67,
+          "y": 104,
+          "width": 178,
+          "height": 32,
+          "size": 25,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "684ecef8c87e48b5",
-          "x": 70,
-          "y": 31,
-          "width": 76,
-          "height": 19,
-          "size": 13,
+          "id": "cdafe7267a7fdeae",
+          "x": 22,
+          "y": 186,
+          "width": 229,
+          "height": 21,
+          "size": 15,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "2d79931e89c70f1e",
+          "x": 61,
+          "y": 281,
+          "width": 246,
+          "height": 30,
+          "size": 23,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "73bad7c9440ec663",
-          "x": 281,
-          "y": 179,
-          "width": 71,
-          "height": 19,
-          "size": 13,
+          "id": "434851a2566626df",
+          "x": 24,
+          "y": 213,
+          "width": 225,
+          "height": 31,
+          "size": 24,
           "weight": 600,
           "direction": "horizontal"
+        },
+        {
+          "id": "34a0e98e574e7440",
+          "x": 138,
+          "y": 73,
+          "width": 84,
+          "height": 22,
+          "size": 16,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "c500dc803d3643cf",
+          "x": 37,
+          "y": 10,
+          "width": 254,
+          "height": 21,
+          "size": 15,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "5580a3b662902dc0",
+          "x": 295,
+          "y": 52,
+          "width": 19,
+          "height": 184,
+          "size": 13,
+          "weight": 600,
+          "direction": "rotated"
         }
       ]
     },
@@ -977,203 +380,83 @@
       "height": 350,
       "placements": [
         {
-          "id": "df549116f0186fb0",
-          "x": 172,
-          "y": 158,
-          "width": 416,
-          "height": 35,
-          "size": 27,
+          "id": "c1deaeb6fa54ae6e",
+          "x": 160,
+          "y": 165,
+          "width": 441,
+          "height": 20,
+          "size": 14,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "2ba3d51cba012b32",
-          "x": 113,
-          "y": 39,
-          "width": 48,
-          "height": 246,
-          "size": 39,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "cdafe7267a7fdeae",
-          "x": 598,
-          "y": 105,
+          "id": "41a0b0256f42a885",
+          "x": 363,
+          "y": 195,
           "width": 18,
-          "height": 184,
+          "height": 124,
           "size": 12,
           "weight": 600,
           "direction": "upright"
         },
         {
-          "id": "8e09699618b38b2d",
-          "x": 216,
-          "y": 202,
-          "width": 373,
-          "height": 30,
-          "size": 23,
+          "id": "9f891f86b0325910",
+          "x": 204,
+          "y": 138,
+          "width": 376,
+          "height": 18,
+          "size": 12,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "045c84dac362ea97",
-          "x": 387,
-          "y": 68,
-          "width": 21,
-          "height": 79,
-          "size": 15,
-          "weight": 750,
+          "id": "66318146d7191169",
+          "x": 115,
+          "y": 81,
+          "width": 34,
+          "height": 212,
+          "size": 26,
+          "weight": 600,
           "direction": "rotated"
-        },
-        {
-          "id": "b801171aae5ecbb8",
-          "x": 237,
-          "y": 125,
-          "width": 130,
-          "height": 24,
-          "size": 17,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 418,
-          "y": 118,
-          "width": 88,
-          "height": 28,
-          "size": 21,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "26e2f8e8af83667f",
-          "x": 212,
-          "y": 244,
-          "width": 340,
-          "height": 36,
-          "size": 28,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "c1deaeb6fa54ae6e",
-          "x": 96,
-          "y": 298,
-          "width": 652,
-          "height": 28,
-          "size": 21,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "5c2cdf8b4db958b0",
-          "x": 177,
-          "y": 27,
-          "width": 511,
-          "height": 31,
-          "size": 24,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "19e6db21c192eb14",
-          "x": 628,
-          "y": 128,
-          "width": 19,
-          "height": 119,
-          "size": 13,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "0a4cb990764fe4cb",
-          "x": 230,
-          "y": 74,
-          "width": 125,
-          "height": 36,
-          "size": 28,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ae770452e2aae52e",
-          "x": 515,
-          "y": 127,
-          "width": 74,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "422c7d4d3cedc5f3",
-          "x": 427,
-          "y": 87,
-          "width": 141,
-          "height": 21,
-          "size": 15,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "b423e0425653fd8d",
-          "x": 579,
-          "y": 73,
-          "width": 147,
-          "height": 19,
-          "size": 13,
-          "weight": 750,
-          "direction": "horizontal"
         },
         {
           "id": "d0337994d6c7c7ae",
-          "x": 629,
-          "y": 258,
-          "width": 97,
-          "height": 19,
-          "size": 13,
+          "x": 614,
+          "y": 70,
+          "width": 36,
+          "height": 195,
+          "size": 28,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "cdafe7267a7fdeae",
+          "x": 25,
+          "y": 19,
+          "width": 574,
+          "height": 47,
+          "size": 38,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "3c337c57ee27773c",
-          "x": 658,
-          "y": 168,
-          "width": 88,
-          "height": 19,
-          "size": 13,
+          "id": "db5663f9dbf05b8a",
+          "x": 250,
+          "y": 99,
+          "width": 304,
+          "height": 27,
+          "size": 20,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "73bad7c9440ec663",
-          "x": 32,
-          "y": 168,
-          "width": 71,
+          "id": "5580a3b662902dc0",
+          "x": 390,
+          "y": 198,
+          "width": 184,
           "height": 19,
           "size": 13,
           "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e7423377d470d24c",
-          "x": 24,
-          "y": 200,
-          "width": 76,
-          "height": 25,
-          "size": 18,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "34a0e98e574e7440",
-          "x": 660,
-          "y": 196,
-          "width": 84,
-          "height": 22,
-          "size": 16,
-          "weight": 750,
           "direction": "horizontal"
         }
       ]
@@ -1183,372 +466,162 @@
       "height": 420,
       "placements": [
         {
-          "id": "df549116f0186fb0",
-          "x": 317,
-          "y": 183,
-          "width": 686,
-          "height": 55,
-          "size": 45,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "2ba3d51cba012b32",
-          "x": 1014,
-          "y": 63,
-          "width": 47,
-          "height": 249,
-          "size": 38,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "cdafe7267a7fdeae",
-          "x": 282,
-          "y": 115,
-          "width": 20,
-          "height": 214,
-          "size": 14,
-          "weight": 600,
-          "direction": "upright"
-        },
-        {
-          "id": "045c84dac362ea97",
-          "x": 668,
-          "y": 60,
-          "width": 29,
-          "height": 114,
-          "size": 22,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "b801171aae5ecbb8",
-          "x": 242,
-          "y": 127,
-          "width": 31,
-          "height": 180,
-          "size": 24,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "82d4c4ca223d6a55",
-          "x": 625,
-          "y": 249,
-          "width": 84,
-          "height": 27,
-          "size": 20,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "26e2f8e8af83667f",
-          "x": 1071,
-          "y": 104,
-          "width": 22,
-          "height": 196,
-          "size": 16,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "5c2cdf8b4db958b0",
-          "x": 375,
-          "y": 325,
-          "width": 765,
-          "height": 45,
-          "size": 36,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "682d9addf8aacb6a",
-          "x": 505,
-          "y": 145,
-          "width": 145,
-          "height": 25,
-          "size": 18,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "19e6db21c192eb14",
-          "x": 728,
-          "y": 134,
-          "width": 239,
-          "height": 37,
-          "size": 29,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "05bd43d448603886",
-          "x": 60,
-          "y": 55,
-          "width": 594,
-          "height": 45,
-          "size": 36,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "c90cc3fe364c12fd",
-          "x": 449,
-          "y": 293,
-          "width": 397,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7620c045681ded44",
-          "x": 208,
-          "y": 118,
-          "width": 19,
-          "height": 228,
-          "size": 13,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "852f023c20ebc64e",
-          "x": 502,
-          "y": 247,
-          "width": 100,
-          "height": 31,
-          "size": 24,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "5580a3b662902dc0",
-          "x": 737,
-          "y": 251,
-          "width": 221,
-          "height": 22,
-          "size": 16,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "a26ae5a34d3fceaf",
-          "x": 712,
-          "y": 83,
-          "width": 241,
-          "height": 39,
-          "size": 31,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "434851a2566626df",
-          "x": 477,
-          "y": 109,
-          "width": 181,
-          "height": 26,
-          "size": 19,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "0a4cb990764fe4cb",
-          "x": 412,
-          "y": 250,
-          "width": 20,
-          "height": 65,
-          "size": 14,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "0455e39762ede2f3",
-          "x": 332,
-          "y": 150,
-          "width": 140,
-          "height": 24,
-          "size": 17,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "1912e094eb6b658f",
-          "x": 715,
-          "y": 13,
-          "width": 454,
-          "height": 38,
-          "size": 30,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "ae770452e2aae52e",
-          "x": 1113,
-          "y": 128,
-          "width": 39,
-          "height": 159,
-          "size": 31,
-          "weight": 750,
-          "direction": "upright"
-        },
-        {
-          "id": "253fb43941d96fed",
-          "x": 178,
-          "y": 138,
-          "width": 19,
-          "height": 158,
-          "size": 13,
-          "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "422c7d4d3cedc5f3",
-          "x": 88,
-          "y": 359,
-          "width": 258,
-          "height": 36,
-          "size": 28,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "7ba5bfeff3647cc0",
-          "x": 394,
-          "y": 382,
-          "width": 426,
+          "id": "c1deaeb6fa54ae6e",
+          "x": 440,
+          "y": 200,
+          "width": 441,
           "height": 20,
           "size": 14,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "aa78cbc5b19f0923",
-          "x": 96,
-          "y": 22,
-          "width": 603,
+          "id": "41a0b0256f42a885",
+          "x": 405,
+          "y": 135,
+          "width": 24,
+          "height": 174,
+          "size": 17,
+          "weight": 750,
+          "direction": "upright"
+        },
+        {
+          "id": "9f891f86b0325910",
+          "x": 913,
+          "y": 24,
+          "width": 18,
+          "height": 376,
+          "size": 12,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "66318146d7191169",
+          "x": 576,
+          "y": 155,
+          "width": 212,
+          "height": 34,
+          "size": 26,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "d0337994d6c7c7ae",
+          "x": 355,
+          "y": 111,
+          "width": 35,
+          "height": 193,
+          "size": 27,
+          "weight": 750,
+          "direction": "rotated"
+        },
+        {
+          "id": "cdafe7267a7fdeae",
+          "x": 553,
+          "y": 233,
+          "width": 199,
+          "height": 19,
+          "size": 13,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "2d79931e89c70f1e",
+          "x": 947,
+          "y": 12,
+          "width": 41,
+          "height": 351,
+          "size": 33,
+          "weight": 600,
+          "direction": "rotated"
+        },
+        {
+          "id": "434851a2566626df",
+          "x": 575,
+          "y": 267,
+          "width": 145,
           "height": 21,
           "size": 15,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "d0337994d6c7c7ae",
-          "x": 351,
-          "y": 117,
-          "width": 103,
-          "height": 20,
-          "size": 14,
+          "id": "098668a7c69f4f28",
+          "x": 461,
+          "y": 118,
+          "width": 393,
+          "height": 28,
+          "size": 21,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "33ec999399f3a496",
-          "x": 829,
-          "y": 380,
-          "width": 287,
-          "height": 24,
-          "size": 17,
-          "weight": 750,
-          "direction": "horizontal"
-        },
-        {
-          "id": "db5663f9dbf05b8a",
-          "x": 1071,
-          "y": 72,
-          "width": 223,
-          "height": 20,
-          "size": 14,
+          "id": "34a0e98e574e7440",
+          "x": 505,
+          "y": 303,
+          "width": 204,
+          "height": 49,
+          "size": 40,
           "weight": 600,
           "direction": "horizontal"
         },
         {
-          "id": "73bad7c9440ec663",
-          "x": 338,
-          "y": 252,
-          "width": 19,
-          "height": 71,
-          "size": 13,
+          "id": "0df1df36376f3c7b",
+          "x": 268,
+          "y": 59,
+          "width": 608,
+          "height": 37,
+          "size": 29,
           "weight": 600,
-          "direction": "rotated"
-        },
-        {
-          "id": "e7423377d470d24c",
-          "x": 859,
-          "y": 283,
-          "width": 56,
-          "height": 19,
-          "size": 13,
-          "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "83e17607274bb7ae",
-          "x": 13,
-          "y": 309,
-          "width": 178,
+          "id": "e8a5d90c1fe6361f",
+          "x": 85,
+          "y": 364,
+          "width": 794,
           "height": 37,
           "size": 29,
           "weight": 750,
           "direction": "horizontal"
         },
         {
-          "id": "34a0e98e574e7440",
-          "x": 930,
-          "y": 292,
-          "width": 74,
-          "height": 20,
-          "size": 14,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "e22f35fc9da6fd55",
-          "x": 982,
-          "y": 88,
-          "width": 21,
-          "height": 79,
-          "size": 15,
+          "id": "db5663f9dbf05b8a",
+          "x": 1003,
+          "y": 41,
+          "width": 29,
+          "height": 332,
+          "size": 22,
           "weight": 600,
           "direction": "rotated"
         },
         {
-          "id": "a6d12b95712594f2",
-          "x": 14,
-          "y": 193,
-          "width": 146,
-          "height": 19,
-          "size": 13,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "a96469af3d7e8361",
-          "x": 1163,
-          "y": 195,
-          "width": 98,
-          "height": 25,
-          "size": 18,
-          "weight": 600,
-          "direction": "horizontal"
-        },
-        {
-          "id": "f6a7763427a72526",
-          "x": 377,
-          "y": 247,
-          "width": 20,
-          "height": 60,
-          "size": 14,
-          "weight": 750,
-          "direction": "rotated"
-        },
-        {
-          "id": "66318146d7191169",
-          "x": 1149,
-          "y": 299,
-          "width": 156,
+          "id": "5c6052c90010196a",
+          "x": 219,
+          "y": 24,
+          "width": 676,
           "height": 26,
           "size": 19,
+          "weight": 600,
+          "direction": "horizontal"
+        },
+        {
+          "id": "c500dc803d3643cf",
+          "x": 109,
+          "y": 322,
+          "width": 386,
+          "height": 30,
+          "size": 23,
+          "weight": 750,
+          "direction": "horizontal"
+        },
+        {
+          "id": "e41ccd8aacd52b2c",
+          "x": 41,
+          "y": 198,
+          "width": 303,
+          "height": 19,
+          "size": 13,
           "weight": 750,
           "direction": "horizontal"
         }

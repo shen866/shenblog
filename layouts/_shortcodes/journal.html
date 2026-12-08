@@ -21,8 +21,10 @@
     <h2><a href="{{ "blog/" | relURL }}">最新文章 <span aria-hidden="true">↗</span></a></h2>
     {{ partial "dated-links.html" (first 6 $articles) }}
   </section>
+  {{ with $notes }}
   <section>
     <h2><a href="{{ "notes/" | relURL }}">最新笔记 <span aria-hidden="true">↗</span></a></h2>
-    {{ partial "dated-links.html" (first 5 $notes.ByDate.Reverse) }}
+    {{ partial "dated-links.html" (first 5 .ByDate.Reverse) }}
   </section>
+  {{ end }}
 </div>

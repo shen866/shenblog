@@ -97,6 +97,11 @@
   font-weight: 700;
 }
 
+.journal-columns:has(> :only-child) {
+  grid-template-columns: 1fr;
+  max-width: 42rem;
+}
+
 .journal-columns h2 span,
 .journal-columns a:hover {
   color: var(--journal-accent);
