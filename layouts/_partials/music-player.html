@@ -1,0 +1,47 @@
+{{- $tracks := slice -}}
+{{- range sort (resources.Match "audio/*") "Name" -}}
+  {{- if in (slice ".mp3" ".m4a" ".wav" ".ogg" ".opus" ".flac") (lower (path.Ext .Name)) -}}
+    {{- $filename := path.Base .Name -}}
+    {{- $metadata := index (hugo.Data.music | default dict) $filename | default dict -}}
+    {{- $coverURL := "" -}}
+    {{- with $metadata.cover -}}
+      {{- with resources.Get (printf "audio/%s" .) -}}
+        {{- $coverURL = .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $title := $metadata.title | default (strings.TrimSuffix (path.Ext $filename) $filename) -}}
+    {{- $tracks = $tracks | append (dict "title" $title "artist" ($metadata.artist | default "") "cover" $coverURL "src" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $tracks }}
+  {{ $first := index . 0 }}
+  {{ $singleTrack := eq (len .) 1 }}
+  <div class="music-player" role="group" aria-label="音乐播放器" data-music-player="{{ . | jsonify }}">
+    <div class="music-artwork" aria-hidden="true">
+      <img width="32" height="32" alt="" data-cover{{ with $first.cover }} src="{{ . }}"{{ else }} hidden{{ end }}>
+      <span data-cover-placeholder{{ if $first.cover }} hidden{{ end }}>
+        {{ partial "utils/icon.html" (dict "name" "music-note") }}
+      </span>
+    </div>
+    <div class="music-track" aria-live="polite">
+      <span data-title>{{ $first.title }}</span>
+      <span data-artist>{{ $first.artist }}</span>
+    </div>
+    <div class="music-buttons">
+      <button type="button" aria-label="上一首" title="上一首" data-previous{{ if $singleTrack }} disabled{{ end }}>
+        {{ partial "utils/icon.html" (dict "name" "rewind") }}
+      </button>
+      <button type="button" aria-label="播放" title="播放" data-toggle>
+        <span data-play-icon>{{ partial "utils/icon.html" (dict "name" "play") }}</span>
+        <span data-pause-icon hidden>{{ partial "utils/icon.html" (dict "name" "pause") }}</span>
+      </button>
+      <button type="button" aria-label="下一首" title="下一首" data-next{{ if $singleTrack }} disabled{{ end }}>
+        {{ partial "utils/icon.html" (dict "name" "fast-forward") }}
+      </button>
+    </div>
+    <audio preload="none"></audio>
+    <span class="music-error" role="status" data-playback-status></span>
+  </div>
+  {{ $script := resources.Get "js/music-player.js" | js.Build (dict "minify" hugo.IsProduction) | fingerprint }}
+  <script type="module" src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{- end }}

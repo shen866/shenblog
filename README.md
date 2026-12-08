@@ -20,6 +20,17 @@ hugo server
 - 公开图片和站点图标放在 `static/`。
 - GitHub 仓库的 Pages 发布来源使用 GitHub Actions，自定义域名设为 `page.shen00.top`。推送到 `main` 会触发站点构建和发布。
 
+## 音乐
+
+把可以公开分享的音频文件（例如 MP3、M4A、WAV）放进 `assets/audio/`，下次构建会自动加入页头播放器。默认按文件名排列并以文件名显示歌名，可在文件名前加编号控制顺序。封面也放进同一目录，在 `data/music.yaml` 中按音频文件名配置歌名、歌手和封面文件名。
+
+```yaml
+01-example.mp3:
+  title: 歌名
+  artist: 歌手
+  cover: 01-example.jpg
+```
+
 ## 文字墙
 
 在 shenblog 项目的 Codex 会话中使用 [$shenblog-quote-wall](.agents/skills/shenblog-quote-wall/SKILL.md) 重排文字墙。Skill 只给新增或变动的文章评分，将结果写入 `data/articleQuality.json`，更新本地候选 `data/quoteWallCandidates.json`，并打开浏览器试排。需要 Python 3.9+ 和 Hugo Extended。

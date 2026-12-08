@@ -60,3 +60,156 @@
     grid-template-columns: 1fr;
   }
 }
+
+.music-player {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: .5rem;
+  margin-inline-end: clamp(.25rem, 1.2vw, 1rem);
+}
+
+.music-artwork {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  overflow: hidden;
+  border-radius: .375rem;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+.music-artwork img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.music-artwork svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.music-track {
+  display: grid;
+  width: 7.5rem;
+  line-height: 1.2;
+}
+
+.music-track span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.music-track [data-title] {
+  font-size: .8rem;
+  font-weight: 650;
+}
+
+.music-track [data-artist] {
+  margin-top: .125rem;
+  font-size: .7rem;
+  opacity: .78;
+}
+
+.music-track [data-artist]:empty {
+  display: none;
+}
+
+.music-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.music-buttons button {
+  display: grid;
+  width: 1.875rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: .375rem;
+  cursor: pointer;
+}
+
+.music-buttons button:enabled:hover {
+  background: color-mix(in srgb, currentColor 9%, transparent);
+}
+
+.music-buttons button:disabled {
+  cursor: default;
+  opacity: .35;
+}
+
+.music-buttons svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.music-buttons [data-toggle] svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.music-error {
+  position: absolute;
+  inset-block-start: calc(100% + .5rem);
+  inset-inline-end: 0;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+
+.music-error:not(:empty) {
+  padding: .35rem .55rem;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: .375rem;
+  background: #fff;
+}
+
+.dark .music-error:not(:empty) {
+  background: #111;
+}
+
+.music-navigation-active {
+  overflow: hidden;
+}
+
+.music-navigation-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #fff;
+}
+
+.dark .music-navigation-frame {
+  background: #111;
+}
+
+@media (max-width: 850px) {
+  .music-track {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 420px) {
+  .hextra-nav-container nav {
+    padding-inline: .75rem;
+  }
+
+  .music-player {
+    gap: .125rem;
+    margin-inline-end: 0;
+  }
+
+  .music-buttons button {
+    width: 1.75rem;
+  }
+}
