@@ -182,20 +182,6 @@
       },
       "total": 85,
       "comment": "从 patch 讲到组件更新、Fragment 和 Teleport，具备源码导读价值。按索引更新的无 key 路径有触发条件，建议区分编译标记和通用子节点路径。"
-    },
-    {
-      "source": "content/blog/vue3-vs-vue2.md",
-      "title": "vue3和vue2的区别",
-      "url": "/blog/vue3-vs-vue2/",
-      "digest": "d1216f5bd8bf2cd3d0b45affa3c15e5344625526fd81ce2b7968fb6e15a43225",
-      "scores": {
-        "accuracy": 20,
-        "completeness": 13,
-        "clarity": 13,
-        "practicality": 9
-      },
-      "total": 55,
-      "comment": "列出了响应式、编译和 API 迁移差异。Vue 2 setter 引用了未定义变量，Vue 3 Proxy 的 set trap 缺少成功返回值，部分说法也需区分 Options 与 Composition API。"
     }
   ]
 }

@@ -6,12 +6,8 @@ tags:
   - "vue"
   - "面试"
   - "问题汇总"
-description: "Vue 常见问题汇总，包含基础与进阶知识点索引"
+description: "Vue 常见问题汇总，包含进阶知识点索引"
 ---
-
-## 基础
-
-### [vue3和vue2的区别](/blog/vue3-vs-vue2/)
 
 ## 进阶
 
