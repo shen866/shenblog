@@ -5,7 +5,7 @@ description: 更新和重排 shenblog 的首页文字墙。增量评审已发布
 
 # shenblog 文字墙重排
 
-在 shenblog 仓库根目录执行。用户要求更新或重排文字墙时，依次完成增量评分、候选更新、打开试排页。用户明确只要评分或选句时，执行对应部分。下文命令使用 `python3 scripts/quote-wall/prepare.py`，Hugo 不在 PATH 时在子命令前加 `--hugo /path/to/hugo`。
+在 shenblog 仓库根目录执行。用户要求更新或重排文字墙时，依次完成增量评分、候选更新、打开试排页。用户明确只要评分或选句时，执行对应部分。需要 Node.js 22.18+。首次使用时运行 `npm ci`。下文命令使用 `npm run --silent quote-wall --`，Hugo 不在 PATH 时在子命令前加 `--hugo /path/to/hugo`。
 
 ## 文章质量评分
 
